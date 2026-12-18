@@ -1,0 +1,862 @@
+[
+ {
+  "word": "Your",
+  "start": 0.08,
+  "end": 0.38
+ },
+ {
+  "word": "fingers",
+  "start": 0.38,
+  "end": 0.77
+ },
+ {
+  "word": "just",
+  "start": 0.77,
+  "end": 1.05
+ },
+ {
+  "word": "went",
+  "start": 1.05,
+  "end": 1.34
+ },
+ {
+  "word": "dead",
+  "start": 1.34,
+  "end": 1.61
+ },
+ {
+  "word": "white...",
+  "start": 1.61,
+  "end": 2.19
+ },
+ {
+  "word": "and",
+  "start": 2.19,
+  "end": 2.2
+ },
+ {
+  "word": "someone",
+  "start": 2.448,
+  "end": 2.968
+ },
+ {
+  "word": "says:",
+  "start": 2.968,
+  "end": 3.359
+ },
+ {
+  "word": "just",
+  "start": 3.359,
+  "end": 3.569
+ },
+ {
+  "word": "wear",
+  "start": 3.569,
+  "end": 3.769
+ },
+ {
+  "word": "gloves.",
+  "start": 3.769,
+  "end": 4.309
+ },
+ {
+  "word": "The",
+  "start": 4.465,
+  "end": 4.655
+ },
+ {
+  "word": "wheel",
+  "start": 4.655,
+  "end": 4.965
+ },
+ {
+  "word": "picks",
+  "start": 4.965,
+  "end": 5.295
+ },
+ {
+  "word": "a",
+  "start": 5.295,
+  "end": 5.355
+ },
+ {
+  "word": "disease,",
+  "start": 5.355,
+  "end": 5.887
+ },
+ {
+  "word": "you",
+  "start": 5.887,
+  "end": 6.047
+ },
+ {
+  "word": "live",
+  "start": 6.047,
+  "end": 6.257
+ },
+ {
+  "word": "it",
+  "start": 6.257,
+  "end": 6.357
+ },
+ {
+  "word": "for",
+  "start": 6.357,
+  "end": 6.517
+ },
+ {
+  "word": "24",
+  "start": 6.517,
+  "end": 6.827
+ },
+ {
+  "word": "hours.",
+  "start": 6.827,
+  "end": 7.297
+ },
+ {
+  "word": "Lupus,",
+  "start": 7.305,
+  "end": 7.699
+ },
+ {
+  "word": "anemia,",
+  "start": 7.699,
+  "end": 8.499
+ },
+ {
+  "word": "fibromyalgia...",
+  "start": 8.499,
+  "end": 9.969
+ },
+ {
+  "word": "and",
+  "start": 9.977,
+  "end": 10.267
+ },
+ {
+  "word": "it",
+  "start": 10.267,
+  "end": 10.369
+ },
+ {
+  "word": "lands",
+  "start": 10.369,
+  "end": 10.629
+ },
+ {
+  "word": "on",
+  "start": 10.629,
+  "end": 10.839
+ },
+ {
+  "word": "Raynaud's.",
+  "start": 10.839,
+  "end": 11.589
+ },
+ {
+  "word": "7",
+  "start": 11.996,
+  "end": 12.496
+ },
+ {
+  "word": "AM.",
+  "start": 12.496,
+  "end": 12.823
+ },
+ {
+  "word": "You",
+  "start": 12.823,
+  "end": 13.003
+ },
+ {
+  "word": "grab",
+  "start": 13.003,
+  "end": 13.243
+ },
+ {
+  "word": "ice",
+  "start": 13.243,
+  "end": 13.423
+ },
+ {
+  "word": "from",
+  "start": 13.423,
+  "end": 13.773
+ },
+ {
+  "word": "the",
+  "start": 13.773,
+  "end": 13.843
+ },
+ {
+  "word": "freezer.",
+  "start": 13.843,
+  "end": 14.214
+ },
+ {
+  "word": "Two",
+  "start": 14.297,
+  "end": 14.667
+ },
+ {
+  "word": "fingers",
+  "start": 14.667,
+  "end": 15.517
+ },
+ {
+  "word": "drain",
+  "start": 15.517,
+  "end": 16.017
+ },
+ {
+  "word": "white.",
+  "start": 16.017,
+  "end": 16.162
+ },
+ {
+  "word": "Tiny",
+  "start": 16.172,
+  "end": 16.542
+ },
+ {
+  "word": "blood",
+  "start": 16.542,
+  "end": 16.852
+ },
+ {
+  "word": "vessels",
+  "start": 16.9,
+  "end": 17.17
+ },
+ {
+  "word": "in",
+  "start": 17.17,
+  "end": 17.26
+ },
+ {
+  "word": "your",
+  "start": 17.26,
+  "end": 17.47
+ },
+ {
+  "word": "fingers",
+  "start": 17.47,
+  "end": 17.86
+ },
+ {
+  "word": "overreact",
+  "start": 17.86,
+  "end": 18.4
+ },
+ {
+  "word": "to",
+  "start": 18.4,
+  "end": 18.62
+ },
+ {
+  "word": "cold",
+  "start": 18.62,
+  "end": 18.95
+ },
+ {
+  "word": "and",
+  "start": 18.95,
+  "end": 19.14
+ },
+ {
+  "word": "clamp",
+  "start": 19.14,
+  "end": 19.48
+ },
+ {
+  "word": "shut,",
+  "start": 19.48,
+  "end": 19.82
+ },
+ {
+  "word": "like",
+  "start": 19.934,
+  "end": 19.984
+ },
+ {
+  "word": "a",
+  "start": 19.984,
+  "end": 20.034
+ },
+ {
+  "word": "hose",
+  "start": 20.034,
+  "end": 20.334
+ },
+ {
+  "word": "someone",
+  "start": 20.334,
+  "end": 20.884
+ },
+ {
+  "word": "stepped",
+  "start": 20.884,
+  "end": 21.424
+ },
+ {
+  "word": "on.",
+  "start": 21.424,
+  "end": 21.508
+ },
+ {
+  "word": "9",
+  "start": 21.508,
+  "end": 21.508
+ },
+ {
+  "word": "AM.",
+  "start": 21.508,
+  "end": 21.935
+ },
+ {
+  "word": "The",
+  "start": 21.935,
+  "end": 22.235
+ },
+ {
+  "word": "office",
+  "start": 22.235,
+  "end": 22.614
+ },
+ {
+  "word": "is",
+  "start": 22.614,
+  "end": 22.824
+ },
+ {
+  "word": "freezing.",
+  "start": 22.824,
+  "end": 23.674
+ },
+ {
+  "word": "Now",
+  "start": 23.674,
+  "end": 24.257
+ },
+ {
+  "word": "they",
+  "start": 24.257,
+  "end": 24.577
+ },
+ {
+  "word": "turn",
+  "start": 24.577,
+  "end": 25.057
+ },
+ {
+  "word": "blue:",
+  "start": 25.057,
+  "end": 25.326
+ },
+ {
+  "word": "the",
+  "start": 25.326,
+  "end": 25.476
+ },
+ {
+  "word": "blood",
+  "start": 25.476,
+  "end": 25.736
+ },
+ {
+  "word": "inside",
+  "start": 25.736,
+  "end": 26.046
+ },
+ {
+  "word": "is",
+  "start": 26.046,
+  "end": 26.146
+ },
+ {
+  "word": "running",
+  "start": 26.146,
+  "end": 26.506
+ },
+ {
+  "word": "out",
+  "start": 26.506,
+  "end": 26.656
+ },
+ {
+  "word": "of",
+  "start": 26.656,
+  "end": 26.786
+ },
+ {
+  "word": "oxygen.",
+  "start": 26.786,
+  "end": 26.906
+ },
+ {
+  "word": "Your",
+  "start": 26.924,
+  "end": 27.422
+ },
+ {
+  "word": "coworker",
+  "start": 27.422,
+  "end": 27.832
+ },
+ {
+  "word": "laughs:",
+  "start": 27.832,
+  "end": 28.782
+ },
+ {
+  "word": "Just",
+  "start": 28.782,
+  "end": 28.852
+ },
+ {
+  "word": "wear",
+  "start": 28.852,
+  "end": 29.042
+ },
+ {
+  "word": "gloves.",
+  "start": 29.5,
+  "end": 29.972
+ },
+ {
+  "word": "You're",
+  "start": 29.972,
+  "end": 30.222
+ },
+ {
+  "word": "already",
+  "start": 30.222,
+  "end": 30.762
+ },
+ {
+  "word": "wearing",
+  "start": 30.762,
+  "end": 31.322
+ },
+ {
+  "word": "gloves.",
+  "start": 31.322,
+  "end": 31.755
+ },
+ {
+  "word": "Would",
+  "start": 31.755,
+  "end": 31.933
+ },
+ {
+  "word": "you",
+  "start": 31.933,
+  "end": 32.093
+ },
+ {
+  "word": "ask",
+  "start": 32.093,
+  "end": 32.283
+ },
+ {
+  "word": "the",
+  "start": 32.283,
+  "end": 32.413
+ },
+ {
+  "word": "whole",
+  "start": 32.413,
+  "end": 32.693
+ },
+ {
+  "word": "office",
+  "start": 32.693,
+  "end": 33.013
+ },
+ {
+  "word": "to",
+  "start": 33.013,
+  "end": 33.123
+ },
+ {
+  "word": "turn",
+  "start": 33.123,
+  "end": 33.393
+ },
+ {
+  "word": "up",
+  "start": 33.393,
+  "end": 33.453
+ },
+ {
+  "word": "the",
+  "start": 33.453,
+  "end": 33.757
+ },
+ {
+  "word": "heat,",
+  "start": 33.757,
+  "end": 33.807
+ },
+ {
+  "word": "just",
+  "start": 33.807,
+  "end": 34.007
+ },
+ {
+  "word": "for",
+  "start": 34.007,
+  "end": 34.147
+ },
+ {
+  "word": "you?",
+  "start": 34.147,
+  "end": 34.476
+ },
+ {
+  "word": "3",
+  "start": 34.476,
+  "end": 34.596
+ },
+ {
+  "word": "PM.",
+  "start": 34.596,
+  "end": 35.395
+ },
+ {
+  "word": "Your",
+  "start": 35.395,
+  "end": 35.565
+ },
+ {
+  "word": "boss",
+  "start": 35.565,
+  "end": 35.855
+ },
+ {
+  "word": "calls",
+  "start": 35.855,
+  "end": 36.045
+ },
+ {
+  "word": "you",
+  "start": 36.045,
+  "end": 36.205
+ },
+ {
+  "word": "in.",
+  "start": 36.205,
+  "end": 36.493
+ },
+ {
+  "word": "No",
+  "start": 36.539,
+  "end": 36.589
+ },
+ {
+  "word": "cold,",
+  "start": 36.589,
+  "end": 37.089
+ },
+ {
+  "word": "and",
+  "start": 37.089,
+  "end": 37.459
+ },
+ {
+  "word": "they",
+  "start": 37.459,
+  "end": 37.729
+ },
+ {
+  "word": "go",
+  "start": 37.729,
+  "end": 37.909
+ },
+ {
+  "word": "white",
+  "start": 37.909,
+  "end": 38.369
+ },
+ {
+  "word": "anyway.",
+  "start": 38.369,
+  "end": 38.662
+ },
+ {
+  "word": "Stress",
+  "start": 38.969,
+  "end": 39.389
+ },
+ {
+  "word": "triggers",
+  "start": 39.389,
+  "end": 39.929
+ },
+ {
+  "word": "it",
+  "start": 39.929,
+  "end": 40.062
+ },
+ {
+  "word": "too.",
+  "start": 40.062,
+  "end": 40.21
+ },
+ {
+  "word": "You",
+  "start": 40.21,
+  "end": 40.54
+ },
+ {
+  "word": "warm",
+  "start": 40.54,
+  "end": 40.883
+ },
+ {
+  "word": "up:",
+  "start": 40.883,
+  "end": 40.988
+ },
+ {
+  "word": "red,",
+  "start": 40.988,
+  "end": 41.348
+ },
+ {
+  "word": "burning,",
+  "start": 41.366,
+  "end": 42.506
+ },
+ {
+  "word": "throbbing.",
+  "start": 42.506,
+  "end": 43.264
+ },
+ {
+  "word": "White,",
+  "start": 43.264,
+  "end": 43.534
+ },
+ {
+  "word": "blue,",
+  "start": 44.037,
+  "end": 44.757
+ },
+ {
+  "word": "red.",
+  "start": 44.757,
+  "end": 45.452
+ },
+ {
+  "word": "Save",
+  "start": 45.452,
+  "end": 45.802
+ },
+ {
+  "word": "this.",
+  "start": 45.802,
+  "end": 46.221
+ },
+ {
+  "word": "It",
+  "start": 46.221,
+  "end": 46.272
+ },
+ {
+  "word": "often",
+  "start": 46.272,
+  "end": 46.399
+ },
+ {
+  "word": "starts",
+  "start": 46.399,
+  "end": 46.839
+ },
+ {
+  "word": "in",
+  "start": 46.839,
+  "end": 46.979
+ },
+ {
+  "word": "your",
+  "start": 46.979,
+  "end": 47.259
+ },
+ {
+  "word": "teens.",
+  "start": 47.259,
+  "end": 47.769
+ },
+ {
+  "word": "Usually",
+  "start": 47.769,
+  "end": 48.269
+ },
+ {
+  "word": "harmless.",
+  "start": 48.269,
+  "end": 48.79
+ },
+ {
+  "word": "But",
+  "start": 48.79,
+  "end": 48.95
+ },
+ {
+  "word": "it",
+  "start": 48.95,
+  "end": 49
+ },
+ {
+  "word": "can",
+  "start": 49,
+  "end": 49.128
+ },
+ {
+  "word": "be",
+  "start": 49.128,
+  "end": 49.268
+ },
+ {
+  "word": "linked",
+  "start": 49.268,
+  "end": 49.688
+ },
+ {
+  "word": "to",
+  "start": 49.688,
+  "end": 49.828
+ },
+ {
+  "word": "lupus,",
+  "start": 49.828,
+  "end": 50.178
+ },
+ {
+  "word": "and",
+  "start": 50.178,
+  "end": 50.428
+ },
+ {
+  "word": "fingertip",
+  "start": 50.428,
+  "end": 51.048
+ },
+ {
+  "word": "sores",
+  "start": 51.048,
+  "end": 51.298
+ },
+ {
+  "word": "need",
+  "start": 51.298,
+  "end": 51.498
+ },
+ {
+  "word": "a",
+  "start": 51.498,
+  "end": 51.548
+ },
+ {
+  "word": "doctor.",
+  "start": 51.548,
+  "end": 52.008
+ },
+ {
+  "word": "For",
+  "start": 52.106,
+  "end": 52.239
+ },
+ {
+  "word": "most",
+  "start": 52.239,
+  "end": 52.333
+ },
+ {
+  "word": "people,",
+  "start": 52.333,
+  "end": 52.573
+ },
+ {
+  "word": "staying",
+  "start": 52.573,
+  "end": 53.003
+ },
+ {
+  "word": "warm",
+  "start": 53.003,
+  "end": 53.273
+ },
+ {
+  "word": "keeps",
+  "start": 53.273,
+  "end": 53.543
+ },
+ {
+  "word": "it",
+  "start": 53.543,
+  "end": 53.663
+ },
+ {
+  "word": "under",
+  "start": 53.663,
+  "end": 53.973
+ },
+ {
+  "word": "control.",
+  "start": 53.973,
+  "end": 54.633
+ },
+ {
+  "word": "Next",
+  "start": 54.641,
+  "end": 54.821
+ },
+ {
+  "word": "time",
+  "start": 54.821,
+  "end": 54.892
+ },
+ {
+  "word": "someone",
+  "start": 54.892,
+  "end": 55.312
+ },
+ {
+  "word": "says",
+  "start": 55.312,
+  "end": 55.742
+ },
+ {
+  "word": "just",
+  "start": 55.742,
+  "end": 56.102
+ },
+ {
+  "word": "wear",
+  "start": 56.102,
+  "end": 56.392
+ },
+ {
+  "word": "gloves,",
+  "start": 56.392,
+  "end": 57.092
+ },
+ {
+  "word": "send",
+  "start": 57.211,
+  "end": 57.381
+ },
+ {
+  "word": "them",
+  "start": 57.381,
+  "end": 57.531
+ },
+ {
+  "word": "this.",
+  "start": 57.531,
+  "end": 58.071
+ }
+]

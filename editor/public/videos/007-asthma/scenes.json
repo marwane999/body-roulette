@@ -1,0 +1,709 @@
+{
+ "condition": "ASTHMA",
+ "tail": 2.3,
+ "hook": {
+  "kicker": "CAN'T BREATHE OUT",
+  "title": "24 HOURS WITH",
+  "mood": "pain",
+  "marks": [
+   "choke"
+  ],
+  "anim": "shake",
+  "gauge": {
+   "label": "air",
+   "icon": "lungs",
+   "from": 0.55,
+   "to": 0.12,
+   "color": "#EF4452"
+  }
+ },
+ "hookSfx": [
+  {
+   "name": "heartbeat",
+   "at": 0,
+   "gain": 0.3,
+   "until": "People"
+  },
+  {
+   "name": "boom",
+   "at": "suffocate",
+   "gain": 0.3
+  },
+  {
+   "name": "gasp",
+   "at": "awake.",
+   "gain": 0.35
+  }
+ ],
+ "roulette": {
+  "items": [
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage"
+   },
+   {
+    "label": "MONO",
+    "icon": "kiss-mark"
+   },
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "EPILEPSY",
+    "icon": "high-voltage"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   },
+   {
+    "label": "SLEEP APNEA",
+    "icon": "sleeping-face"
+   },
+   {
+    "label": "DIABETES",
+    "icon": "drop-of-blood"
+   },
+   {
+    "label": "STROKE",
+    "icon": "brain"
+   }
+  ],
+  "pick": "ASTHMA",
+  "landOn": "suffocate"
+ },
+ "beats": [
+  {
+   "at": "People",
+   "visual": {
+    "type": "char",
+    "mood": "confused",
+    "props": [
+     {
+      "icon": "child",
+      "x": 0.8,
+      "y": 0.34,
+      "size": 170,
+      "cross": true,
+      "at": "kid"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "harmless",
+     "text": "not a kid thing",
+     "style": "red",
+     "y": 0.25,
+     "rot": -4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "kid",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "even though",
+   "visual": {
+    "type": "people",
+    "n": 5,
+    "hit": 4,
+    "cols": 5
+   },
+   "stickers": [
+    {
+     "at": "adults",
+     "text": "82% are adults",
+     "style": "red",
+     "y": 0.27,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "five",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "and women",
+   "visual": {
+    "type": "explain",
+    "kind": "compare",
+    "a": {
+     "icon": "woman",
+     "label": "women",
+     "value": 10.7
+    },
+    "b": {
+     "icon": "man",
+     "label": "men",
+     "value": 6.4
+    }
+   },
+   "stickers": [
+    {
+     "at": "harder.",
+     "text": "US adults, CDC 2024",
+     "style": "white",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "Your day",
+   "clock": "7:00 AM",
+   "visual": {
+    "type": "char",
+    "mood": "sleepy",
+    "props": [
+     {
+      "icon": "alarm-clock",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 160,
+      "anim": "shake"
+     },
+     {
+      "icon": "inhaler",
+      "x": 0.26,
+      "y": 0.58,
+      "size": 170,
+      "at": "inhaler"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "daily",
+     "text": "every single day",
+     "style": "white",
+     "y": 0.25,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "at": "before coffee",
+   "clock": "7:05 AM",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "props": [
+     {
+      "icon": "hot-beverage",
+      "x": 0.8,
+      "y": 0.58,
+      "size": 160,
+      "anim": "float"
+     },
+     {
+      "icon": "inhaler",
+      "x": 0.26,
+      "y": 0.34,
+      "size": 170
+     }
+    ]
+   },
+   "gauge": {
+    "label": "calm lungs",
+    "icon": "lungs",
+    "from": 0.5,
+    "to": 0.9,
+    "color": "#3DBE6B"
+   }
+  },
+  {
+   "at": "By noon,",
+   "clock": "12:00 PM",
+   "visual": {
+    "type": "char",
+    "mood": "happy",
+    "props": [
+     {
+      "icon": "cat-face",
+      "x": 0.78,
+      "y": 0.34,
+      "size": 190,
+      "at": "cat,",
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "cat,",
+     "text": "pet dander = trigger",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "and by",
+   "clock": "1:00 PM",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "anim": "shake",
+    "sweat": true,
+    "marks": [
+     "choke"
+    ],
+    "props": [
+     {
+      "icon": "cat-face",
+      "x": 0.8,
+      "y": 0.34,
+      "size": 140
+     }
+    ]
+   },
+   "gauge": {
+    "label": "air",
+    "icon": "lungs",
+    "from": 0.9,
+    "to": 0.35,
+    "color": "#EF4452"
+   },
+   "stickers": [
+    {
+     "at": "locks",
+     "text": "wheezing",
+     "style": "red",
+     "y": 0.25,
+     "rot": 4,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "chest",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Three things",
+   "visual": {
+    "type": "explain",
+    "kind": "bronchi",
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     0,
+     0,
+     0
+    ]
+   },
+   "stickers": [
+    {
+     "at": "once:",
+     "text": "3 at once",
+     "style": "red",
+     "y": 0.22,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "at": "muscles",
+   "visual": {
+    "type": "explain",
+    "kind": "bronchi",
+    "from": [
+     0,
+     0,
+     0
+    ],
+    "to": [
+     1,
+     0,
+     0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "squeeze",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "the lining",
+   "visual": {
+    "type": "explain",
+    "kind": "bronchi",
+    "from": [
+     1,
+     0,
+     0
+    ],
+    "to": [
+     1,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "at": "and thick",
+   "visual": {
+    "type": "explain",
+    "kind": "bronchi",
+    "from": [
+     1,
+     1,
+     0
+    ],
+    "to": [
+     1,
+     1,
+     1
+    ]
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "plugs",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "until",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "anim": "shake",
+    "sweat": true,
+    "marks": [
+     "choke"
+    ],
+    "props": [
+     {
+      "icon": "cup-with-straw",
+      "x": 0.78,
+      "y": 0.34,
+      "size": 180,
+      "at": "straw."
+     }
+    ]
+   },
+   "gauge": {
+    "label": "air",
+    "icon": "lungs",
+    "from": 0.35,
+    "to": 0.15,
+    "color": "#EF4452"
+   },
+   "stickers": [
+    {
+     "at": "straw.",
+     "text": "straw-sized airway",
+     "style": "red",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "And the worst",
+   "quiet": true,
+   "visual": {
+    "type": "explain",
+    "kind": "trap"
+   }
+  },
+  {
+   "at": "it is being",
+   "visual": {
+    "type": "explain",
+    "kind": "trap",
+    "out": true
+   },
+   "stickers": [
+    {
+     "at": "trapped",
+     "text": "air trapped",
+     "style": "red",
+     "y": 0.66,
+     "rot": 3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "out.",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "A rescue",
+   "visual": {
+    "type": "explain",
+    "kind": "bronchi",
+    "from": [
+     1,
+     1,
+     1
+    ],
+    "to": [
+     0,
+     0.7,
+     0.6
+    ]
+   },
+   "stickers": [
+    {
+     "at": "inhaler",
+     "text": "rescue inhaler",
+     "style": "green",
+     "y": 0.22,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "open,",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "unless",
+   "visual": {
+    "type": "explain",
+    "kind": "scramble",
+    "text": "CAN'T", "bx": 450,
+    "mood": "pain"
+   },
+   "stickers": [
+    {
+     "at": "finish",
+     "text": "can't finish a sentence",
+     "style": "red",
+     "y": 0.66,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "fails",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "which means",
+   "visual": {
+    "type": "icons",
+    "items": [
+     {
+      "icon": "telephone-receiver"
+     },
+     {
+      "icon": "ambulance",
+      "at": "nine"
+     }
+    ],
+    "size": 260
+   },
+   "stickers": [
+    {
+     "at": "nine",
+     "text": "911  (UK: 999)",
+     "style": "red",
+     "y": 0.27,
+     "rot": -4,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "nine",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Yet",
+   "clock": "6:00 PM",
+   "visual": {
+    "type": "char",
+    "mood": "happy",
+    "props": [
+     {
+      "icon": "person-lifting-weights",
+      "x": 0.8,
+      "y": 0.34,
+      "size": 190,
+      "at": "gym,",
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "gym,",
+     "text": "yes, you can",
+     "style": "green",
+     "y": 0.25,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "at": "because",
+   "clock": "6:05 PM",
+   "visual": {
+    "type": "icons",
+    "items": [
+     {
+      "icon": "lungs"
+     },
+     {
+      "icon": "flexed-biceps",
+      "at": "actually"
+     }
+    ],
+    "size": 260
+   }
+  },
+  {
+   "at": "the most",
+   "visual": {
+    "type": "icon",
+    "icon": "1st-place-medal",
+    "size": 380,
+    "anim": "pulse"
+   },
+   "stickers": [
+    {
+     "at": "Olympic",
+     "text": "~8% of Olympians",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "Olympic",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tell",
+   "clock": "9:30 PM",
+   "visual": {
+    "type": "char",
+    "mood": "confused",
+    "props": [
+     {
+      "icon": "sports-medal",
+      "x": 0.2,
+      "y": 0.34,
+      "size": 150
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "excuse",
+     "text": "not an excuse",
+     "style": "red",
+     "y": 0.25,
+     "rot": 4,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "excuse",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "while",
+   "visual": {
+    "type": "icons",
+    "items": [
+     {
+      "icon": "bed"
+     },
+     {
+      "icon": "microbe",
+      "at": "dust"
+     }
+    ],
+    "size": 260
+   },
+   "stickers": [
+    {
+     "at": "mites",
+     "text": "dust mites = trigger",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "ten",
+   "clock": "10:00 PM",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "props": [
+     {
+      "icon": "broom",
+      "x": 0.8,
+      "y": 0.34,
+      "size": 180,
+      "anim": "shake"
+     },
+     {
+      "icon": "crescent-moon",
+      "x": 0.2,
+      "y": 0.3,
+      "size": 140,
+      "anim": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "outro": {
+  "at": 52.55,
+  "title": "NEXT ONE?"
+ }
+}

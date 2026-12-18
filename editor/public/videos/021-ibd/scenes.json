@@ -1,0 +1,502 @@
+{
+  "condition": "CROHN'S (IBD)",
+  "hero": "her",
+  "sfxBoost": 3.3,
+  "bgPerBeat": true,
+  "introBg": "night",
+  "outroBg": "blue",
+  "tail": 2.4,
+  "hookSfx": [],
+  "roulette": {
+    "vivid": true,
+    "big": true,
+    "items": [
+      {
+        "label": "ECZEMA",
+        "icon": "raised-back-of-hand",
+        "rash": true
+      },
+      {
+        "label": "LUPUS",
+        "icon": "butterfly"
+      },
+      {
+        "label": "CELIAC",
+        "icon": "bread",
+        "cross": true
+      },
+      {
+        "label": "IBS",
+        "icon": "toilet"
+      },
+      {
+        "label": "CROHN'S DISEASE",
+        "icon": "nauseated-face",
+        "badge": "fire"
+      },
+      {
+        "label": "POTS",
+        "icon": "face-with-spiral-eyes",
+        "badge": "anatomical-heart"
+      },
+      {
+        "label": "ENDOMETRIOSIS",
+        "icon": "uterus"
+      }
+    ],
+    "pick": "CROHN'S DISEASE",
+    "landOn": "Crohn's disease.",
+    "badgeOn": "24"
+  },
+  "cold": {
+    "until": "The roulette",
+    "bg": "yellow",
+    "visual": {
+      "type": "explain",
+      "kind": "store",
+      "doubt": true,
+      "barLabel": "",
+      "urge": 0.45
+    },
+    "sfx": [
+      {
+        "name": "heartbeat",
+        "at": "Sorry,",
+        "gain": 0.3
+      },
+      {
+        "name": "wrong",
+        "at": "employees only.",
+        "gain": 0.25
+      },
+      {
+        "name": "alert",
+        "at": "can't wait.",
+        "gain": 0.25
+      }
+    ],
+    "title": "POV: YOU HAVE *IBD*",
+    "scale": 0.9,
+    "drop": 50
+  },
+  "beats": [
+    {
+      "at": "7:00",
+      "clock": "7:00 AM",
+      "bg": "peach",
+      "visual": {
+        "type": "explain",
+        "kind": "trips",
+        "cues": {
+          "t1": "bathroom",
+          "t2": "again",
+          "t3": "And again."
+        }
+      },
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "7:00",
+          "gain": 0.25
+        },
+        {
+          "name": "whoosh",
+          "at": "bathroom",
+          "gain": 0.25
+        },
+        {
+          "name": "whoosh",
+          "at": "again",
+          "gain": 0.25
+        },
+        {
+          "name": "boing",
+          "at": "And again.",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Your immune",
+      "clock": "",
+      "bg": "pink",
+      "visual": {
+        "type": "explain",
+        "kind": "gut",
+        "cues": {
+          "attack": "attacks your",
+          "mouth": "your mouth",
+          "end": "other end."
+        }
+      },
+      "sfx": [
+        {
+          "name": "zap",
+          "at": "attacks your",
+          "gain": 0.3
+        },
+        {
+          "name": "alert",
+          "at": "on fire,",
+          "gain": 0.25
+        },
+        {
+          "name": "whoosh",
+          "at": "your mouth",
+          "gain": 0.25
+        },
+        {
+          "name": "boing",
+          "at": "other end.",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Up to",
+      "clock": "",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "crowd",
+        "label": "HAVE IBD: CROHN'S OR COLITIS",
+        "cues": {
+          "young": "most diagnosed"
+        }
+      },
+      "sfx": [
+        {
+          "name": "count",
+          "at": "Up to",
+          "gain": 0.2
+        },
+        {
+          "name": "bell",
+          "at": "most diagnosed",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "1:00",
+      "clock": "1:00 PM",
+      "bg": "yellow",
+      "visual": {
+        "type": "explain",
+        "kind": "diner",
+        "cues": {
+          "seat": "You grab"
+        }
+      },
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "1:00",
+          "gain": 0.25
+        },
+        {
+          "name": "whoosh",
+          "at": "You grab",
+          "gain": 0.25
+        },
+        {
+          "name": "pop",
+          "at": "closest to",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "It's just",
+      "clock": "",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "myth",
+        "myth": "JUST STRESS OR FOOD?",
+        "mythIcon": "anxious-face-with-sweat",
+        "fact": "CAN WORSEN IT, NOT CAUSE IT",
+        "factIcon": "fire",
+        "cues": {
+          "bust": "Those can",
+          "fact": "not cause"
+        }
+      },
+      "sfx": [
+        {
+          "name": "wrong",
+          "at": "Those can",
+          "gain": 0.28
+        },
+        {
+          "name": "ding",
+          "at": "not cause",
+          "gain": 0.28
+        }
+      ]
+    },
+    {
+      "at": "Save this.",
+      "clock": "",
+      "bg": "mint",
+      "visual": {
+        "type": "explain",
+        "kind": "steps",
+        "items": [
+          {
+            "icon": "drop-of-blood",
+            "label": "BLOOD IN STOOL",
+            "red": true
+          },
+          {
+            "icon": "balance-scale",
+            "label": "WEIGHT LOSS",
+            "red": true
+          },
+          {
+            "icon": "thermometer",
+            "label": "FEVER",
+            "red": true
+          }
+        ],
+        "cues": {
+          "s1": "Blood in",
+          "s2": "weight loss",
+          "s3": "fever,"
+        }
+      },
+      "stickers": [
+        {
+          "at": "Save this.",
+          "text": "save this",
+          "style": "yellow",
+          "x": 0.5,
+          "y": 0.14,
+          "rot": -4,
+          "fs": 64
+        },
+        {
+          "at": "not a",
+          "text": "see a doctor",
+          "style": "red",
+          "x": 0.5,
+          "y": 0.64,
+          "rot": -3,
+          "fs": 60
+        }
+      ],
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "Save this.",
+          "gain": 0.25
+        },
+        {
+          "name": "pop",
+          "at": "Blood in",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "weight loss",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "fever,",
+          "gain": 0.3
+        },
+        {
+          "name": "stamp",
+          "at": "See a",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "4:00",
+      "clock": "4:00 PM",
+      "bg": "yellow",
+      "visual": {
+        "type": "explain",
+        "kind": "store",
+        "urge": 0.6,
+        "cues": {
+          "say": "Employees only.",
+          "law": "About 20",
+          "no": "Many stores"
+        },
+        "lawSub": "often with a doctor's note"
+      },
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "4:00",
+          "gain": 0.25
+        },
+        {
+          "name": "wrong",
+          "at": "Employees only.",
+          "gain": 0.25
+        },
+        {
+          "name": "stamp",
+          "at": "About 20",
+          "gain": 0.3
+        },
+        {
+          "name": "wrong",
+          "at": "Many stores",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Should every",
+      "clock": "",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "vote",
+        "zoom": false,
+        "leftIcon": "check-mark-button",
+        "leftLabel": "YES",
+        "rightIcon": "cross-mark",
+        "rightLabel": "NO",
+        "labelSize": 56,
+        "ask": "OPEN EVERY BATHROOM?",
+        "cues": {
+          "mom": "Yes or",
+          "you": "no?"
+        }
+      },
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "Should every",
+          "gain": 0.25
+        },
+        {
+          "name": "pop",
+          "at": "Yes or",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "no?",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "With treatment,",
+      "clock": "",
+      "bg": "mint",
+      "visual": {
+        "type": "explain",
+        "kind": "gut",
+        "on": true,
+        "healText": "SYMPTOM-FREE STRETCHES",
+        "cues": {
+          "heal": "most people"
+        }
+      },
+      "sfx": [
+        {
+          "name": "success",
+          "at": "most people",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Tonight,",
+      "clock": "8:00 PM",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "diner",
+        "night": true,
+        "atDoor": true,
+        "waiter": true,
+        "cues": {
+          "ask": "First question,"
+        }
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": "First question,",
+          "gain": 0.3
+        },
+        {
+          "name": "drop",
+          "at": "Where's your",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Follow.",
+      "clock": "",
+      "bg": "blue",
+      "visual": {
+        "type": "explain",
+        "kind": "follow",
+        "cues": {
+          "tap": "tomorrow.",
+          "spin": "spins again",
+          "comment": "Comment which"
+        }
+      },
+      "sfx": [
+        {
+          "name": "click",
+          "at": "The roulette",
+          "gain": 0.35
+        },
+        {
+          "name": "whoosh",
+          "at": "spins again",
+          "gain": 0.25
+        },
+        {
+          "name": "pop",
+          "at": "Comment which",
+          "gain": 0.3
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "at": 60.15,
+    "ask": "Which disease next?",
+    "follow": true,
+    "items": [
+      {
+        "label": "HYPOGLYCEMIA",
+        "icon": "lollipop"
+      },
+      {
+        "label": "LUPUS",
+        "icon": "butterfly"
+      },
+      {
+        "label": "FIBROMYALGIA",
+        "icon": "high-voltage"
+      },
+      {
+        "label": "PSORIASIS",
+        "icon": "raised-back-of-hand"
+      },
+      {
+        "label": "MIGRAINE",
+        "icon": "face-with-head-bandage"
+      },
+      {
+        "label": "ASTHMA",
+        "icon": "lungs"
+      }
+    ]
+  }
+}

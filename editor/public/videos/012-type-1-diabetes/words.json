@@ -1,0 +1,697 @@
+[
+ {
+  "word": "thirsty,",
+  "start": 0.102,
+  "end": 0.522
+ },
+ {
+  "word": "peeing",
+  "start": 0.867,
+  "end": 1.267
+ },
+ {
+  "word": "every",
+  "start": 1.347,
+  "end": 1.587
+ },
+ {
+  "word": "hour.",
+  "start": 1.727,
+  "end": 1.987
+ },
+ {
+  "word": "Now",
+  "start": 2.228,
+  "end": 2.328
+ },
+ {
+  "word": "it's",
+  "start": 2.368,
+  "end": 2.508
+ },
+ {
+  "word": "too",
+  "start": 2.548,
+  "end": 2.688
+ },
+ {
+  "word": "high.",
+  "start": 2.768,
+  "end": 3.088
+ },
+ {
+  "word": "The",
+  "start": 3.55,
+  "end": 3.61
+ },
+ {
+  "word": "roulette",
+  "start": 3.65,
+  "end": 3.97
+ },
+ {
+  "word": "picks",
+  "start": 4.05,
+  "end": 4.23
+ },
+ {
+  "word": "a",
+  "start": 4.27,
+  "end": 4.31
+ },
+ {
+  "word": "disease,",
+  "start": 4.35,
+  "end": 4.89
+ },
+ {
+  "word": "and",
+  "start": 5.15,
+  "end": 5.37
+ },
+ {
+  "word": "you",
+  "start": 5.43,
+  "end": 5.51
+ },
+ {
+  "word": "live",
+  "start": 5.57,
+  "end": 5.69
+ },
+ {
+  "word": "it",
+  "start": 5.73,
+  "end": 5.83
+ },
+ {
+  "word": "for",
+  "start": 5.89,
+  "end": 5.99
+ },
+ {
+  "word": "24",
+  "start": 6.17,
+  "end": 6.45
+ },
+ {
+  "word": "hours.",
+  "start": 6.53,
+  "end": 6.89
+ },
+ {
+  "word": "Heart",
+  "start": 7.177,
+  "end": 7.337
+ },
+ {
+  "word": "attack,",
+  "start": 7.377,
+  "end": 7.857
+ },
+ {
+  "word": "ADHD,",
+  "start": 8.117,
+  "end": 8.877
+ },
+ {
+  "word": "celiac,",
+  "start": 9.317,
+  "end": 9.977
+ },
+ {
+  "word": "and",
+  "start": 10.282,
+  "end": 10.522
+ },
+ {
+  "word": "it",
+  "start": 10.802,
+  "end": 10.902
+ },
+ {
+  "word": "lands",
+  "start": 10.962,
+  "end": 11.222
+ },
+ {
+  "word": "on",
+  "start": 11.262,
+  "end": 11.422
+ },
+ {
+  "word": "type",
+  "start": 11.502,
+  "end": 11.762
+ },
+ {
+  "word": "1",
+  "start": 11.822,
+  "end": 11.962
+ },
+ {
+  "word": "diabetes.",
+  "start": 12.042,
+  "end": 12.742
+ },
+ {
+  "word": "7:00",
+  "start": 13.051,
+  "end": 13.271
+ },
+ {
+  "word": "a.m.,",
+  "start": 13.311,
+  "end": 13.511
+ },
+ {
+  "word": "you",
+  "start": 13.828,
+  "end": 13.888
+ },
+ {
+  "word": "scan",
+  "start": 14.008,
+  "end": 14.208
+ },
+ {
+  "word": "the",
+  "start": 14.248,
+  "end": 14.328
+ },
+ {
+  "word": "sensor",
+  "start": 14.388,
+  "end": 14.688
+ },
+ {
+  "word": "on",
+  "start": 14.748,
+  "end": 14.828
+ },
+ {
+  "word": "your",
+  "start": 14.868,
+  "end": 14.968
+ },
+ {
+  "word": "arm.",
+  "start": 15.048,
+  "end": 15.308
+ },
+ {
+  "word": "Your",
+  "start": 15.504,
+  "end": 15.584
+ },
+ {
+  "word": "immune",
+  "start": 15.624,
+  "end": 15.884
+ },
+ {
+  "word": "system",
+  "start": 15.964,
+  "end": 16.264
+ },
+ {
+  "word": "destroyed",
+  "start": 16.344,
+  "end": 16.884
+ },
+ {
+  "word": "the",
+  "start": 16.924,
+  "end": 17.024
+ },
+ {
+  "word": "cells",
+  "start": 17.084,
+  "end": 17.324
+ },
+ {
+  "word": "that",
+  "start": 17.364,
+  "end": 17.444
+ },
+ {
+  "word": "make",
+  "start": 17.504,
+  "end": 17.664
+ },
+ {
+  "word": "insulin,",
+  "start": 17.744,
+  "end": 18.204
+ },
+ {
+  "word": "the",
+  "start": 18.38,
+  "end": 18.48
+ },
+ {
+  "word": "key",
+  "start": 18.54,
+  "end": 18.76
+ },
+ {
+  "word": "that",
+  "start": 18.8,
+  "end": 18.9
+ },
+ {
+  "word": "lets",
+  "start": 18.94,
+  "end": 19.12
+ },
+ {
+  "word": "sugar",
+  "start": 19.18,
+  "end": 19.44
+ },
+ {
+  "word": "into",
+  "start": 19.5,
+  "end": 19.66
+ },
+ {
+  "word": "your",
+  "start": 19.7,
+  "end": 19.78
+ },
+ {
+  "word": "cells.",
+  "start": 19.88,
+  "end": 20.24
+ },
+ {
+  "word": "And",
+  "start": 20.501,
+  "end": 20.661
+ },
+ {
+  "word": "no,",
+  "start": 20.881,
+  "end": 21.081
+ },
+ {
+  "word": "it's",
+  "start": 21.341,
+  "end": 21.561
+ },
+ {
+  "word": "not",
+  "start": 21.621,
+  "end": 21.821
+ },
+ {
+  "word": "from",
+  "start": 21.881,
+  "end": 22.001
+ },
+ {
+  "word": "eating",
+  "start": 22.041,
+  "end": 22.241
+ },
+ {
+  "word": "candy.",
+  "start": 22.321,
+  "end": 22.661
+ },
+ {
+  "word": "8:00",
+  "start": 22.876,
+  "end": 23.016
+ },
+ {
+  "word": "a.m.,",
+  "start": 23.036,
+  "end": 23.216
+ },
+ {
+  "word": "you",
+  "start": 23.631,
+  "end": 23.691
+ },
+ {
+  "word": "count",
+  "start": 23.751,
+  "end": 23.911
+ },
+ {
+  "word": "the",
+  "start": 23.951,
+  "end": 24.011
+ },
+ {
+  "word": "carbs,",
+  "start": 24.091,
+  "end": 24.471
+ },
+ {
+  "word": "then",
+  "start": 24.731,
+  "end": 24.831
+ },
+ {
+  "word": "inject.",
+  "start": 24.871,
+  "end": 25.331
+ },
+ {
+  "word": "Be",
+  "start": 25.536,
+  "end": 25.616
+ },
+ {
+  "word": "honest,",
+  "start": 25.656,
+  "end": 26.036
+ },
+ {
+  "word": "at",
+  "start": 26.296,
+  "end": 26.356
+ },
+ {
+  "word": "the",
+  "start": 26.396,
+  "end": 26.476
+ },
+ {
+  "word": "table",
+  "start": 26.536,
+  "end": 27.016
+ },
+ {
+  "word": "or",
+  "start": 27.116,
+  "end": 27.376
+ },
+ {
+  "word": "hide",
+  "start": 27.436,
+  "end": 27.596
+ },
+ {
+  "word": "in",
+  "start": 27.636,
+  "end": 27.676
+ },
+ {
+  "word": "the",
+  "start": 27.716,
+  "end": 27.776
+ },
+ {
+  "word": "bathroom?",
+  "start": 27.816,
+  "end": 28.256
+ },
+ {
+  "word": "11:00",
+  "start": 28.421,
+  "end": 28.741
+ },
+ {
+  "word": "a.m.,",
+  "start": 28.781,
+  "end": 28.981
+ },
+ {
+  "word": "in",
+  "start": 29.317,
+  "end": 29.377
+ },
+ {
+  "word": "a",
+  "start": 29.417,
+  "end": 29.457
+ },
+ {
+  "word": "meeting,",
+  "start": 29.517,
+  "end": 29.817
+ },
+ {
+  "word": "shaking,",
+  "start": 30.158,
+  "end": 30.558
+ },
+ {
+  "word": "sweating,",
+  "start": 30.992,
+  "end": 31.373
+ },
+ {
+  "word": "low",
+  "start": 31.729,
+  "end": 31.869
+ },
+ {
+  "word": "blood",
+  "start": 31.929,
+  "end": 32.129
+ },
+ {
+  "word": "sugar.",
+  "start": 32.169,
+  "end": 32.449
+ },
+ {
+  "word": "Juice,",
+  "start": 32.714,
+  "end": 32.994
+ },
+ {
+  "word": "fast.",
+  "start": 33.294,
+  "end": 33.674
+ },
+ {
+  "word": "If",
+  "start": 33.893,
+  "end": 33.953
+ },
+ {
+  "word": "someone",
+  "start": 33.993,
+  "end": 34.193
+ },
+ {
+  "word": "passes",
+  "start": 34.273,
+  "end": 34.573
+ },
+ {
+  "word": "out,",
+  "start": 34.653,
+  "end": 34.793
+ },
+ {
+  "word": "call",
+  "start": 35.013,
+  "end": 35.233
+ },
+ {
+  "word": "911.",
+  "start": 35.453,
+  "end": 35.913
+ },
+ {
+  "word": "10:00",
+  "start": 36.107,
+  "end": 36.307
+ },
+ {
+  "word": "p.m.,",
+  "start": 36.347,
+  "end": 36.547
+ },
+ {
+  "word": "thirsty,",
+  "start": 36.952,
+  "end": 37.372
+ },
+ {
+  "word": "peeing",
+  "start": 37.717,
+  "end": 38.117
+ },
+ {
+  "word": "every",
+  "start": 38.197,
+  "end": 38.437
+ },
+ {
+  "word": "hour.",
+  "start": 38.577,
+  "end": 38.837
+ },
+ {
+  "word": "Now",
+  "start": 39.078,
+  "end": 39.178
+ },
+ {
+  "word": "it's",
+  "start": 39.218,
+  "end": 39.358
+ },
+ {
+  "word": "too",
+  "start": 39.398,
+  "end": 39.538
+ },
+ {
+  "word": "high.",
+  "start": 39.618,
+  "end": 39.938
+ },
+ {
+  "word": "3:00",
+  "start": 40.212,
+  "end": 40.432
+ },
+ {
+  "word": "a.m.,",
+  "start": 40.492,
+  "end": 40.652
+ },
+ {
+  "word": "your",
+  "start": 41.05,
+  "end": 41.13
+ },
+ {
+  "word": "sensor",
+  "start": 41.25,
+  "end": 41.59
+ },
+ {
+  "word": "screams,",
+  "start": 41.79,
+  "end": 42.37
+ },
+ {
+  "word": "Juice,",
+  "start": 42.63,
+  "end": 43.05
+ },
+ {
+  "word": "half",
+  "start": 43.49,
+  "end": 43.67
+ },
+ {
+  "word": "asleep.",
+  "start": 43.73,
+  "end": 44.17
+ },
+ {
+  "word": "And",
+  "start": 44.398,
+  "end": 44.458
+ },
+ {
+  "word": "at",
+  "start": 44.498,
+  "end": 44.618
+ },
+ {
+  "word": "7:00",
+  "start": 44.678,
+  "end": 44.898
+ },
+ {
+  "word": "a.m.,",
+  "start": 44.938,
+  "end": 45.118
+ },
+ {
+  "word": "you",
+  "start": 45.538,
+  "end": 45.598
+ },
+ {
+  "word": "scan",
+  "start": 45.698,
+  "end": 45.938
+ },
+ {
+  "word": "your",
+  "start": 45.978,
+  "end": 46.078
+ },
+ {
+  "word": "arm",
+  "start": 46.138,
+  "end": 46.278
+ },
+ {
+  "word": "again.",
+  "start": 46.338,
+  "end": 46.658
+ },
+ {
+  "word": "So,",
+  "start": 46.922,
+  "end": 47.122
+ },
+ {
+  "word": "what",
+  "start": 47.472,
+  "end": 47.552
+ },
+ {
+  "word": "do",
+  "start": 47.572,
+  "end": 47.592
+ },
+ {
+  "word": "you",
+  "start": 47.632,
+  "end": 47.692
+ },
+ {
+  "word": "want",
+  "start": 47.732,
+  "end": 47.852
+ },
+ {
+  "word": "the",
+  "start": 47.892,
+  "end": 47.952
+ },
+ {
+  "word": "roulette",
+  "start": 47.972,
+  "end": 48.232
+ },
+ {
+  "word": "to",
+  "start": 48.272,
+  "end": 48.352
+ },
+ {
+  "word": "land",
+  "start": 48.392,
+  "end": 48.572
+ },
+ {
+  "word": "on",
+  "start": 48.612,
+  "end": 48.712
+ },
+ {
+  "word": "next",
+  "start": 48.772,
+  "end": 48.952
+ },
+ {
+  "word": "time?",
+  "start": 48.992,
+  "end": 49.252
+ }
+]

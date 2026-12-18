@@ -1,0 +1,143 @@
+{
+  "condition": "MIGRAINE",
+  "roulette": {
+    "items": [
+      {"label": "STROKE", "icon": "brain"},
+      {"label": "ECZEMA", "icon": "raised-back-of-hand", "rash": true},
+      {"label": "MONO", "icon": "kiss-mark"},
+      {"label": "ASTHMA", "icon": "lungs"},
+      {"label": "MIGRAINE", "icon": "face-with-head-bandage"},
+      {"label": "EPILEPSY", "icon": "high-voltage"},
+      {"label": "DIABETES", "icon": "drop-of-blood"},
+      {"label": "INSOMNIA", "icon": "owl"}
+    ],
+    "pick": "MIGRAINE",
+    "landOn": "migraine",
+    "badgeOn": "24"
+  },
+  "beats": [
+    {"at": "One in six",
+     "visual": {"type": "people", "n": 6, "hit": 1, "cols": 6},
+     "stickers": [{"at": "One in six", "text": "1 in 6 US adults", "style": "red", "big": true, "y": 0.25, "rot": -3}]},
+
+    {"at": "migraines or severe",
+     "visual": {"type": "icon", "icon": "face-with-head-bandage", "size": 400, "anim": "beat", "props": [{"icon": "flag-united-states", "x": 0.2, "y": 0.36, "size": 150, "anim": "float"}]}},
+
+    {"at": "women nearly",
+     "visual": {"type": "explain", "kind": "compare", "a": {"icon": "woman", "label": "women", "value": 20.1}, "b": {"icon": "man", "label": "men", "value": 10.6}},
+     "stickers": [{"at": "twice", "text": "nearly 2x", "style": "yellow", "big": true, "y": 0.22, "rot": 3}]},
+
+    {"at": "And no",
+     "visual": {"type": "char", "mood": "shocked", "props": [{"icon": "face-with-head-bandage", "x": 0.8, "y": 0.36, "size": 150, "cross": true, "at": "just"}]},
+     "stickers": [{"at": "not just", "text": "not just a headache", "style": "red", "big": true, "y": 0.25, "rot": -2}],
+     "sfx": [{"name": "boing", "at": "And no", "gain": 0.25}]},
+
+    {"at": "8:00", "clock": "8:00 AM",
+     "visual": {"type": "char", "mood": "tired", "props": [{"icon": "zzz", "x": 0.78, "y": 0.34, "size": 150, "anim": "float", "at": "sleep"}]},
+     "stickers": [{"at": "bad sleep", "text": "bad sleep", "style": "white", "y": 0.64, "rot": 3}],
+     "sfx": [{"name": "clock", "at": "8:00", "gain": 0.3}]},
+
+    {"at": "no breakfast",
+     "visual": {"type": "icons", "items": [{"icon": "bread", "cross": true}, {"icon": "laptop", "at": "first meeting"}], "size": 260},
+     "stickers": [{"at": "no breakfast", "text": "2 migraine triggers", "style": "yellow", "y": 0.25, "rot": -3}]},
+
+    {"at": "8:05", "clock": "8:05 AM",
+     "visual": {"type": "explain", "kind": "aura", "mood": "confused"},
+     "sfx": [{"name": "zap", "at": "zigzags", "gain": 0.3}]},
+
+    {"at": "That's an aura",
+     "visual": {"type": "char", "mood": "worried", "props": [{"icon": "eye", "x": 0.8, "y": 0.36, "size": 150, "anim": "pulse", "at": "aura"}]},
+     "stickers": [{"at": "aura", "text": "aura = warning", "style": "yellow", "big": true, "y": 0.25, "rot": -3}],
+     "sfx": [{"name": "ding", "at": "aura", "gain": 0.25}]},
+
+    {"at": "only one in three",
+     "visual": {"type": "people", "n": 3, "hit": 1, "cols": 3},
+     "stickers": [{"at": "only one", "text": "only 1 in 3 get one", "style": "white", "y": 0.25, "rot": 2}]},
+
+    {"at": "Inside your brain",
+     "visual": {"type": "explain", "kind": "ripple"},
+     "sfx": [{"name": "whoosh", "at": "slow electrical", "gain": 0.25}]},
+
+    {"at": "like a ripple",
+     "visual": {"type": "explain", "kind": "ripple", "rings": true},
+     "stickers": [{"at": "ripple", "text": "the aura wave", "style": "yellow", "y": 0.2, "rot": -2}]},
+
+    {"at": "8:30", "clock": "8:30 AM",
+     "visual": {"type": "explain", "kind": "throb"},
+     "sfx": [{"name": "heartbeat", "at": "throbs", "gain": 0.35}]},
+
+    {"at": "light burns",
+     "visual": {"type": "icon", "icon": "light-bulb", "size": 380, "anim": "shake", "props": [{"icon": "mobile-phone", "x": 0.2, "y": 0.36, "size": 150}]},
+     "stickers": [{"at": "burns", "text": "light hurts", "style": "red", "y": 0.25, "rot": 3}]},
+
+    {"at": "sounds feel",
+     "visual": {"type": "icon", "icon": "speaker-high-volume", "size": 380, "anim": "shake", "props": [{"icon": "collision", "x": 0.8, "y": 0.36, "size": 150, "at": "drill"}]},
+     "stickers": [{"at": "drill", "text": "sound = pain", "style": "white", "y": 0.25, "rot": -3}],
+     "sfx": [{"name": "zap", "at": "drill", "gain": 0.25}]},
+
+    {"at": "and you feel sick",
+     "visual": {"type": "icon", "icon": "nauseated-face", "size": 400, "anim": "beat"},
+     "stickers": [{"at": "sick", "text": "nausea", "style": "white", "y": 0.64, "rot": 2}]},
+
+    {"at": "A big nerve",
+     "visual": {"type": "explain", "kind": "nerve"}},
+
+    {"at": "like an alarm",
+     "visual": {"type": "icon", "icon": "police-car-light", "size": 400, "anim": "shake"},
+     "stickers": [{"at": "won't", "text": "nonstop", "style": "red", "big": true, "y": 0.25, "rot": -3}],
+     "sfx": [{"name": "alert", "at": "alarm", "gain": 0.3}]},
+
+    {"at": "That's why meds",
+     "visual": {"type": "icon", "icon": "pill", "size": 360, "anim": "pulse", "props": [{"icon": "stopwatch", "x": 0.8, "y": 0.34, "size": 150, "at": "early"}]},
+     "stickers": [{"at": "work best", "text": "timing matters", "style": "green", "big": true, "y": 0.25, "rot": 2}]},
+
+    {"at": "But a sudden",
+     "visual": {"type": "icon", "icon": "cloud-with-lightning", "size": 400, "anim": "shake"},
+     "stickers": [{"at": "thunderclap", "text": "emergency", "style": "red", "big": true, "y": 0.25, "rot": -3}],
+     "sfx": [{"name": "stamp", "at": "thunderclap", "gain": 0.35}]},
+
+    {"at": "the worst of",
+     "visual": {"type": "char", "mood": "shocked", "sweat": true, "anim": "shake", "props": [{"icon": "warning", "x": 0.8, "y": 0.34, "size": 150, "anim": "pulse", "at": "worst"}]},
+     "stickers": [{"at": "not a migraine", "text": "could be a stroke", "style": "red", "y": 0.64, "rot": 2}]},
+
+    {"at": "Call 911",
+     "visual": {"type": "icon", "icon": "telephone-receiver", "size": 380, "anim": "shake", "props": [{"icon": "ambulance", "x": 0.8, "y": 0.36, "size": 160}]},
+     "stickers": [{"at": "Call", "text": "911", "style": "red", "big": true, "y": 0.25, "rot": -3}],
+     "sfx": [{"name": "alert", "at": "911", "gain": 0.3}]},
+
+    {"at": "9:00", "clock": "9:00 AM",
+     "visual": {"type": "icon", "icon": "house", "size": 380, "props": [{"icon": "crescent-moon", "x": 0.2, "y": 0.33, "size": 140, "at": "dark"}, {"icon": "bed", "x": 0.8, "y": 0.36, "size": 150, "at": "room"}]},
+     "stickers": [{"at": "dark room", "text": "dark + quiet", "style": "dark", "y": 0.64, "rot": 2}]},
+
+    {"at": "An attack",
+     "visual": {"type": "explain", "kind": "range", "min": 4, "max": 72, "cues": {"min": "four hours", "max": "three days"}},
+     "sfx": [{"name": "clock", "at": "three days", "gain": 0.3}]},
+
+    {"at": "6:00", "clock": "6:00 PM",
+     "visual": {"type": "char", "mood": "tired"},
+     "gauge": {"label": "energy", "icon": "high-voltage", "from": 0.6, "to": 0.12, "color": "#EF4452"}},
+
+    {"at": "like a hangover",
+     "visual": {"type": "char", "mood": "sick", "props": [{"icon": "party-popper", "x": 0.8, "y": 0.36, "size": 150, "cross": true, "at": "party"}]},
+     "stickers": [{"at": "hangover", "text": "migraine hangover", "style": "yellow", "y": 0.25, "rot": -2}],
+     "sfx": [{"name": "boing", "at": "party", "gain": 0.2}]},
+
+    {"at": "Worldwide",
+     "visual": {"type": "icon", "icon": "globe-showing-americas", "size": 400, "anim": "float"},
+     "stickers": [{"at": "top cause", "text": "#1 cause of disability", "style": "red", "big": true, "y": 0.25, "rot": -3}]},
+
+    {"at": "in people under",
+     "visual": {"type": "icons", "items": [{"icon": "woman"}, {"icon": "man"}], "size": 280},
+     "stickers": [{"at": "under", "text": "under 50", "style": "white", "y": 0.64, "rot": 3}]},
+
+    {"at": "Good news",
+     "visual": {"type": "icon", "icon": "syringe", "size": 360, "anim": "float", "props": [{"icon": "calendar", "x": 0.8, "y": 0.34, "size": 150, "at": "monthly"}]},
+     "stickers": [{"at": "cut down", "text": "fewer attacks", "style": "green", "big": true, "y": 0.25, "rot": 2}],
+     "sfx": [{"name": "success", "at": "Good news", "gain": 0.3}]},
+
+    {"at": "Tomorrow", "clock": "10:00 PM",
+     "visual": {"type": "explain", "kind": "aura", "mood": "neutral"},
+     "sfx": [{"name": "ding", "at": "know", "gain": 0.25}]}
+  ],
+  "outro": {"at": "So, what", "title": "NEXT ONE?"}
+}

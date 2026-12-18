@@ -1,0 +1,27 @@
+{
+  "_help": "Channel config read by scout.mjs and report.mjs. Niche switched 2026-11-27 from movie clips to '24 hours with a disease' animated human-body explainers (English, US). Inspiration: @legal_ou_pas (French).",
+  "niche": "human body & health: '24 hours with ___' animated explainers. A roulette picks a disease or condition and the viewer lives one day with it, hour by hour, in flat 2D cartoon style",
+  "audience": "US, 16-34, English",
+  "format": "faceless flat 2D animation, second-person voice-over ('you'), hour-by-hour timeline, word-by-word captions, ~62 s, ends with 'what should the roulette land on next?'",
+  "myHandle": "bodyroulette",
+  "keywords": ["a day with", "what it feels like to have", "living with", "human body", "what happens in your body", "day in the life of a disease", "health explained"],
+  "hashtags": ["humanbody", "health", "healthtok", "medicaltok", "learnontiktok", "chronicillness"],
+  "competitors": ["legal_ou_pas", "mindincharacters", "hikaya.recits", "nash.knows3d", "bonetobrain"],
+
+  "scout": {
+    "videosPerKeyword": 40,
+    "videosPerHashtag": 30,
+    "videosPerCompetitor": 30,
+    "searchDateFilter": "PAST_MONTH",
+    "usOnly": true,
+    "maxAgeDays": 60,
+    "minViews": 20000,
+    "readHooksOf": 40,
+    "ideas": 10
+  },
+  "report": {
+    "myVideos": 50,
+    "benchmarkVideosPerCompetitor": 15,
+    "commentsPerVideo": 15
+  }
+}

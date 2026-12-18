@@ -1,0 +1,627 @@
+{
+ "condition": "IRON DEFICIENCY",
+ "tail": 2.15,
+ "bgPerBeat": true,
+ "introBg": "blue",
+ "hook": {
+  "noReel": true,
+  "kicker": "HAIR FALLING OUT?",
+  "mood": "shocked",
+  "anim": "none",
+  "marks": [
+   "hairfall",
+   "clump"
+  ],
+  "banner": "IT'S NOT STRESS"
+ },
+ "hookSfx": [
+  {
+   "name": "boom",
+   "at": 0,
+   "gain": 0.3
+  },
+  {
+   "name": "wrong",
+   "at": "stress.",
+   "gain": 0.3
+  }
+ ],
+ "roulette": {
+  "items": [
+   {
+    "label": "CELIAC",
+    "icon": "bread"
+   },
+   {
+    "label": "DIABETES",
+    "icon": "drop-of-blood"
+   },
+   {
+    "label": "INSOMNIA",
+    "icon": "owl"
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage"
+   },
+   {
+    "label": "IRON DEFICIENCY",
+    "icon": "drop-of-blood"
+   },
+   {
+    "label": "MONO",
+    "icon": "kiss-mark"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   }
+  ],
+  "pick": "IRON DEFICIENCY",
+  "landOn": "stress."
+ },
+ "outro": {
+  "at": 37.85,
+  "ask": "What disease do you want us to talk about next?"
+ },
+ "beats": [
+  {
+   "at": "It's your",
+   "bg": "blue",
+   "visual": {
+    "type": "explain",
+    "kind": "alarm",
+    "mood": "worried",
+    "marks": [
+     "hairfall"
+    ],
+    "label": "warning",
+    "cues": {
+     "on": "loudest"
+    }
+   },
+   "sfx": [
+    {
+     "name": "siren",
+     "at": "loudest",
+     "gain": 0.3,
+     "until": "Four"
+    }
+   ]
+  },
+  {
+   "at": "Four in",
+   "bg": "pink",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 4,
+    "cols": 5,
+    "size": 170,
+    "icon": "woman",
+    "glow": true,
+    "stagger": 1,
+    "props": [
+     {
+      "icon": "flag-united-states",
+      "x": 0.82,
+      "y": 0.2,
+      "size": 150,
+      "at": "American"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "Four in",
+     "text": "40%",
+     "style": "red",
+     "y": 0.2,
+     "rot": -4,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "10",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "iron deficiency",
+   "bg": "pink",
+   "visual": {
+    "type": "icon",
+    "icon": "drop-of-blood",
+    "size": 380,
+    "anim": "pulse"
+   },
+   "gauge": {
+    "label": "IRON",
+    "icon": "drop-of-blood",
+    "from": 1,
+    "to": 0.04,
+    "color": "auto",
+    "dur": 60
+   },
+   "stickers": [
+    {
+     "at": "iron",
+     "text": "#1 nutrient deficiency",
+     "style": "yellow",
+     "y": 0.2,
+     "rot": 3,
+     "fs": 52
+    }
+   ],
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "iron",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Nine hours",
+   "clock": "7:00 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "props": [
+     {
+      "icon": "bed",
+      "x": 0.8,
+      "y": 0.4,
+      "size": 200
+     },
+     {
+      "icon": "alarm-clock",
+      "x": 0.2,
+      "y": 0.38,
+      "size": 150,
+      "anim": "shake"
+     }
+    ]
+   },
+   "gauge": {
+    "label": "ENERGY",
+    "icon": "low-battery",
+    "from": 1,
+    "to": 0.04,
+    "color": "auto",
+    "dur": 70
+   },
+   "stickers": [
+    {
+     "at": "sleep",
+     "text": "9 h of sleep",
+     "style": "blue",
+     "y": 0.22,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "Nine",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "pale, dark",
+   "bg": "blue",
+   "visual": {
+    "type": "explain",
+    "kind": "mirror",
+    "mood": "tired",
+    "marks": [
+     "pale",
+     "circles"
+    ],
+    "cues": {
+     "pale": "pale,",
+     "circles": "dark circles"
+    }
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "pale,",
+     "gain": 0.25
+    },
+    {
+     "name": "wrong",
+     "at": "dark circles",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "at": "Iron helps",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "blood"
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "Iron helps",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "at": "and without",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "blood",
+    "cues": {
+     "drain": "without"
+    },
+    "lowLabel": "low oxygen"
+   },
+   "stickers": [
+    {
+     "at": "whole body",
+     "text": "slowly, over weeks",
+     "style": "white",
+     "y": 0.22,
+     "rot": -3,
+     "fs": 50
+    }
+   ],
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "without",
+     "gain": 0.3
+    },
+    {
+     "name": "alert",
+     "at": "shutting",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "In the",
+   "clock": "8:15 AM",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "shower",
+    "cues": {
+     "hands": "handfuls"
+    },
+    "mood": "worried"
+   },
+   "stickers": [
+    {
+     "at": "handfuls",
+     "text": "often the 1st sign",
+     "style": "red",
+     "y": 0.22,
+     "rot": 3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "water",
+     "at": "In the",
+     "gain": 0.35,
+     "until": "One flight"
+    },
+    {
+     "name": "gasp",
+     "at": "handfuls",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "One flight",
+   "clock": "11:40 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "stairs",
+    "mood": "pain",
+    "label": "heart racing",
+    "steps": 5
+   },
+   "stickers": [
+    {
+     "at": "One flight",
+     "text": "out of breath",
+     "style": "red",
+     "y": 0.2,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stairs",
+     "at": "One flight",
+     "gain": 0.4,
+     "until": "desperately"
+    },
+    {
+     "name": "heartbeat",
+     "at": "heart race",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "desperately compensating",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "blood",
+    "low": true,
+    "fast": true,
+    "heart": true,
+    "tags": false,
+    "lowLabel": "less oxygen"
+   },
+   "stickers": [
+    {
+     "at": "desperately",
+     "text": "heart pumps harder",
+     "style": "yellow",
+     "y": 0.22,
+     "rot": 3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "desperately",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "At 5:00",
+   "bg": "peach",
+   "visual": {
+    "type": "icon",
+    "icon": "house",
+    "size": 300,
+    "props": [
+     {
+      "icon": "sun",
+      "x": 0.2,
+      "y": 0.36,
+      "size": 150,
+      "anim": "spin"
+     },
+     {
+      "icon": "thermometer",
+      "x": 0.8,
+      "y": 0.4,
+      "size": 150
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "At 5:00",
+     "text": "warm room",
+     "style": "yellow",
+     "y": 0.22,
+     "rot": 3,
+     "fs": 56
+    }
+   ],
+   "clock": "5:00 PM",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "At 5:00",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "at": "your hands",
+   "bg": "yellow",
+   "visual": {
+    "type": "char",
+    "mood": "sad",
+    "marks": [
+     "cold",
+     "pale"
+    ],
+    "props": [
+     {
+      "icon": "snowflake",
+      "x": 0.18,
+      "y": 0.4,
+      "size": 150,
+      "anim": "float"
+     },
+     {
+      "icon": "raised-back-of-hand",
+      "x": 0.82,
+      "y": 0.4,
+      "size": 160,
+      "anim": "shake"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "hands and",
+     "text": "cold hands & feet",
+     "style": "blue",
+     "y": 0.22,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "gauge": {
+    "label": "WARMTH",
+    "icon": "thermometer",
+    "from": 0.8,
+    "to": 0.1,
+    "color": "#3D8BFD",
+    "dur": 50
+   },
+   "sfx": [
+    {
+     "name": "wind",
+     "at": "your hands",
+     "gain": 0.35,
+     "until": "Fixing"
+    }
+   ]
+  },
+  {
+   "at": "Fixing this",
+   "clock": "7:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "icon",
+    "icon": "pill",
+    "size": 320,
+    "anim": "float",
+    "props": [
+     {
+      "icon": "calendar",
+      "x": 0.2,
+      "y": 0.4,
+      "size": 160,
+      "at": "months"
+     },
+     {
+      "icon": "test-tube",
+      "x": 0.8,
+      "y": 0.4,
+      "size": 160
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "takes",
+     "text": "only after a blood test",
+     "style": "red",
+     "y": 0.22,
+     "rot": 3,
+     "big": true,
+     "fs": 52
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "supplements",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "red meat",
+   "bg": "blue",
+   "visual": {
+    "type": "icons",
+    "size": 260,
+    "items": [
+     {
+      "icon": "cut-of-meat",
+      "at": "red"
+     },
+     {
+      "icon": "black-pudding",
+      "at": "black"
+     },
+     {
+      "icon": "beans",
+      "at": "lentils"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "black",
+     "text": "black pudding = blood sausage",
+     "style": "white",
+     "y": 0.22,
+     "rot": -3,
+     "fs": 46
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "red",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "black",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "lentils",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "and vitamin",
+   "bg": "blue",
+   "visual": {
+    "type": "icon",
+    "icon": "tangerine",
+    "size": 300,
+    "anim": "pulse",
+    "props": [
+     {
+      "icon": "drop-of-blood",
+      "x": 0.8,
+      "y": 0.4,
+      "size": 150,
+      "at": "absorb"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "vitamin",
+     "text": "vitamin C = better absorption",
+     "style": "green",
+     "y": 0.22,
+     "rot": 3,
+     "fs": 50
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "vitamin",
+     "gain": 0.25
+    }
+   ]
+  }
+ ],
+ "sfxBoost": 3.3
+}

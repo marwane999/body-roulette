@@ -1,0 +1,533 @@
+{
+ "condition": "TYPE 2 DIABETES",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 1.5,
+ "hookSfx": [],
+ "roulette": {
+  "vivid": true,
+  "items": [
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "HEART ATTACK",
+    "icon": "anatomical-heart",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "TYPE 2 DIABETES",
+    "icon": "drop-of-blood",
+    "badge": "chart-increasing"
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "MONO",
+    "icon": "kiss-mark",
+    "badge": "microbe"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ],
+  "pick": "TYPE 2 DIABETES",
+  "landOn": "type",
+  "badgeOn": "24",
+  "big": true
+ },
+ "beats": [
+  {
+   "at": "7:00 a.m. Thirsty.",
+   "clock": "7:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "thirst",
+    "dawn": true,
+    "trips": 6,
+    "cues": {
+     "pee": "You peed"
+    }
+   },
+   "gauge": {
+    "label": "blood sugar",
+    "icon": "drop-of-blood",
+    "from": 0.5,
+    "to": 0.9,
+    "color": "#EF4452",
+    "dur": 80
+   },
+   "sfx": [
+    {
+     "name": "water",
+     "at": "Thirsty.",
+     "gain": 0.25,
+     "until": "Tired"
+    },
+    {
+     "name": "pop",
+     "at": "peed",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tired after",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "kitchen",
+    "coffee": true,
+    "cues": {
+     "blame": "You blame"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Tired",
+     "gain": 0.2
+    },
+    {
+     "name": "boing",
+     "at": "coffee.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Your body",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "pancreas",
+    "calm": true,
+    "note": "still making insulin"
+   },
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "insulin,",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "but your cells",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "key",
+    "rusty": true,
+    "cues": {
+     "key": "cells"
+    }
+   },
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "listening",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "The key works,",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "key",
+    "rusty": true,
+    "on": true,
+    "cues": {
+     "rust": "rusty."
+    }
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "rusty.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "And here's",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "alarm",
+    "label": "scary part",
+    "mood": "worried",
+    "cues": {
+     "on": "scary"
+    }
+   },
+   "sfx": [
+    {
+     "name": "siren",
+     "at": "scary",
+     "gain": 0.25,
+     "until": "One in three"
+    }
+   ]
+  },
+  {
+   "at": "One in three",
+   "bg": "lavender",
+   "visual": {
+    "type": "people",
+    "n": 3,
+    "hit": 1,
+    "cols": 3,
+    "hitMood": "worried",
+    "glow": true,
+    "size": 260
+   },
+   "stickers": [
+    {
+     "at": "American",
+     "text": "CDC now: 2 in 5",
+     "style": "yellow",
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "three",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "and most",
+   "bg": "lavender",
+   "visual": {
+    "type": "people",
+    "n": 3,
+    "hit": 1,
+    "cols": 3,
+    "hitMood": "sleepy",
+    "glow": true,
+    "size": 260
+   },
+   "stickers": [
+    {
+     "at": "most",
+     "text": "8 in 10 don't know",
+     "style": "red",
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -4,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "know",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "1:00",
+   "clock": "1:00 PM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "foot",
+    "days": 14,
+    "cues": {
+     "heal": "foot"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "cut",
+     "gain": 0.25
+    },
+    {
+     "name": "wrong",
+     "at": "heal.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "4:00",
+   "clock": "4:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "clinic",
+    "mode": "dx",
+    "tube": "A1C test",
+    "dx": "TYPE 2",
+    "dx2Label": "TEST",
+    "dx2": "A1C",
+    "cues": {
+     "test": "blood",
+     "dx": "Now you"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "blood",
+     "gain": 0.3
+    },
+    {
+     "name": "boom",
+     "at": "Now you",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Good news,",
+   "clock": "",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "key",
+    "cues": {
+     "key": "news,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "turned",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Moving more",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "person-walking",
+      "label": "move more"
+     },
+     {
+      "icon": "green-salad",
+      "label": "eat better"
+     }
+    ],
+    "cues": {
+     "s1": "Moving",
+     "s2": "eating"
+    }
+   },
+   "stickers": [
+    {
+     "at": "Moving",
+     "text": "risk cut in half",
+     "style": "green",
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "Moving",
+     "gain": 0.25
+    },
+    {
+     "name": "ding",
+     "at": "eating",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "So be honest,",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "zoom": true,
+    "leftIcon": "green-salad",
+    "leftLabel": "lifestyle",
+    "rightIcon": "dna",
+    "rightLabel": "genes",
+    "labelSize": 46,
+    "cues": {
+     "mom": "lifestyle",
+     "you": "lifestyle"
+    }
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "So be",
+     "gain": 0.3
+    },
+    {
+     "name": "boing",
+     "at": "lifestyle",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "or genes?",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "zoom": true,
+    "leftIcon": "green-salad",
+    "leftLabel": "lifestyle",
+    "rightIcon": "dna",
+    "rightLabel": "genes",
+    "labelSize": 46,
+    "ask": "PICK A SIDE",
+    "cues": {
+     "mom": "or genes?",
+     "you": "genes?",
+     "comment": "Comment"
+    }
+   },
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "genes?",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "Comment",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Tomorrow,",
+   "clock": "7:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "thirst",
+    "dawn": true,
+    "trips": 6,
+    "tag": "thirsty again",
+    "cues": {
+     "pee": "but now"
+    }
+   },
+   "sfx": [
+    {
+     "name": "water",
+     "at": "thirsty",
+     "gain": 0.25,
+     "until": "why."
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 50.5,
+  "ask": "Lifestyle or genes?",
+  "items": [
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "HEART ATTACK",
+    "icon": "anatomical-heart",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "MONO",
+    "icon": "kiss-mark",
+    "badge": "microbe"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ]
+ },
+ "cold": {
+  "until": "The roulette",
+  "bg": "yellow",
+  "visual": {
+   "type": "people",
+   "n": 3,
+   "hit": 1,
+   "cols": 3,
+   "hitMood": "worried",
+   "glow": true,
+   "size": 270,
+   "settled": true
+  },
+  "sfx": [
+   {
+    "name": "bell",
+    "at": "three",
+    "gain": 0.35
+   }
+  ],
+  "title": "1 IN 3 HAVE *THIS*",
+  "drop": 60
+ }
+}

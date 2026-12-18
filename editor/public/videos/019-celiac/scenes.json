@@ -1,0 +1,581 @@
+{
+ "condition": "CELIAC",
+ "hero": "her",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 2.4,
+ "hookSfx": [],
+ "roulette": {
+  "vivid": true,
+  "big": true,
+  "items": [
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "FIBROMYALGIA",
+    "icon": "face-exhaling",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "POTS",
+    "icon": "face-with-spiral-eyes",
+    "badge": "anatomical-heart"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "SICKLE CELL",
+    "icon": "drop-of-blood",
+    "badge": "crescent-moon"
+   },
+   {
+    "label": "CYSTIC FIBROSIS",
+    "icon": "lungs",
+    "badge": "droplet"
+   }
+  ],
+  "pick": "CELIAC",
+  "landOn": "celiac.",
+  "badgeOn": "24"
+ },
+ "cold": {
+  "until": "The roulette",
+  "bg": "yellow",
+  "visual": {
+   "type": "explain",
+   "kind": "lunch",
+   "doubt": true,
+   "cues": {
+    "pick": "won't save"
+   }
+  },
+  "sfx": [
+   {
+    "name": "pop",
+    "at": "Just",
+    "gain": 0.35
+   },
+   {
+    "name": "whoosh",
+    "at": "won't save",
+    "gain": 0.3
+   },
+   {
+    "name": "wrong",
+    "at": "you.",
+    "gain": 0.3
+   }
+  ],
+  "title": "POV: YOU HAVE *CELIAC*",
+  "scale": 0.9,
+  "drop": 50
+ },
+ "beats": [
+  {
+   "at": "And no,",
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "myth",
+    "myth": "DIET TREND",
+    "mythIcon": "green-salad",
+    "fact": "AUTOIMMUNE",
+    "factIcon": "dna",
+    "factSub": "not a food allergy",
+    "factColor": "#3D8BFD",
+    "cues": {
+     "bust": "it's not",
+     "fact": "it's autoimmune."
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "And no,",
+     "gain": 0.25
+    },
+    {
+     "name": "stamp",
+     "at": "it's not",
+     "gain": 0.35
+    },
+    {
+     "name": "boom",
+     "at": "it's autoimmune.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "8:00",
+   "clock": "8:00 AM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "toaster",
+    "cues": {
+     "pop": "toast from",
+     "mistake": "Big mistake."
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "toast from",
+     "gain": 0.35
+    },
+    {
+     "name": "alert",
+     "at": "Big mistake.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Inside,",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "villi",
+    "cues": {
+     "gluten": "gluten like",
+     "attack": "an attacker",
+     "hit": "hits your"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Inside,",
+     "gain": 0.25
+    },
+    {
+     "name": "zap",
+     "at": "an attacker",
+     "gain": 0.3
+    },
+    {
+     "name": "boom",
+     "at": "hits your",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "The villi,",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "villi",
+    "close": true,
+    "noGluten": true,
+    "cues": {
+     "soak": "soak up",
+     "flat": "get damaged,",
+     "carpet": "a carpet"
+    }
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "soak up",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "get damaged,",
+     "gain": 0.3
+    },
+    {
+     "name": "whoosh",
+     "at": "a carpet",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "10:00",
+   "clock": "10:00 AM",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "restroom",
+    "mood": "pain"
+   },
+   "stickers": [
+    {
+     "at": "bloating,",
+     "text": "some have NO gut symptoms",
+     "style": "white",
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -3,
+     "fs": 52
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "bloating,",
+     "gain": 0.25
+    },
+    {
+     "name": "heartbeat",
+     "at": "cramps,",
+     "gain": 0.3
+    },
+    {
+     "name": "stairs",
+     "at": "a sprint",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "By noon,",
+   "clock": "12:00 PM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "lowbat",
+    "cues": {
+     "drop": "you're exhausted."
+    }
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "By noon,",
+     "gain": 0.3
+    },
+    {
+     "name": "delete",
+     "at": "you're exhausted.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "About 1",
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "hundred",
+    "label": "1 in 100",
+    "icon": "bread",
+    "cues": {
+     "hit": "100 people"
+    }
+   },
+   "stickers": [
+    {
+     "at": "100 people",
+     "text": "more common in women",
+     "style": "yellow",
+     "x": 0.5,
+     "y": 0.69,
+     "rot": 3,
+     "fs": 52
+    }
+   ],
+   "sfx": [
+    {
+     "name": "count",
+     "at": "About 1",
+     "gain": 0.2
+    },
+    {
+     "name": "bell",
+     "at": "100 people",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Only about",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "known",
+    "cues": {
+     "hit": "30% are",
+     "rest": "are diagnosed."
+    }
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "30% are",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "are diagnosed.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "1:00",
+   "clock": "1:00 PM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "lunch",
+    "mood": "neutral",
+    "cues": {
+     "say": "with coworkers.",
+     "pick": "pick the croutons"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "Same advice,",
+     "gain": 0.35
+    },
+    {
+     "name": "whoosh",
+     "at": "pick the croutons",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "But even",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "villi",
+    "close": true,
+    "crumb": true,
+    "cues": {
+     "flat": "can damage"
+    }
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "even crumbs",
+     "gain": 0.3
+    },
+    {
+     "name": "boom",
+     "at": "can damage",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Asking the",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "zoom": false,
+    "say": "\"ANY GLUTEN IN THIS?\"",
+    "leftIcon": "magnifying-glass-tilted-left",
+    "leftLabel": "careful",
+    "rightIcon": "face-with-rolling-eyes",
+    "rightLabel": "difficult",
+    "labelSize": 50,
+    "ask": "PICK A SIDE",
+    "cues": {
+     "mom": "careful or",
+     "you": "difficult?",
+     "comment": "Comment below."
+    }
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "careful or",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "difficult?",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "Comment below.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Want to",
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "myth",
+    "mythLabel": "myth",
+    "myth": "CUT GLUTEN FIRST",
+    "mythIcon": "bread",
+    "factLabel": "do",
+    "fact": "GET TESTED FIRST",
+    "factIcon": "test-tube",
+    "factColor": "#3D8BFD",
+    "cues": {
+     "bust": "Don't cut",
+     "fact": "gluten first."
+    }
+   },
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "Don't cut",
+     "gain": 0.35
+    },
+    {
+     "name": "ding",
+     "at": "gluten first.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "The blood",
+   "clock": "",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "clinic",
+    "say": "KEEP EATING GLUTEN",
+    "youMood": "neutral",
+    "cues": {
+     "say": "blood test"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "blood test",
+     "gain": 0.35
+    },
+    {
+     "name": "click",
+     "at": "accurate",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "No cure",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "myth",
+    "mythLabel": "",
+    "myth": "A CURE",
+    "mythIcon": "pill",
+    "factLabel": "only treatment",
+    "fact": "GLUTEN-FREE FOR LIFE",
+    "factIcon": "green-salad",
+    "cues": {
+     "bust": "cure yet.",
+     "fact": "only treatment,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "cure yet.",
+     "gain": 0.3
+    },
+    {
+     "name": "success",
+     "at": "only treatment,",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tomorrow,",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "toaster",
+    "own": true,
+    "cues": {
+     "pop": "own toaster,",
+     "plate": "croutons never"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "own toaster,",
+     "gain": 0.35
+    },
+    {
+     "name": "correct",
+     "at": "croutons never",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 59.3,
+  "ask": "Careful or difficult?",
+  "items": [
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "FIBROMYALGIA",
+    "icon": "face-exhaling",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "POTS",
+    "icon": "face-with-spiral-eyes",
+    "badge": "anatomical-heart"
+   },
+   {
+    "label": "CYSTIC FIBROSIS",
+    "icon": "lungs",
+    "badge": "droplet"
+   },
+   {
+    "label": "SICKLE CELL",
+    "icon": "drop-of-blood",
+    "badge": "crescent-moon"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ]
+ }
+}

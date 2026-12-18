@@ -1,0 +1,708 @@
+{
+ "condition": "EPILEPSY",
+ "tail": 1.8,
+ "hook": {
+  "title": "24 HOURS WITH",
+  "mood": "shocked",
+  "anim": "none",
+  "cutoff": {
+   "text": "SO THEN I—",
+   "label": "YOU: OFFLINE",
+   "from": 3
+  }
+ },
+ "hookSfx": [
+  {
+   "name": "flatline",
+   "at": 0,
+   "gain": 0.12,
+   "until": "it."
+  },
+  {
+   "name": "boom",
+   "at": "epilepsy.",
+   "gain": 0.3
+  }
+ ],
+ "roulette": {
+  "items": [
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage"
+   },
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   },
+   {
+    "label": "EPILEPSY",
+    "icon": "high-voltage"
+   },
+   {
+    "label": "DIABETES",
+    "icon": "drop-of-blood"
+   },
+   {
+    "label": "STROKE",
+    "icon": "brain"
+   },
+   {
+    "label": "MONO",
+    "icon": "kiss-mark"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ],
+  "pick": "EPILEPSY",
+  "landOn": "epilepsy."
+ },
+ "beats": [
+  {
+   "at": "One in 26",
+   "visual": {
+    "type": "people",
+    "n": 26,
+    "hit": 1,
+    "cols": 6,
+    "size": 125,
+    "stagger": 0,
+    "glow": true
+   },
+   "stickers": [
+    {
+     "at": "26",
+     "text": "in a lifetime",
+     "style": "yellow",
+     "y": 0.2,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "26",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "and almost",
+   "visual": {
+    "type": "explain",
+    "kind": "group",
+    "chars": [
+     {
+      "x": 200,
+      "y": 860,
+      "size": 260,
+      "mood": "shocked",
+      "shirt": "#E8A33D",
+      "pain": "dangerously"
+     },
+     {
+      "x": 540,
+      "y": 860,
+      "size": 260,
+      "mood": "confused",
+      "shirt": "#3DBE6B",
+      "pain": "dangerously"
+     },
+     {
+      "x": 880,
+      "y": 860,
+      "size": 260,
+      "mood": "worried",
+      "shirt": "#B05FD8",
+      "pain": "dangerously"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "everyone",
+     "text": "would YOU know?",
+     "style": "red",
+     "y": 0.22,
+     "rot": 3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "dangerously",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "8:00",
+   "clock": "8:00 AM",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "props": [
+     {
+      "icon": "bus",
+      "x": 0.79,
+      "y": 0.4,
+      "size": 210,
+      "anim": "float"
+     }
+    ]
+   }
+  },
+  {
+   "at": "because most",
+   "clock": "8:04 AM",
+   "visual": {
+    "type": "char",
+    "mood": "sad",
+    "props": [
+     {
+      "icon": "automobile",
+      "x": 0.8,
+      "y": 0.38,
+      "size": 190,
+      "cross": true,
+      "at": "ban"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "ban",
+     "text": "rules vary by state",
+     "style": "white",
+     "y": 0.22,
+     "rot": -3,
+     "fs": 56
+    }
+   ]
+  },
+  {
+   "at": "Inside",
+   "visual": {
+    "type": "explain",
+    "kind": "storm",
+    "label": "tiny signals"
+   }
+  },
+  {
+   "at": "misfire",
+   "visual": {
+    "type": "explain",
+    "kind": "storm",
+    "on": true
+   },
+   "stickers": [
+    {
+     "at": "violent",
+     "text": "= a seizure",
+     "style": "yellow",
+     "y": 0.19,
+     "rot": 3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "misfire",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "1:00",
+   "clock": "1:00 PM",
+   "visual": {
+    "type": "char",
+    "mood": "happy",
+    "props": [
+     {
+      "icon": "sandwich",
+      "x": 0.8,
+      "y": 0.42,
+      "size": 180
+     },
+     {
+      "icon": "green-salad",
+      "x": 0.2,
+      "y": 0.42,
+      "size": 170,
+      "at": "coworkers,"
+     }
+    ]
+   }
+  },
+  {
+   "at": "and you smell",
+   "clock": "1:12 PM",
+   "visual": {
+    "type": "char",
+    "mood": "confused",
+    "props": [
+     {
+      "icon": "nose",
+      "x": 0.8,
+      "y": 0.36,
+      "size": 170,
+      "anim": "pulse"
+     },
+     {
+      "icon": "red-question-mark",
+      "x": 0.2,
+      "y": 0.32,
+      "size": 160,
+      "anim": "float",
+      "at": "nobody"
+     }
+    ]
+   }
+  },
+  {
+   "at": "That phantom",
+   "clock": "1:12 PM",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "sweat": true,
+    "props": [
+     {
+      "icon": "warning",
+      "x": 0.8,
+      "y": 0.34,
+      "size": 190,
+      "anim": "pulse",
+      "at": "aura,"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "phantom",
+     "text": "warning sign",
+     "style": "yellow",
+     "y": 0.22,
+     "rot": -3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "phantom",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "seconds later,",
+   "clock": "1:13 PM",
+   "visual": {
+    "type": "explain",
+    "kind": "fall",
+    "mood": "worried",
+    "cues": {
+     "fall": "hit",
+     "stiff": "rigid,",
+     "shake": "convulse."
+    },
+    "size": 460
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "floor,",
+     "gain": 0.3
+    },
+    {
+     "name": "zap",
+     "at": "convulse.",
+     "gain": 0.3
+    }
+   ],
+   "stickers": [
+    {
+     "at": "convulse.",
+     "text": "tonic-clonic",
+     "style": "yellow",
+     "y": 0.22,
+     "rot": -3,
+     "fs": 56
+    }
+   ]
+  },
+  {
+   "at": "Stop shoving",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "props": [
+     {
+      "icon": "spoon",
+      "x": 0.74,
+      "y": 0.38,
+      "size": 240,
+      "cross": true,
+      "at": "things"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "shoving",
+     "text": "NEVER",
+     "style": "red",
+     "y": 0.22,
+     "rot": -4,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "Stop",
+     "gain": 0.25
+    }
+   ],
+   "clock": "1:14 PM"
+  },
+  {
+   "at": "because you cannot",
+   "visual": {
+    "type": "icon",
+    "icon": "face-with-tongue",
+    "size": 400,
+    "anim": "pulse"
+   },
+   "stickers": [
+    {
+     "at": "cannot",
+     "text": "myth",
+     "style": "red",
+     "y": 0.2,
+     "rot": 4,
+     "big": true
+    }
+   ],
+   "clock": "1:14 PM"
+  },
+  {
+   "at": "and forcing",
+   "visual": {
+    "type": "icon",
+    "icon": "tooth",
+    "size": 360,
+    "anim": "shake"
+   },
+   "stickers": [
+    {
+     "at": "forcing",
+     "text": "broken teeth",
+     "style": "red",
+     "y": 0.2,
+     "rot": -3,
+     "big": true
+    }
+   ],
+   "clock": "1:14 PM"
+  },
+  {
+   "at": "Your coworker",
+   "visual": {
+    "type": "explain",
+    "kind": "group",
+    "chars": [
+     {
+      "x": 330,
+      "y": 1010,
+      "size": 330,
+      "mood": "pain",
+      "lean": 90
+     },
+     {
+      "x": 790,
+      "y": 820,
+      "size": 330,
+      "mood": "happy",
+      "shirt": "#3DBE6B"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "coworker",
+     "text": "do this",
+     "style": "green",
+     "y": 0.22,
+     "rot": 3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "right.",
+     "gain": 0.25
+    }
+   ],
+   "clock": "1:15 PM"
+  },
+  {
+   "at": "Cushion",
+   "visual": {
+    "type": "explain",
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "coat",
+      "label": "soft under head"
+     },
+     {
+      "icon": "bed",
+      "label": "on their side"
+     },
+     {
+      "icon": "stopwatch",
+      "label": "start a timer"
+     },
+     {
+      "icon": "telephone-receiver",
+      "label": "5+ min = 911",
+      "red": true
+     }
+    ],
+    "cues": {
+     "s1": "Cushion",
+     "s2": "roll",
+     "s3": "start"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "roll",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "start",
+     "gain": 0.3
+    }
+   ],
+   "clock": "1:15 PM"
+  },
+  {
+   "at": "past five",
+   "visual": {
+    "type": "explain",
+    "kind": "steps",
+    "on": 3,
+    "items": [
+     {
+      "icon": "coat",
+      "label": "soft under head"
+     },
+     {
+      "icon": "bed",
+      "label": "on their side"
+     },
+     {
+      "icon": "stopwatch",
+      "label": "start a timer"
+     },
+     {
+      "icon": "telephone-receiver",
+      "label": "5+ min = 911",
+      "red": true
+     }
+    ],
+    "cues": {
+     "s1": "past"
+    }
+   },
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "911.",
+     "gain": 0.3
+    }
+   ],
+   "clock": "1:16 PM"
+  },
+  {
+   "at": "You wake",
+   "clock": "1:20 PM",
+   "visual": {
+    "type": "explain",
+    "kind": "scramble",
+    "text": "HUH… WHAT?",
+    "mood": "confused",
+    "clear": true,
+    "fs": 58,
+    "bx": 300
+   }
+  },
+  {
+   "at": "missing time",
+   "clock": "1:20 PM",
+   "visual": {
+    "type": "char",
+    "mood": "sad",
+    "props": [
+     {
+      "icon": "alarm-clock",
+      "x": 0.8,
+      "y": 0.36,
+      "size": 180,
+      "anim": "shake"
+     },
+     {
+      "icon": "red-question-mark",
+      "x": 0.2,
+      "y": 0.32,
+      "size": 150,
+      "anim": "float",
+      "at": "never"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "time",
+     "text": "no memory of it",
+     "style": "white",
+     "y": 0.22,
+     "rot": -3,
+     "fs": 56
+    }
+   ]
+  },
+  {
+   "at": "Everyone blames",
+   "clock": "7:00 PM",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "props": [
+     {
+      "icon": "television",
+      "x": 0.76,
+      "y": 0.38,
+      "size": 220,
+      "anim": "pulse"
+     },
+     {
+      "icon": "high-voltage",
+      "x": 0.22,
+      "y": 0.32,
+      "size": 150,
+      "anim": "float",
+      "at": "flashing"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "flashing",
+     "text": "photosensitive",
+     "style": "yellow",
+     "y": 0.22,
+     "rot": 3,
+     "fs": 56
+    }
+   ]
+  },
+  {
+   "at": "yet they",
+   "visual": {
+    "type": "people",
+    "n": 100,
+    "hit": 3,
+    "cols": 10,
+    "size": 48,
+    "stagger": 0,
+    "glow": true
+   },
+   "stickers": [
+    {
+     "at": "3",
+     "text": "only 3%",
+     "style": "red",
+     "y": 0.66,
+     "rot": 3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "3",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "The real",
+   "clock": "9:00 PM",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 7,
+    "cols": 5,
+    "hitMood": "happy"
+   },
+   "stickers": [
+    {
+     "at": "control",
+     "text": "seizure-free",
+     "style": "green",
+     "y": 0.22,
+     "rot": 3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "7",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "because without",
+   "clock": "10:00 PM",
+   "visual": {
+    "type": "explain",
+    "kind": "scramble",
+    "text": "SO THEN I—",
+    "mood": "shocked",
+    "clear": true,
+    "fs": 58,
+    "bx": 470
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "erase",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 61.1,
+  "title": "NEXT ONE?"
+ }
+}

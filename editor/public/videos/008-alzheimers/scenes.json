@@ -1,0 +1,610 @@
+{
+  "condition": "ALZHEIMER'S",
+  "tail": 2.6,
+  "hook": {
+    "title": "24 HOURS WITH",
+    "mood": "neutral",
+    "anim": "none",
+    "deleting": {
+      "label": "DELETING: YOUR LIFE",
+      "from": 38
+    }
+  },
+  "hookSfx": [
+    {
+      "name": "tick",
+      "at": 0,
+      "gain": 0.3,
+      "until": "notice."
+    },
+    {
+      "name": "boom",
+      "at": "deleting",
+      "gain": 0.3
+    }
+  ],
+  "roulette": {
+    "items": [
+      {
+        "label": "MIGRAINE",
+        "icon": "face-with-head-bandage"
+      },
+      {
+        "label": "FLU",
+        "icon": "face-with-thermometer"
+      },
+      {
+        "label": "EPILEPSY",
+        "icon": "high-voltage"
+      },
+      {
+        "label": "ALZHEIMER'S",
+        "icon": "older-person"
+      },
+      {
+        "label": "DIABETES",
+        "icon": "drop-of-blood"
+      },
+      {
+        "label": "STROKE",
+        "icon": "brain"
+      },
+      {
+        "label": "ASTHMA",
+        "icon": "lungs"
+      },
+      {
+        "label": "MONO",
+        "icon": "kiss-mark"
+      }
+    ],
+    "pick": "ALZHEIMER'S",
+    "landOn": "deleting"
+  },
+  "beats": [
+    {
+      "at": "20",
+      "visual": {
+        "type": "explain",
+        "kind": "memories",
+        "from": 0,
+        "to": 2
+      },
+      "stickers": [
+        {
+          "at": "20",
+          "text": "up to 20 yrs early",
+          "style": "yellow",
+          "y": 0.16,
+          "rot": 3,
+          "fs": 56
+        }
+      ],
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "20",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "7:00",
+      "clock": "7:00 AM",
+      "visual": {
+        "type": "char",
+        "mood": "sleepy",
+        "props": [
+          {
+            "icon": "bed",
+            "x": 0.78,
+            "y": 0.6,
+            "size": 190
+          },
+          {
+            "icon": "alarm-clock",
+            "x": 0.2,
+            "y": 0.32,
+            "size": 150,
+            "anim": "shake"
+          }
+        ]
+      }
+    },
+    {
+      "at": "don't",
+      "clock": "7:01 AM",
+      "visual": {
+        "type": "char",
+        "mood": "confused",
+        "props": [
+          {
+            "icon": "red-question-mark",
+            "x": 0.8,
+            "y": 0.32,
+            "size": 170,
+            "anim": "pulse",
+            "at": "whose"
+          },
+          {
+            "icon": "house",
+            "x": 0.2,
+            "y": 0.34,
+            "size": 150,
+            "at": "house"
+          }
+        ]
+      },
+      "stickers": [
+        {
+          "at": "whose",
+          "text": "where am I?",
+          "style": "white",
+          "y": 0.24,
+          "rot": 4
+        }
+      ]
+    },
+    {
+      "at": "surrounded",
+      "clock": "7:03 AM",
+      "visual": {
+        "type": "char",
+        "mood": "worried",
+        "props": [
+          {
+            "icon": "memo",
+            "x": 0.18,
+            "y": 0.3,
+            "size": 150,
+            "anim": "float"
+          },
+          {
+            "icon": "memo",
+            "x": 0.82,
+            "y": 0.3,
+            "size": 150,
+            "anim": "float"
+          },
+          {
+            "icon": "memo",
+            "x": 0.2,
+            "y": 0.62,
+            "size": 140,
+            "anim": "float",
+            "at": "sticky"
+          },
+          {
+            "icon": "memo",
+            "x": 0.8,
+            "y": 0.62,
+            "size": 140,
+            "anim": "float",
+            "at": "notes."
+          }
+        ]
+      }
+    },
+    {
+      "at": "By 9:00",
+      "clock": "9:00 AM",
+      "visual": {
+        "type": "char",
+        "mood": "happy",
+        "props": [
+          {
+            "icon": "coat",
+            "x": 0.8,
+            "y": 0.36,
+            "size": 170
+          }
+        ]
+      }
+    },
+    {
+      "at": "walk",
+      "clock": "9:05 AM",
+      "visual": {
+        "type": "char",
+        "mood": "neutral",
+        "props": [
+          {
+            "icon": "baguette-bread",
+            "x": 0.8,
+            "y": 0.36,
+            "size": 180,
+            "anim": "float",
+            "at": "bread"
+          },
+          {
+            "icon": "person-walking",
+            "x": 0.2,
+            "y": 0.36,
+            "size": 150
+          }
+        ]
+      }
+    },
+    {
+      "at": "freeze",
+      "clock": "9:12 AM",
+      "visual": {
+        "type": "explain",
+        "kind": "scramble",
+        "text": "WAIT… WHY?",
+        "mood": "confused",
+        "clear": true,
+        "fs": 58,
+        "bx": 300
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": "freeze",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Forgetting",
+      "visual": {
+        "type": "explain",
+        "kind": "scramble",
+        "text": "OH, EMMA!",
+        "clear": true,
+        "mood": "happy"
+      },
+      "stickers": [
+        {
+          "at": "normal.",
+          "text": "normal",
+          "style": "green",
+          "y": 0.27,
+          "rot": 3,
+          "big": true
+        }
+      ],
+      "sfx": [
+        {
+          "name": "correct",
+          "at": "normal.",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Losing",
+      "visual": {
+        "type": "explain",
+        "kind": "memories",
+        "from": 0,
+        "to": 1
+      },
+      "stickers": [
+        {
+          "at": "learned",
+          "text": "1st sign",
+          "style": "red",
+          "y": 0.17,
+          "rot": -3,
+          "big": true
+        }
+      ],
+      "sfx": [
+        {
+          "name": "alert",
+          "at": "learned",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "the part",
+      "visual": {
+        "type": "explain",
+        "kind": "hippo",
+        "label": "memory builder",
+        "cues": {
+          "fail": "already"
+        }
+      },
+      "stickers": [],
+      "sfx": [
+        {
+          "name": "wrong",
+          "at": "failing.",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Noon,",
+      "clock": "12:00 PM",
+      "visual": {
+        "type": "char",
+        "mood": "happy",
+        "props": [
+          {
+            "icon": "woman",
+            "x": 0.77,
+            "y": 0.34,
+            "size": 170,
+            "at": "daughter"
+          },
+          {
+            "icon": "mobile-phone",
+            "x": 0.2,
+            "y": 0.34,
+            "size": 150,
+            "anim": "shake",
+            "at": "calls."
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "name": "ding",
+          "at": "calls.",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Her",
+      "clock": "12:01 PM",
+      "visual": {
+        "type": "explain",
+        "kind": "scramble",
+        "text": "EM… EMM…?",
+        "mood": "sad",
+        "clear": true,
+        "fs": 58,
+        "bx": 300
+      }
+    },
+    {
+      "at": "6:00",
+      "clock": "6:00 PM",
+      "visual": {
+        "type": "char",
+        "mood": "worried",
+        "props": [
+          {
+            "icon": "sunset",
+            "x": 0.8,
+            "y": 0.32,
+            "size": 190,
+            "at": "darkness"
+          },
+          {
+            "icon": "crescent-moon",
+            "x": 0.2,
+            "y": 0.3,
+            "size": 140,
+            "anim": "float",
+            "at": "hits"
+          }
+        ]
+      }
+    },
+    {
+      "at": "pure",
+      "clock": "6:04 PM",
+      "visual": {
+        "type": "char",
+        "mood": "shocked",
+        "props": [
+          {
+            "icon": "sunset",
+            "x": 0.82,
+            "y": 0.3,
+            "size": 150
+          }
+        ],
+        "anim": "shake",
+        "sweat": true
+      },
+      "gauge": {
+        "label": "panic",
+        "icon": "warning",
+        "from": 0.3,
+        "to": 0.9,
+        "color": "#EF4452"
+      },
+      "stickers": [
+        {
+          "at": "sundowning",
+          "text": "sundowning",
+          "style": "yellow",
+          "y": 0.22,
+          "rot": -4,
+          "big": true
+        }
+      ],
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "pure",
+          "gain": 0.3,
+          "until": "Yet"
+        }
+      ]
+    },
+    {
+      "at": "scrambles",
+      "visual": {
+        "type": "explain",
+        "kind": "scramble",
+        "text": "WHERE AM I?",
+        "mood": "shocked",
+        "clear": true,
+        "fs": 58,
+        "bx": 300
+      }
+    },
+    {
+      "at": "Yet",
+      "clock": "9:00 PM",
+      "visual": {
+        "type": "char",
+        "mood": "tired",
+        "props": [
+          {
+            "icon": "couch-and-lamp",
+            "x": 0.8,
+            "y": 0.36,
+            "size": 190
+          }
+        ]
+      }
+    },
+    {
+      "at": "someone",
+      "clock": "9:02 PM",
+      "visual": {
+        "type": "char",
+        "mood": "neutral",
+        "props": [
+          {
+            "icon": "radio",
+            "x": 0.8,
+            "y": 0.36,
+            "size": 180,
+            "anim": "pulse"
+          },
+          {
+            "icon": "musical-notes",
+            "x": 0.22,
+            "y": 0.3,
+            "size": 150,
+            "anim": "float",
+            "at": "song"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "name": "oldsong",
+          "at": "someone",
+          "gain": 0.8,
+          "until": "today"
+        }
+      ]
+    },
+    {
+      "at": "and you",
+      "clock": "9:03 PM",
+      "visual": {
+        "type": "char",
+        "mood": "happy",
+        "props": [
+          {
+            "icon": "microphone",
+            "x": 0.8,
+            "y": 0.4,
+            "size": 170
+          },
+          {
+            "icon": "musical-notes",
+            "x": 0.2,
+            "y": 0.3,
+            "size": 160,
+            "anim": "float"
+          },
+          {
+            "icon": "musical-notes",
+            "x": 0.82,
+            "y": 0.24,
+            "size": 130,
+            "anim": "float"
+          }
+        ]
+      },
+      "stickers": []
+    },
+    {
+      "at": "because",
+      "visual": {
+        "type": "explain",
+        "kind": "memories",
+        "from": 5,
+        "to": 5,
+        "keep": "musical-notes",
+        "vault": true,
+        "bar": false
+      },
+      "stickers": [
+        {
+          "at": "spares",
+          "text": "tends to be spared",
+          "style": "yellow",
+          "y": 0.22,
+          "rot": -3,
+          "fs": 56
+        }
+      ]
+    },
+    {
+      "at": "by 11:00",
+      "clock": "11:00 PM",
+      "visual": {
+        "type": "char",
+        "mood": "sleepy",
+        "props": [
+          {
+            "icon": "bed",
+            "x": 0.8,
+            "y": 0.6,
+            "size": 180
+          },
+          {
+            "icon": "crescent-moon",
+            "x": 0.2,
+            "y": 0.3,
+            "size": 140,
+            "anim": "float"
+          }
+        ]
+      }
+    },
+    {
+      "at": "today",
+      "clock": "11:01 PM",
+      "visual": {
+        "type": "explain",
+        "kind": "memories",
+        "from": 1,
+        "to": 5,
+        "keep": "musical-notes"
+      },
+      "sfx": [
+        {
+          "name": "drop",
+          "at": "vanishes,",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "leaving",
+      "clock": "11:02 PM",
+      "visual": {
+        "type": "explain",
+        "kind": "memories",
+        "from": 5,
+        "to": 5,
+        "keep": "musical-notes",
+        "vault": true
+      }
+    }
+  ],
+  "outro": {
+    "at": 50.3,
+    "title": "NEXT ONE?"
+  },
+  "dusk": {
+    "from": "darkness",
+    "to": "Yet",
+    "opacity": 0.55
+  }
+}

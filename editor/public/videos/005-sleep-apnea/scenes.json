@@ -1,0 +1,618 @@
+{
+ "condition": "SLEEP APNEA",
+ "bgPerBeat": true,
+ "introBg": "lavender",
+ "outroBg": "pink",
+ "hook": {
+  "kicker": "COULD YOU SURVIVE",
+  "title": "24 HOURS WITH",
+  "mood": "sick",
+  "marks": [
+   "choke"
+  ],
+  "anim": "shake",
+  "monitor": {
+   "from": 7
+  }
+ },
+ "roulette": {
+  "items": [
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   },
+   {
+    "label": "SLEEP APNEA",
+    "icon": "sleeping-face"
+   },
+   {
+    "label": "EPILEPSY",
+    "icon": "high-voltage"
+   },
+   {
+    "label": "DIABETES",
+    "icon": "drop-of-blood"
+   },
+   {
+    "label": "INSOMNIA",
+    "icon": "owl"
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage"
+   }
+  ],
+  "pick": "SLEEP APNEA",
+  "landOn": "hours"
+ },
+ "beats": [
+  {
+   "at": "Most",
+   "bg": "lavender",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 8,
+    "cols": 5
+   },
+   "stickers": [
+    {
+     "at": "know.",
+     "text": "80%+ undiagnosed",
+     "style": "red",
+     "y": 0.27,
+     "rot": -4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "know.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "11 PM",
+   "clock": "11:00 PM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "sleepy",
+    "props": [
+     {
+      "icon": "bed",
+      "x": 0.2,
+      "y": 0.58,
+      "size": 170
+     },
+     {
+      "icon": "crescent-moon",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 150,
+      "anim": "float"
+     }
+    ]
+   }
+  },
+  {
+   "at": "your throat",
+   "clock": "11:42 PM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "airway",
+    "cues": {
+     "collapse": "collapses"
+    },
+    "props": [
+     {
+      "icon": "cup-with-straw",
+      "x": 0.85,
+      "y": 0.3,
+      "size": 150,
+      "at": "straw."
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "collapses",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "You snore",
+   "clock": "12:15 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "breath",
+    "cues": {
+     "flat": "silence."
+    }
+   },
+   "sfx": [
+    {
+     "name": "snore",
+     "at": "snore",
+     "gain": 0.45,
+     "until": "silence."
+    },
+    {
+     "name": "snore",
+     "at": "chainsaw...",
+     "gain": 0.45,
+     "until": "silence."
+    },
+    {
+     "name": "snore",
+     "at": "then",
+     "gain": 0.45,
+     "until": "silence."
+    }
+   ]
+  },
+  {
+   "at": "No breath",
+   "clock": "12:16 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "breath",
+    "flat": true,
+    "timer": true,
+    "cues": {
+     "t10": "10",
+     "t60": "minute."
+    }
+   },
+   "gauge": {
+    "label": "oxygen",
+    "icon": "lungs",
+    "from": 0.7,
+    "to": 0.2,
+    "color": "#EF4452"
+   },
+   "quiet": true
+  },
+  {
+   "at": "Your brain",
+   "clock": "12:17 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "breath",
+    "flat": true,
+    "cues": {
+     "jolt": "jolts"
+    }
+   },
+   "stickers": [
+    {
+     "at": "remember.",
+     "text": "zero memory of it",
+     "style": "yellow",
+     "y": 0.67,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "jolts",
+     "gain": 0.3
+    },
+    {
+     "name": "gasp",
+     "at": "jolts",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "at": "In severe",
+   "clock": "1:30 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "events",
+    "n": 32
+   },
+   "stickers": [
+    {
+     "at": "hour.",
+     "text": "all night long",
+     "style": "red",
+     "y": 0.67,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "count",
+     "at": "In",
+     "gain": 0.3
+    },
+    {
+     "name": "count",
+     "at": "cases,",
+     "gain": 0.3
+    },
+    {
+     "name": "count",
+     "at": "30",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "3 AM",
+   "clock": "3:00 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "sleepy",
+    "anim": "shake",
+    "sweat": true,
+    "marks": [
+     "choke"
+    ],
+    "props": [
+     {
+      "icon": "woman",
+      "x": 0.8,
+      "y": 0.36,
+      "size": 220,
+      "anim": "shake"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "partner",
+     "text": "tag the loudest snorer",
+     "style": "white",
+     "y": 0.67,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "shakes",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "7 AM",
+   "clock": "7:00 AM",
+   "bg": "yellow",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "props": [
+     {
+      "icon": "alarm-clock",
+      "x": 0.2,
+      "y": 0.3,
+      "size": 160,
+      "anim": "shake"
+     },
+     {
+      "icon": "low-battery",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 150,
+      "anim": "shake",
+      "at": "wrecked."
+     }
+    ]
+   },
+   "gauge": {
+    "label": "energy",
+    "icon": "low-battery",
+    "from": 0.5,
+    "to": 0.08,
+    "color": "#EF4452"
+   },
+   "stickers": [
+    {
+     "at": "8",
+     "text": "8 hours... for nothing",
+     "style": "white",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "7",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "2 PM",
+   "clock": "2:00 PM",
+   "bg": "sky",
+   "visual": {
+    "type": "char",
+    "mood": "sleepy",
+    "lean": 14,
+    "props": [
+     {
+      "icon": "laptop",
+      "x": 0.22,
+      "y": 0.6,
+      "size": 160
+     },
+     {
+      "icon": "zzz",
+      "x": 0.78,
+      "y": 0.3,
+      "size": 140,
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "meeting.",
+     "text": "daytime sleepiness",
+     "style": "yellow",
+     "y": 0.67,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "at": "Driving",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "compare",
+    "a": {
+     "icon": "sleeping-face",
+     "label": "untreated apnea",
+     "value": 250,
+     "text": "x2.5"
+    },
+    "b": {
+     "icon": "automobile",
+     "label": "other drivers",
+     "value": 100,
+     "text": "x1"
+    }
+   },
+   "stickers": [
+    {
+     "at": "crash",
+     "text": "crash risk",
+     "style": "red",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "doubles.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "And no",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "versus"
+   },
+   "stickers": [
+    {
+     "at": "men.",
+     "text": "myth",
+     "style": "red",
+     "big": true,
+     "y": 0.27,
+     "rot": -5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "no,",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Young",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "versus",
+    "her": true,
+    "cues": {
+     "her": "Young",
+     "chips": "too,"
+    },
+    "chips": [
+     {
+      "icon": "low-battery",
+      "text": "always tired"
+     },
+     {
+      "icon": "owl",
+      "text": "can't sleep"
+     },
+     {
+      "icon": "face-with-head-bandage",
+      "text": "morning headaches"
+     }
+    ]
+   }
+  },
+  {
+   "at": "9 PM",
+   "clock": "9:00 PM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "marks": [
+     "sensors"
+    ]
+   },
+   "stickers": [
+    {
+     "at": "test.",
+     "text": "sleep study",
+     "style": "white",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "Verdict",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "events",
+    "n": 32,
+    "full": true,
+    "cues": {
+     "stamp": "severe"
+    }
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "severe",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "A mask",
+   "bg": "mint",
+   "visual": {
+    "type": "char",
+    "mood": "sleepy",
+    "marks": [
+     "cpap"
+    ]
+   },
+   "gauge": {
+    "label": "oxygen",
+    "icon": "lungs",
+    "from": 0.3,
+    "to": 1,
+    "color": "#3DBE6B"
+   },
+   "stickers": [],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "mask",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "keeps",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "airway",
+    "collapsed": true,
+    "cues": {
+     "open": "throat"
+    }
+   },
+   "stickers": [
+    {
+     "at": "open.",
+     "text": "CPAP",
+     "style": "green",
+     "y": 0.67,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "success",
+     "at": "open.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tonight",
+   "clock": "10:30 PM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "props": [
+     {
+      "icon": "sleeping-face",
+      "x": 0.8,
+      "y": 0.36,
+      "size": 200
+     },
+     {
+      "icon": "red-question-mark",
+      "x": 0.2,
+      "y": 0.32,
+      "size": 150,
+      "at": "do",
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "stop",
+     "text": "send this to them",
+     "style": "green",
+     "y": 0.67,
+     "rot": -3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": "So, what",
+  "title": "NEXT ONE?"
+ },
+ "hookSfx": [
+  {
+   "name": "flatline",
+   "at": 0,
+   "gain": 0.22,
+   "until": "hours"
+  },
+  {
+   "name": "gasp",
+   "at": "hours",
+   "gain": 0.4
+  }
+ ]
+}

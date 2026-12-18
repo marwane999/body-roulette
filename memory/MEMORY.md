@@ -1,0 +1,18 @@
+- [@legal_ou_pas is the user's own channel](legal-ou-pas-is-users-channel.md) — French videos may be copied frame by frame into English
+- [Critic, not yes-machine](critic-not-yes-machine.md) — judge every topic/script/visual with reasons before acting; hard truth
+- [Agree before building](agree-before-building.md) — show topic + script, wait for go before voice/video
+- [Target US audience](target-us-audience.md) — US target; UK back to 15-25% on 021/024/025, flag it again
+- [Expert video rules](expert-video-rules.md) — topic>script>hook>animation, comment-war line, detail, colors, moving camera, no bugs, analytics
+- [Real SFX, not synthesized](sfx-download-not-synth.md) — download SFX (Drive lib, CC0 sites), every scene gets one, audible under voice
+- [Analytics folders + pre-read](analytics-folders.md) — Drive Analytics/<NNN-slug> per video; read last 2 videos' analytics before a new one
+- [Wheel look + opener history](roulette-look-and-cold-open.md) — purple wheel stays; cold open REPLACED 2026-12-12 by wheel-first
+- [Verify before paste-ready](verify-before-paste-ready.md) — user records instantly; source-check before showing a clean script
+- [Free TikTok data route](tiktok-data-free-route.md) — yt-dlp for stats, Firecrawl scrapecreators for comments; direct TikTok API blocked
+- [Growth rules from 018 on](growth-rules-2026-12-12.md) — follow CTA + pinned vote, share/save beat, stigma/sign frame 0, topic filter, misspelling tag
+- [022-025 all flopped](next-videos-ibd-hypoglycemia.md) — 258-699 views; Studio read 2026-12-18: tested, not expanded; main suspect = no disease name on frame 0
+- [Young chronic topics win](audience-young-chronic.md) — eczema/PCOS/endo win, old-age topics flop; open requests: sickle cell (promised), CF, celiac, POTS
+- [Phone clock = LA time](phone-clock-la-time.md) — user in Morocco, phone/TikTok screenshots in LA time; give both
+- [Competitors Dec 2026](competitors-dec-2026.md) — ~15 format clones; @krhny_70 548k median, @wakeup3d 2-4M; why they beat us
+- [New template 2026-12-12](new-template-2026-12-12.md) — copy krhny_70 beats + caption, US, purple, say "disease wheel"; measure vs PCOS 73%/40%; 0 for 4 as of 12-18; 026 reverts to the POV-name opener (user yes)
+- [VideoHub removed](videohub-removed.md) — deleted 2026-12-15 at user request; never suggest it again, render with plain Remotion
+- [Body Wheel + silent follow ending](brand-body-wheel-and-ending.md) — name Body Wheel (@bodyroulette kept), real pfp; every video ends with FOLLOW FOR MORE phone tap

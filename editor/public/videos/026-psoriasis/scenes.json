@@ -1,0 +1,594 @@
+{
+ "condition": "Psoriasis",
+ "hero": "him",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 3.3,
+ "noOutro": true,
+ "cold": {
+  "until": "The wheel",
+  "bg": "yellow",
+  "title": "POV: YOU HAVE *PSORIASIS*",
+  "scale": 0.9,
+  "drop": 60,
+  "visual": {
+   "type": "explain",
+   "kind": "handshake",
+   "cues": {
+    "pull": "pulling her"
+   }
+  },
+  "sfx": [
+   {
+    "name": "cloth",
+    "at": 0.1,
+    "gain": 0.4
+   },
+   {
+    "name": "whoosh",
+    "at": "pulling her",
+    "gain": 0.3
+   }
+  ]
+ },
+ "roulette": {
+  "vivid": true,
+  "big": true,
+  "items": [
+   {
+    "label": "CELIAC",
+    "icon": "d-celiac"
+   },
+   {
+    "label": "POTS",
+    "icon": "d-pots"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "d-asthma"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "d-lupus"
+   },
+   {
+    "label": "ALOPECIA",
+    "icon": "d-alopecia"
+   },
+   {
+    "label": "PSORIASIS",
+    "icon": "d-psoriasis"
+   },
+   {
+    "label": "ENDO",
+    "icon": "d-endo"
+   },
+   {
+    "label": "ANEMIA",
+    "icon": "d-anemia"
+   }
+  ],
+  "pick": "PSORIASIS",
+  "landOn": "psoriasis.",
+  "badgeOn": "24",
+  "landZoom": 0.12
+ },
+ "outro": {
+  "at": 61.4,
+  "title": "FOLLOW FOR MORE"
+ },
+ "beats": [
+  {
+   "at": "7 AM.",
+   "clock": "7:00 AM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "pillow",
+    "cues": {}
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "7 AM.",
+     "gain": 0.2
+    },
+    {
+     "name": "cloth",
+     "at": "Flakes on",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "flakes on your hoodie.",
+   "clock": "7:00 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "hoodie",
+    "cues": {
+     "not": "not just"
+    }
+   },
+   "sfx": [
+    {
+     "name": "cloth",
+     "at": "flakes on",
+     "gain": 0.4
+    },
+    {
+     "name": "wrong",
+     "at": "just dandruff.",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Healthy skin",
+   "clock": "",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "turnover",
+    "cues": {
+     "yours": "Yours does",
+     "days": "days."
+    }
+   },
+   "sfx": [
+    {
+     "name": "tick",
+     "at": "about a",
+     "gain": 0.3
+    },
+    {
+     "name": "tick",
+     "at": "to renew",
+     "gain": 0.3
+    },
+    {
+     "name": "zap",
+     "at": "Yours does",
+     "gain": 0.3
+    },
+    {
+     "name": "boom",
+     "at": "days.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Dead cells",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "pile",
+    "cues": {
+     "pile": "pile up",
+     "thick": "thick, scaly",
+     "scaly": "scaly patches,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "pile up",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "thick, scaly",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "like a printer",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "skinprinter",
+    "cues": {}
+   },
+   "sfx": [
+    {
+     "name": "printer",
+     "at": "like a",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "at": "10 AM.",
+   "clock": "10:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "cashier",
+    "cues": {
+     "see": "your knuckles"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "The cashier",
+     "gain": 0.2
+    },
+    {
+     "name": "gasp",
+     "at": "knuckles and",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "and drops",
+   "clock": "10:00 AM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "coins",
+    "cues": {}
+   },
+   "sfx": [
+    {
+     "name": "coins",
+     "at": "drops your",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "at": "But nobody",
+   "clock": "",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "nogerms",
+    "cues": {
+     "zero": "can catch"
+    }
+   },
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "can catch",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Noon.",
+   "clock": "12:00 PM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "triggers",
+    "cues": {
+     "stress": "Stress?",
+     "cut": "A cut?",
+     "strep": "Maybe strep"
+    }
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "Noon.",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "Stress?",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "A cut?",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Maybe strep",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "strep",
+    "cues": {
+     "yes": "Yes, a"
+    }
+   },
+   "sfx": [
+    {
+     "name": "gulp",
+     "at": "Maybe strep",
+     "gain": 0.35
+    },
+    {
+     "name": "zap",
+     "at": "Yes, a",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "3 PM.",
+   "clock": "3:00 PM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "finger",
+    "cues": {
+     "swollen": "swollen."
+    }
+   },
+   "sfx": [
+    {
+     "name": "keys",
+     "at": "3 PM.",
+     "gain": 0.25
+    },
+    {
+     "name": "heartbeat",
+     "at": "is swollen.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "About 1",
+   "clock": "",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "waiting",
+    "cues": {
+     "hit": "1 in",
+     "joint": "arthritis."
+    }
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "1 in",
+     "gain": 0.25
+    },
+    {
+     "name": "boom",
+     "at": "arthritis.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Save this:",
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "savecard",
+    "cues": {
+     "flakes": "flakes, dents",
+     "dents": "dents in",
+     "joints": "sore joints."
+    }
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": "Save this:",
+     "gain": 0.4
+    },
+    {
+     "name": "pop",
+     "at": "flakes, dents",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "dents in",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "sore joints.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Tell a",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "xray",
+    "cues": {
+     "damage": "damage can",
+     "perm": "be permanent."
+    }
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": "Tell a",
+     "gain": 0.35
+    },
+    {
+     "name": "alert",
+     "at": "damage can",
+     "gain": 0.2
+    },
+    {
+     "name": "stamp",
+     "at": "be permanent.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "7 PM.",
+   "clock": "7:00 PM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "psodate",
+    "cues": {
+     "hide": "Hide your",
+     "tell": "tell them?"
+    }
+   },
+   "sfx": [
+    {
+     "name": "cutlery",
+     "at": "7 PM.",
+     "gain": 0.3
+    },
+    {
+     "name": "cloth",
+     "at": "Hide your",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "tell them?",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "No cure",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "treat",
+    "cues": {
+     "creams": "creams, light",
+     "light": "light therapy",
+     "meds": "newer medicines",
+     "calm": "calm it"
+    }
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "creams, light",
+     "gain": 0.3
+    },
+    {
+     "name": "click",
+     "at": "light therapy",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "newer medicines",
+     "gain": 0.3
+    },
+    {
+     "name": "success",
+     "at": "calm it",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tomorrow, someone",
+   "clock": "",
+   "bg": "lime",
+   "visual": {
+    "type": "explain",
+    "kind": "pullaway",
+    "cues": {
+     "pull": "pull away."
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "pull away.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "You can't",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "grouphug",
+    "cues": {
+     "hug": "can't catch"
+    }
+   },
+   "sfx": [
+    {
+     "name": "cloth",
+     "at": "can't catch",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "So shake",
+   "clock": "",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "handshake",
+    "cues": {
+     "shake": "shake the"
+    },
+    "end": true
+   },
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "shake the",
+     "gain": 0.3
+    },
+    {
+     "name": "success",
+     "at": "the hand.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": 61.4,
+   "clock": "",
+   "bg": "blue",
+   "visual": {
+    "type": "explain",
+    "kind": "follow",
+    "cues": {
+     "spin": 61.5,
+     "tap": 62.4
+    },
+    "title": "FOLLOW\nFOR MORE"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 61.449999999999996,
+     "gain": 0.3
+    },
+    {
+     "name": "click",
+     "at": 62.4,
+     "gain": 0.4
+    }
+   ]
+  }
+ ]
+}

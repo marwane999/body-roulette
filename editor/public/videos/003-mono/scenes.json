@@ -1,0 +1,984 @@
+{
+ "condition": "MONO",
+ "roulette": {
+  "items": [
+   {
+    "label": "INSOMNIA",
+    "icon": "owl"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   },
+   {
+    "label": "POLLEN ALLERGY",
+    "icon": "cherry-blossom"
+   },
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "COLOR BLINDNESS",
+    "icon": "eye",
+    "cross": true
+   },
+   {
+    "label": "SLEEP APNEA",
+    "icon": "sleeping-face"
+   },
+   {
+    "label": "MONO",
+    "icon": "kiss-mark"
+   },
+   {
+    "label": "ACNE",
+    "icon": "face-with-medical-mask"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ],
+  "pick": "MONO",
+  "landOn": "mono",
+  "badgeOn": "24"
+ },
+ "beats": [
+  {
+   "at": "The kissing",
+   "clock": "7:00 AM",
+   "visual": {
+    "type": "icon",
+    "icon": "kissing-face-with-closed-eyes",
+    "size": 400,
+    "anim": "beat",
+    "props": [
+     {
+      "icon": "kiss-mark",
+      "x": 0.5,
+      "y": 0.31,
+      "size": 120,
+      "anim": "pulse"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "The kissing",
+     "text": "the kissing disease",
+     "style": "red",
+     "y": 0.24,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "because it spreads",
+   "clock": "7:00 AM",
+   "visual": {
+    "type": "icon",
+    "icon": "kissing-face-with-closed-eyes",
+    "size": 400,
+    "anim": "beat",
+    "props": [
+     {
+      "icon": "microbe",
+      "x": 0.72,
+      "y": 0.52,
+      "size": 130,
+      "anim": "spin",
+      "at": "saliva"
+     },
+     {
+      "icon": "cup-with-straw",
+      "x": 0.25,
+      "y": 0.52,
+      "size": 120
+     }
+    ]
+   },
+   "gauge": {
+    "label": "spreads through saliva",
+    "icon": "microbe",
+    "from": 0.2,
+    "to": 0.85,
+    "color": "#EF4452"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "saliva",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Your alarm",
+   "clock": "7:02 AM",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "props": [
+     {
+      "icon": "alarm-clock",
+      "x": 0.74,
+      "y": 0.34,
+      "size": 150,
+      "anim": "shake",
+      "at": "alarm"
+     }
+    ]
+   },
+   "gauge": {
+    "label": "energy",
+    "icon": "high-voltage",
+    "from": 0.4,
+    "to": 0.2,
+    "color": "#FFD23F"
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "alarm",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "You feel like",
+   "clock": "7:16 AM",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "sweat": true,
+    "props": [
+     {
+      "icon": "alarm-clock",
+      "x": 0.74,
+      "y": 0.34,
+      "size": 150
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "marathon",
+     "text": "marathon?",
+     "style": "yellow",
+     "y": 0.25,
+     "x": 0.38,
+     "rot": -4
+    }
+   ],
+   "gauge": {
+    "label": "energy",
+    "icon": "high-voltage",
+    "from": 0.2,
+    "to": 0.05,
+    "color": "#EF4452"
+   }
+  },
+  {
+   "at": "Your throat",
+   "clock": "7:31 AM",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "marks": [
+     "throat"
+    ],
+    "anim": "shake"
+   },
+   "stickers": [
+    {
+     "at": "burns",
+     "text": "it burns",
+     "style": "red",
+     "y": 0.25,
+     "x": 0.3,
+     "rot": -6
+    }
+   ],
+   "gauge": {
+    "label": "throat on fire",
+    "icon": "thermometer",
+    "from": 0.3,
+    "to": 0.85,
+    "color": "#EF4452"
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "burns",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "In the mirror",
+   "clock": "7:46 AM",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "marks": [
+     "throat"
+    ],
+    "props": [
+     {
+      "icon": "mirror",
+      "x": 0.76,
+      "y": 0.33,
+      "size": 150,
+      "at": "mirror"
+     }
+    ]
+   },
+   "gauge": {
+    "label": "throat on fire",
+    "icon": "thermometer",
+    "from": 0.85,
+    "to": 0.9,
+    "color": "#EF4452"
+   }
+  },
+  {
+   "at": "your tonsils",
+   "clock": "7:53 AM",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "marks": [
+     "throat"
+    ],
+    "props": [
+     {
+      "icon": "face-with-open-mouth",
+      "x": 0.76,
+      "y": 0.34,
+      "size": 150,
+      "anim": "pulse"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "white patches",
+     "text": "white patches",
+     "style": "white",
+     "y": 0.25,
+     "x": 0.34,
+     "rot": 3
+    }
+   ],
+   "gauge": {
+    "label": "throat on fire",
+    "icon": "thermometer",
+    "from": 0.85,
+    "to": 0.9,
+    "color": "#EF4452"
+   }
+  },
+  {
+   "at": "8:00",
+   "clock": "8:02 AM",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "marks": [
+     "hand"
+    ]
+   },
+   "gauge": {
+    "label": "glands",
+    "icon": "drop-of-blood",
+    "from": 0.1,
+    "to": 0.25,
+    "color": "#FFD23F"
+   }
+  },
+  {
+   "at": "glands swollen",
+   "clock": "8:40 AM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "marks": [
+     "hand",
+     "glands"
+    ]
+   },
+   "stickers": [
+    {
+     "at": "marbles",
+     "text": "like marbles",
+     "style": "yellow",
+     "y": 0.25,
+     "x": 0.66,
+     "rot": 4
+    }
+   ],
+   "gauge": {
+    "label": "swollen glands",
+    "icon": "drop-of-blood",
+    "from": 0.25,
+    "to": 0.85,
+    "color": "#EF4452"
+   },
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "marbles",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "102",
+   "clock": "9:19 AM",
+   "visual": {
+    "type": "char",
+    "mood": "sick",
+    "marks": [
+     "thermo"
+    ],
+    "sweat": true
+   },
+   "gauge": {
+    "label": "fever: 102°F",
+    "icon": "thermometer",
+    "from": 0.4,
+    "to": 0.8,
+    "color": "#EF4452"
+   },
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "102",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Swallowing",
+   "clock": "9:48 AM",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "marks": [
+     "throat"
+    ],
+    "props": [
+     {
+      "icon": "hot-beverage",
+      "x": 0.74,
+      "y": 0.34,
+      "size": 150,
+      "cross": true,
+      "at": "coffee"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "torture",
+     "text": "every sip hurts",
+     "style": "red",
+     "y": 0.25,
+     "x": 0.34,
+     "rot": -3
+    }
+   ],
+   "gauge": {
+    "label": "fever: 102°F",
+    "icon": "thermometer",
+    "from": 0.8,
+    "to": 0.8,
+    "color": "#EF4452"
+   }
+  },
+  {
+   "at": "10:00",
+   "clock": "10:20 AM",
+   "visual": {
+    "type": "icon",
+    "icon": "man-health-worker",
+    "size": 400,
+    "props": [
+     {
+      "icon": "pill",
+      "x": 0.74,
+      "y": 0.33,
+      "size": 140,
+      "anim": "float",
+      "at": "antibiotics"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "doctor",
+     "text": "at the doctor",
+     "style": "white",
+     "y": 0.63,
+     "rot": 2
+    }
+   ]
+  },
+  {
+   "at": "thinking",
+   "clock": "11:06 AM",
+   "visual": {
+    "type": "icon",
+    "icon": "man-health-worker",
+    "size": 400,
+    "props": [
+     {
+      "icon": "pill",
+      "x": 0.74,
+      "y": 0.33,
+      "size": 140,
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "strep",
+     "text": "strep throat?",
+     "style": "yellow",
+     "big": true,
+     "y": 0.63,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "Problem",
+   "clock": "11:51 AM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "size": 360,
+    "props": [
+     {
+      "icon": "microbe",
+      "x": 0.72,
+      "y": 0.42,
+      "size": 220,
+      "anim": "spin",
+      "at": "virus"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "virus",
+     "text": "it's a virus",
+     "style": "red",
+     "big": true,
+     "y": 0.24,
+     "rot": -3
+    }
+   ],
+   "gauge": {
+    "label": "antibiotics",
+    "icon": "pill",
+    "from": 0.8,
+    "to": 0.8,
+    "color": "#4CC76B"
+   },
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "virus",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "so antibiotics",
+   "clock": "12:37 PM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "size": 360,
+    "props": [
+     {
+      "icon": "microbe",
+      "x": 0.72,
+      "y": 0.42,
+      "size": 220,
+      "anim": "spin"
+     },
+     {
+      "icon": "pill",
+      "x": 0.72,
+      "y": 0.58,
+      "size": 130,
+      "cross": true,
+      "at": "useless"
+     }
+    ]
+   },
+   "gauge": {
+    "label": "antibiotics",
+    "icon": "pill",
+    "from": 0.8,
+    "to": 0.05,
+    "color": "#EF4452"
+   },
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "useless",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Worse",
+   "clock": "1:23 PM",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "marks": [
+     "rash"
+    ],
+    "anim": "shake",
+    "props": [
+     {
+      "icon": "pill",
+      "x": 0.74,
+      "y": 0.32,
+      "size": 130
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "Worse",
+     "text": "worse",
+     "style": "red",
+     "big": true,
+     "y": 0.24,
+     "x": 0.3,
+     "rot": -6
+    }
+   ],
+   "gauge": {
+    "label": "itching",
+    "icon": "thermometer",
+    "from": 0.1,
+    "to": 0.9,
+    "color": "#EF4452"
+   },
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "rash",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "2:00",
+   "clock": "2:05 PM",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "props": [
+     {
+      "icon": "test-tube",
+      "x": 0.24,
+      "y": 0.33,
+      "size": 150,
+      "at": "Blood"
+     },
+     {
+      "icon": "syringe",
+      "x": 0.76,
+      "y": 0.33,
+      "size": 150,
+      "at": "Blood"
+     }
+    ]
+   }
+  },
+  {
+   "at": "The verdict",
+   "clock": "2:46 PM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "props": [
+     {
+      "icon": "test-tube",
+      "x": 0.24,
+      "y": 0.33,
+      "size": 150
+     },
+     {
+      "icon": "microbe",
+      "x": 0.24,
+      "y": 0.4,
+      "size": 90,
+      "anim": "spin",
+      "at": "Epstein-Barr"
+     },
+     {
+      "icon": "syringe",
+      "x": 0.76,
+      "y": 0.33,
+      "size": 150
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "Epstein-Barr",
+     "text": "Epstein-Barr",
+     "style": "red",
+     "big": true,
+     "y": 0.63,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "Epstein-Barr",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "No contact",
+   "clock": "3:00 PM",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "props": [
+     {
+      "icon": "american-football",
+      "x": 0.75,
+      "y": 0.33,
+      "size": 150,
+      "cross": true
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "sports",
+     "text": "no sports",
+     "style": "red",
+     "y": 0.63,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "your spleen",
+   "clock": "3:27 PM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "props": [
+     {
+      "icon": "american-football",
+      "x": 0.75,
+      "y": 0.33,
+      "size": 150,
+      "cross": true
+     }
+    ]
+   },
+   "gauge": {
+    "label": "swollen spleen",
+    "icon": "anatomical-heart",
+    "from": 0.3,
+    "to": 0.85,
+    "color": "#EF4452"
+   }
+  },
+  {
+   "at": "one hit",
+   "clock": "3:54 PM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "sweat": true,
+    "anim": "shake",
+    "props": [
+     {
+      "icon": "american-football",
+      "x": 0.75,
+      "y": 0.33,
+      "size": 150,
+      "cross": true
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "burst",
+     "text": "danger",
+     "style": "red",
+     "big": true,
+     "y": 0.25,
+     "x": 0.3,
+     "rot": -5
+    }
+   ],
+   "gauge": {
+    "label": "swollen spleen",
+    "icon": "anatomical-heart",
+    "from": 0.85,
+    "to": 0.95,
+    "color": "#EF4452"
+   },
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "burst",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "4:00",
+   "clock": "4:05 PM",
+   "visual": {
+    "type": "char",
+    "mood": "sleepy",
+    "props": [
+     {
+      "icon": "crescent-moon",
+      "x": 0.24,
+      "y": 0.34,
+      "size": 130
+     },
+     {
+      "icon": "couch-and-lamp",
+      "x": 0.77,
+      "y": 0.35,
+      "size": 150,
+      "at": "couch"
+     }
+    ]
+   },
+   "gauge": {
+    "label": "energy",
+    "icon": "high-voltage",
+    "from": 0.2,
+    "to": 0.08,
+    "color": "#EF4452"
+   }
+  },
+  {
+   "at": "This exhaustion",
+   "clock": "4:29 PM",
+   "visual": {
+    "type": "char",
+    "mood": "sleepy",
+    "props": [
+     {
+      "icon": "crescent-moon",
+      "x": 0.24,
+      "y": 0.34,
+      "size": 130
+     },
+     {
+      "icon": "zzz",
+      "x": 0.77,
+      "y": 0.33,
+      "size": 150,
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "weeks",
+     "text": "weeks... months",
+     "style": "yellow",
+     "y": 0.25,
+     "x": 0.4,
+     "rot": -3
+    }
+   ],
+   "gauge": {
+    "label": "energy",
+    "icon": "high-voltage",
+    "from": 0.08,
+    "to": 0.03,
+    "color": "#EF4452"
+   }
+  },
+  {
+   "at": "The treatment",
+   "clock": "4:50 PM",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "props": [
+     {
+      "icon": "bed",
+      "x": 0.22,
+      "y": 0.35,
+      "size": 140,
+      "at": "rest"
+     },
+     {
+      "icon": "cup-with-straw",
+      "x": 0.78,
+      "y": 0.35,
+      "size": 140,
+      "at": "fluids"
+     },
+     {
+      "icon": "pill",
+      "x": 0.5,
+      "y": 0.29,
+      "size": 110,
+      "at": "fever"
+     }
+    ]
+   },
+   "gauge": {
+    "label": "fever",
+    "icon": "thermometer",
+    "from": 0.8,
+    "to": 0.15,
+    "color": "#4CC76B"
+   },
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "fever",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Crazy part",
+   "clock": "5:01 PM",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 9,
+    "cols": 5
+   },
+   "stickers": [
+    {
+     "at": "9 in 10",
+     "text": "9 in 10 adults",
+     "style": "red",
+     "big": true,
+     "y": 0.63,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "9 in 10",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "often as kids",
+   "clock": "5:24 PM",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 9,
+    "cols": 5
+   },
+   "stickers": [
+    {
+     "at": "kids",
+     "text": "often as kids",
+     "style": "white",
+     "y": 0.25,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "at": "without knowing",
+   "clock": "5:30 PM",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 9,
+    "cols": 5
+   },
+   "stickers": [
+    {
+     "at": "without",
+     "text": "without knowing",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "And once",
+   "clock": "5:36 PM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "marks": [
+     "virus"
+    ]
+   },
+   "stickers": [
+    {
+     "at": "hidden",
+     "text": "hidden",
+     "style": "dark",
+     "y": 0.25,
+     "x": 0.68,
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "at": "for life",
+   "clock": "5:48 PM",
+   "visual": {
+    "type": "char",
+    "mood": "shocked",
+    "marks": [
+     "virus"
+    ]
+   },
+   "stickers": [
+    {
+     "at": "life",
+     "text": "forever",
+     "style": "red",
+     "big": true,
+     "y": 0.63,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "life",
+     "gain": 0.35
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": "So, what",
+  "title": "NEXT ONE?"
+ }
+}

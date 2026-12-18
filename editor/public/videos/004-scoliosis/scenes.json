@@ -1,0 +1,809 @@
+{
+ "condition": "SCOLIOSIS",
+ "bgPerBeat": true,
+ "introBg": "blue",
+ "outroBg": "pink",
+ "roulette": {
+  "items": [
+   {
+    "label": "MONO",
+    "icon": "kiss-mark"
+   },
+   {
+    "label": "INSOMNIA",
+    "icon": "owl"
+   },
+   {
+    "label": "HEMORRHOIDS",
+    "icon": "peach"
+   },
+   {
+    "label": "COLOR BLINDNESS",
+    "icon": "eye",
+    "cross": true
+   },
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "POLLEN ALLERGY",
+    "icon": "cherry-blossom"
+   },
+   {
+    "label": "SCOLIOSIS",
+    "icon": "spine-s"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ],
+  "pick": "SCOLIOSIS",
+  "landOn": "scoliosis.",
+  "badgeOn": "24"
+ },
+ "beats": [
+  {
+   "at": "Your spine",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "spine",
+    "cues": {
+     "bend": "bends"
+    }
+   },
+   "stickers": [
+    {
+     "at": "S,",
+     "text": "S-shaped",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "at": "and twists",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "spine",
+    "start": "s",
+    "cues": {
+     "twist": "twists"
+    }
+   },
+   "stickers": [
+    {
+     "at": "twists",
+     "text": "it twists",
+     "style": "red",
+     "y": 0.64,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "twists",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "It hits",
+   "bg": "sky",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "size": 380
+   },
+   "stickers": [
+    {
+     "at": "3 in",
+     "text": "3 in 100",
+     "style": "red",
+     "y": 0.27,
+     "rot": -3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "3 in",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "mostly during",
+   "bg": "sky",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "size": 380,
+    "props": [
+     {
+      "icon": "seedling",
+      "x": 0.78,
+      "y": 0.36,
+      "size": 130,
+      "anim": "float",
+      "at": "growth"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "teen",
+     "text": "mostly teens",
+     "style": "yellow",
+     "y": 0.6,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "at": "7 AM",
+   "clock": "7:00 AM",
+   "bg": "pink",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "props": [
+     {
+      "icon": "backpack",
+      "x": 0.78,
+      "y": 0.37,
+      "size": 140,
+      "at": "school"
+     }
+    ]
+   }
+  },
+  {
+   "at": "you strap",
+   "bg": "pink",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "marks": [
+     "brace"
+    ]
+   },
+   "stickers": [
+    {
+     "at": "brace:",
+     "text": "back brace",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": 4,
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "at": "a hard plastic",
+   "bg": "pink",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "marks": [
+     "brace"
+    ]
+   },
+   "stickers": [
+    {
+     "at": "plastic",
+     "text": "rigid plastic",
+     "style": "white",
+     "y": 0.25,
+     "rot": 4,
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "at": "Up to 23",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "brace",
+    "cues": {
+     "moon": "sleep."
+    }
+   },
+   "stickers": [
+    {
+     "at": "23",
+     "text": "23 h / day",
+     "style": "red",
+     "y": 0.25,
+     "rot": -3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "23",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Its job",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "spine",
+    "start": "s",
+    "brace": true
+   },
+   "stickers": [
+    {
+     "at": "keep",
+     "text": "stop the curve",
+     "style": "green",
+     "y": 0.24,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "while you grow",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "spine",
+    "start": "s",
+    "brace": true
+   },
+   "stickers": [
+    {
+     "at": "grow.",
+     "text": "while you grow",
+     "style": "yellow",
+     "y": 0.64,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "10 AM",
+   "clock": "10:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "char",
+    "mood": "neutral"
+   },
+   "stickers": [
+    {
+     "at": "Gym",
+     "text": "gym class",
+     "style": "white",
+     "y": 0.25,
+     "rot": 4,
+     "x": 0.68
+    }
+   ]
+  },
+  {
+   "at": "Everyone",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "group",
+    "cues": {
+     "stare": "Everyone"
+    },
+    "chars": [
+     {
+      "x": 540,
+      "size": 330,
+      "mood": "shocked"
+     },
+     {
+      "x": 230,
+      "y": 880,
+      "size": 190,
+      "mood": "shocked",
+      "shirt": "#F5A623",
+      "show": "stare"
+     },
+     {
+      "x": 850,
+      "y": 880,
+      "size": 190,
+      "mood": "shocked",
+      "shirt": "#4CC76B",
+      "show": "stare"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "stares.",
+     "text": "everyone's looking",
+     "style": "white",
+     "y": 0.63,
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "at": "One shoulder",
+   "bg": "lime",
+   "visual": {
+    "type": "explain",
+    "kind": "back",
+    "cues": {
+     "shoulder": "shoulder"
+    }
+   },
+   "stickers": [
+    {
+     "at": "shoulder",
+     "text": "shoulder higher",
+     "style": "red",
+     "y": 0.64,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "one hip",
+   "bg": "lime",
+   "visual": {
+    "type": "explain",
+    "kind": "back",
+    "shoulder": true,
+    "cues": {
+     "hip": "hip"
+    }
+   },
+   "stickers": [
+    {
+     "at": "hip",
+     "text": "hip sticks out",
+     "style": "red",
+     "y": 0.64,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "at": "It shows",
+   "bg": "lime",
+   "visual": {
+    "type": "explain",
+    "kind": "back",
+    "shoulder": true,
+    "hip": true
+   },
+   "stickers": [
+    {
+     "at": "shows.",
+     "text": "you can see it",
+     "style": "red",
+     "y": 0.64,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "at": "The test",
+   "bg": "blue",
+   "visual": {
+    "type": "explain",
+    "kind": "bend"
+   },
+   "stickers": [
+    {
+     "at": "test:",
+     "text": "the test",
+     "style": "yellow",
+     "y": 0.26,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "at": "If one side",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "bend",
+    "cues": {
+     "hump": "hump,"
+    }
+   },
+   "stickers": [
+    {
+     "at": "hump,",
+     "text": "a hump",
+     "style": "red",
+     "y": 0.27,
+     "rot": -3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "hump,",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "your spine has",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "bend",
+    "hump": true
+   },
+   "stickers": [
+    {
+     "at": "twisted.",
+     "text": "the spine rotated",
+     "style": "white",
+     "y": 0.63,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "You hunch",
+   "bg": "pink",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "lean": -16,
+    "size": 420
+   },
+   "stickers": [
+    {
+     "at": "hunch",
+     "text": "hunched over",
+     "style": "yellow",
+     "y": 0.26,
+     "rot": -4,
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "at": "and some kids",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "group",
+    "cues": {
+     "kid": "kids"
+    },
+    "chars": [
+     {
+      "x": 430,
+      "size": 380,
+      "mood": "sad",
+      "lean": -16
+     },
+     {
+      "x": 840,
+      "y": 860,
+      "size": 200,
+      "mood": "happy",
+      "shirt": "#F5A623",
+      "show": "kid"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "hunchback.",
+     "text": "\"hunchback!\"",
+     "style": "red",
+     "y": 0.27,
+     "rot": 4,
+     "x": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "hunchback.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Noon",
+   "clock": "12:00 PM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "group",
+    "chars": [
+     {
+      "x": 190,
+      "y": 850,
+      "size": 170,
+      "shirt": "#B8BCC8"
+     },
+     {
+      "x": 330,
+      "y": 850,
+      "size": 170,
+      "shirt": "#B8BCC8"
+     },
+     {
+      "x": 470,
+      "y": 850,
+      "size": 170,
+      "shirt": "#B8BCC8"
+     },
+     {
+      "x": 760,
+      "y": 830,
+      "size": 250,
+      "mood": "tired"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "Twenty",
+     "text": "20 min standing",
+     "style": "white",
+     "y": 0.28,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "and your back",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "group",
+    "cues": {
+     "ache": "aches."
+    },
+    "chars": [
+     {
+      "x": 190,
+      "y": 850,
+      "size": 170,
+      "shirt": "#B8BCC8"
+     },
+     {
+      "x": 330,
+      "y": 850,
+      "size": 170,
+      "shirt": "#B8BCC8"
+     },
+     {
+      "x": 470,
+      "y": 850,
+      "size": 170,
+      "shirt": "#B8BCC8"
+     },
+     {
+      "x": 760,
+      "y": 830,
+      "size": 250,
+      "mood": "tired",
+      "pain": "ache",
+      "zap": "ache"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "aches.",
+     "text": "back pain",
+     "style": "red",
+     "y": 0.62,
+     "rot": -3,
+     "x": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "aches.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "4 PM",
+   "clock": "4:00 PM",
+   "bg": "sky",
+   "visual": {
+    "type": "icon",
+    "icon": "health-worker",
+    "size": 360
+   },
+   "stickers": [
+    {
+     "at": "Physical",
+     "text": "physical therapy",
+     "style": "white",
+     "y": 0.63,
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "at": "to strengthen",
+   "bg": "sky",
+   "visual": {
+    "type": "icon",
+    "icon": "health-worker",
+    "size": 320,
+    "props": [
+     {
+      "icon": "person-lifting-weights",
+      "x": 0.8,
+      "y": 0.4,
+      "size": 200,
+      "anim": "beat",
+      "at": "strengthen"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "posture.",
+     "text": "better posture",
+     "style": "yellow",
+     "y": 0.63,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "8 PM",
+   "clock": "8:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "icon",
+    "icon": "man-health-worker",
+    "size": 380
+   },
+   "stickers": [
+    {
+     "at": "surgeon",
+     "text": "the surgeon",
+     "style": "white",
+     "y": 0.63,
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "at": "your curve",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "angle",
+    "cues": {
+     "pass": "45"
+    }
+   },
+   "stickers": [
+    {
+     "at": "degrees.",
+     "text": "surgery zone",
+     "style": "red",
+     "y": 0.25,
+     "rot": -3,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "45",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Two metal",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "spine",
+    "start": "s",
+    "cues": {
+     "straighten": "rods",
+     "rods": "rods"
+    }
+   },
+   "stickers": [
+    {
+     "at": "rods",
+     "text": "2 metal rods",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "screwed",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "spine",
+    "start": "s",
+    "rods": true,
+    "cues": {
+     "straighten": "Two metal",
+     "screws": "screwed"
+    }
+   },
+   "stickers": [
+    {
+     "at": "screwed",
+     "text": "+ screws",
+     "style": "white",
+     "y": 0.64,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "vertebrae.",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "And after",
+   "bg": "lime",
+   "visual": {
+    "type": "explain",
+    "kind": "ruler",
+    "cues": {
+     "grow": "gain"
+    }
+   },
+   "stickers": [
+    {
+     "at": "inch.",
+     "text": "+1 inch",
+     "style": "green",
+     "y": 0.25,
+     "rot": -4,
+     "x": 0.72,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "gain",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": "So, what",
+  "title": "NEXT ONE?"
+ }
+}

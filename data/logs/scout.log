@@ -1,0 +1,23 @@
+[2026-11-27T13:50:18.728Z] collecting search…
+[2026-11-27T13:50:19.673Z] apify run IdJ0GwSZedwHfPudC started
+[2026-11-27T13:56:25.151Z] apify run done: 237 items, cost ~$1.49
+[2026-11-27T13:56:25.153Z] collecting hashtag…
+[2026-11-27T13:56:25.680Z] apify run yGThGUV6dB74L2uG7 started
+[2026-11-27T13:58:11.195Z] hashtag failed: Apify run ABORTED
+[2026-11-27T13:58:11.249Z] 233 videos → 40 US/English/recent/≥20k views (140 non-US dropped)
+[2026-11-27T13:58:12.875Z] hooks read: 0/40
+[2026-11-27T13:58:12.876Z] dry run — stopping before Claude. Data in C:\Users\HP\Desktop\movie-clips-tiktok\data\scout\202611271350
+[2026-11-27T14:05:58.324Z] collecting search…
+[2026-11-27T14:05:59.200Z] apify run j3qkHSePc353o4na1 started
+[2026-11-27T14:12:55.965Z] apify run done: 214 items, cost ~$1.35
+[2026-11-27T14:12:55.967Z] collecting hashtag…
+[2026-11-27T14:12:56.383Z] apify run EHn9g9z9V7mz5lb9Y started
+[2026-11-27T14:19:31.042Z] hashtag failed: terminated
+[2026-11-27T14:19:31.134Z] 210 videos → 37 US/English/recent/≥20k views (126 non-US dropped)
+[2026-11-27T14:19:32.848Z] hooks read: 27/37
+[2026-11-27T14:19:32.850Z] dry run — stopping before Claude. Data in C:\Users\HP\Desktop\movie-clips-tiktok\data\scout\202611271405
+[2026-11-27T14:20:08.278Z] collecting search (reusing run j3qkHSePc353o4na1)…
+[2026-11-27T14:20:10.725Z] collecting hashtag (reusing run EHn9g9z9V7mz5lb9Y)…
+[2026-11-27T14:20:11.922Z] 343 videos → 37 US/English/recent/≥20k views (259 non-US dropped)
+[2026-11-27T14:20:14.029Z] hooks read: 27/37
+[2026-11-27T14:20:14.031Z] dry run — stopping before Claude. Data in C:\Users\HP\Desktop\movie-clips-tiktok\data\scout\202611271420

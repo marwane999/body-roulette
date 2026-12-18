@@ -1,0 +1,22 @@
+{
+  "name": "movie-clips-tiktok",
+  "version": "1.0.0",
+  "description": "Two tools that feed each other:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "playwright-core": "^1.49.1",
+    "shapefile": "^0.6.6",
+    "three": "^0.170.0",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "us-atlas": "^3.0.1"
+  }
+}

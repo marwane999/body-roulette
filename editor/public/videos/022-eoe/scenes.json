@@ -1,0 +1,420 @@
+{
+ "condition": "EoE",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 2.4,
+ "hookSfx": [],
+ "roulette": {
+  "vivid": true,
+  "big": true,
+  "items": [
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   },
+   {
+    "label": "HEARTBURN",
+    "icon": "fire",
+    "badge": "anatomical-heart"
+   },
+   {
+    "label": "STREP",
+    "icon": "face-with-thermometer",
+    "badge": "microbe"
+   },
+   {
+    "label": "HYPOGLYCEMIA",
+    "icon": "lollipop"
+   },
+   {
+    "label": "EoE",
+    "icon": "poultry-leg",
+    "badge": "no-entry"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "POTS",
+    "icon": "face-with-spiral-eyes",
+    "badge": "anatomical-heart"
+   }
+  ],
+  "pick": "EoE",
+  "landOn": "on EoE.",
+  "badgeOn": "24",
+  "landZoom": 0.12,
+  "landMarks": [
+   "choke",
+   "hand"
+  ]
+ },
+ "beats": [
+  {
+   "at": "Food gets",
+   "clock": "",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "pipe",
+    "cues": {
+     "stuck": "gets stuck"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Food gets",
+     "gain": 0.25
+    },
+    {
+     "name": "gulp",
+     "at": "stuck on",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Here's the",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "polaroid",
+    "cues": {
+     "tag": "eczema"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "eczema",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Your body",
+   "clock": "",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "pipe",
+    "cues": {
+     "react": "overreacts",
+     "stiff": "stiffens"
+    }
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "overreacts",
+     "gain": 0.3
+    },
+    {
+     "name": "alert",
+     "at": "milk,",
+     "gain": 0.22
+    },
+    {
+     "name": "whoosh",
+     "at": "stiffens",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Noon.",
+   "clock": "12:00 PM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "lunch",
+    "cues": {
+     "stuck": "Chicken stops",
+     "say": "Just chew",
+     "chew": "Thirty"
+    }
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "Noon.",
+     "gain": 0.25
+    },
+    {
+     "name": "chew",
+     "at": "Chicken",
+     "gain": 0.4
+    },
+    {
+     "name": "gulp",
+     "at": "stops",
+     "gain": 0.35
+    },
+    {
+     "name": "boing",
+     "at": "Just chew",
+     "gain": 0.22
+    },
+    {
+     "name": "count",
+     "at": "Thirty",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Fun fact:",
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "crowd",
+    "n": 472380,
+    "label": "AMERICANS WITH EoE (~1 IN 700)"
+   },
+   "sfx": [
+    {
+     "name": "count",
+     "at": "about",
+     "gain": 0.25
+    },
+    {
+     "name": "bell",
+     "at": "700",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Save this.",
+   "clock": "",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "droplet",
+      "label": "WATER EVERY BITE"
+     },
+     {
+      "icon": "kitchen-knife",
+      "label": "TINY PIECES"
+     },
+     {
+      "icon": "tooth",
+      "label": "ENDLESS CHEWING"
+     }
+    ],
+    "cues": {
+     "s1": "water every",
+     "s2": "tiny",
+     "s3": "endless"
+    }
+   },
+   "stickers": [
+    {
+     "at": "Hidden",
+     "text": "doctors call it IMPACT",
+     "style": "red",
+     "x": 0.5,
+     "y": 0.22,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "water every",
+     "gain": 0.25
+    },
+    {
+     "name": "ding",
+     "at": "tiny",
+     "gain": 0.25
+    },
+    {
+     "name": "ding",
+     "at": "endless",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Send it",
+   "clock": "",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "lunch",
+    "last": true,
+    "cues": {
+     "send": "slowest"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Send it",
+     "gain": 0.25
+    },
+    {
+     "name": "boing",
+     "at": "slowest",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "7 PM.",
+   "clock": "7:00 PM",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "dinner",
+    "cues": {
+     "stuck": "Stuck.",
+     "spit": "swallow spit."
+    }
+   },
+   "sfx": [
+    {
+     "name": "cutlery",
+     "at": "7 PM.",
+     "gain": 0.35
+    },
+    {
+     "name": "gulp",
+     "at": "Stuck.",
+     "gain": 0.4
+    },
+    {
+     "name": "heartbeat",
+     "at": "Can't",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Scary bit:",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "alarm",
+    "mood": "pain",
+    "label": "GO TO THE ER",
+    "cues": {
+     "on": "Scary bit:"
+    }
+   },
+   "sfx": [
+    {
+     "name": "siren",
+     "at": "Scary bit:",
+     "gain": 0.22,
+     "until": "A camera"
+    }
+   ]
+  },
+  {
+   "at": "A camera",
+   "clock": "",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "pipe",
+    "stuck": true,
+    "inflamed": true,
+    "cues": {
+     "scope": "A camera",
+     "biopsy": "biopsy",
+     "heal": "treatment,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "A camera",
+     "gain": 0.25
+    },
+    {
+     "name": "click",
+     "at": "biopsy",
+     "gain": 0.3
+    },
+    {
+     "name": "stamp",
+     "at": "says EoE.",
+     "gain": 0.3
+    },
+    {
+     "name": "correct",
+     "at": "treatment,",
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "at": "Mom's advice",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "momtext",
+    "cues": {
+     "say": "Chew your"
+    }
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "Chew your",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "So what",
+   "clock": "",
+   "bg": "blue",
+   "visual": {
+    "type": "explain",
+    "kind": "follow",
+    "spinText": "WHERE DOES IT LAND?",
+    "commentText": "NEXT DISEASE?",
+    "cues": {
+     "spin": "should the",
+     "comment": "land on",
+     "tap": "Comment it,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "should the",
+     "gain": 0.25
+    },
+    {
+     "name": "click",
+     "at": "Comment it,",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 50.95,
+  "title": "WHERE NEXT?"
+ }
+}

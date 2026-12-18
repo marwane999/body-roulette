@@ -1,0 +1,529 @@
+{
+ "condition": "SICKLE CELL",
+ "hero": "her",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 2.1,
+ "hookSfx": [],
+ "roulette": {
+  "vivid": true,
+  "big": true,
+  "items": [
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "POTS",
+    "icon": "face-with-spiral-eyes",
+    "badge": "anatomical-heart"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "SICKLE CELL",
+    "icon": "drop-of-blood",
+    "badge": "crescent-moon"
+   },
+   {
+    "label": "CYSTIC FIBROSIS",
+    "icon": "lungs",
+    "badge": "droplet"
+   },
+   {
+    "label": "ENDOMETRIOSIS",
+    "icon": "uterus"
+   }
+  ],
+  "pick": "SICKLE CELL",
+  "landOn": "cell.",
+  "badgeOn": "24"
+ },
+ "cold": {
+  "until": "The roulette",
+  "bg": "peach",
+  "visual": {
+   "type": "explain",
+   "kind": "er",
+   "guy": false,
+   "doubt": true
+  },
+  "sfx": [
+   {
+    "name": "heartbeat",
+    "at": "You're",
+    "gain": 0.3
+   },
+   {
+    "name": "pop",
+    "at": "the nurse",
+    "gain": 0.35
+   },
+   {
+    "name": "wrong",
+    "at": "drugs.",
+    "gain": 0.3
+   }
+  ],
+  "title": "POV: YOU HAVE *SICKLE CELL*",
+  "scale": 0.9,
+  "drop": 50
+ },
+ "beats": [
+  {
+   "at": 11.05,
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "dots",
+    "label": "1 in 365",
+    "caption": "Black or African American births (CDC)",
+    "cues": {
+     "hit": "365"
+    }
+   },
+   "sfx": [
+    {
+     "name": "count",
+     "at": "About",
+     "gain": 0.2
+    },
+    {
+     "name": "bell",
+     "at": "365",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "7:00",
+   "clock": "7:00 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "street",
+    "coat": true,
+    "temp": "28°F",
+    "bottle": "empty",
+    "mood": "worried",
+    "cues": {
+     "bottle": "barely drank"
+    }
+   },
+   "sfx": [
+    {
+     "name": "wind",
+     "at": "7:00",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "barely drank",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Your red",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "sickle",
+    "cues": {
+     "shape": "hard,",
+     "jam": "They jam"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Your red",
+     "gain": 0.2
+    },
+    {
+     "name": "zap",
+     "at": "hard,",
+     "gain": 0.3
+    },
+    {
+     "name": "boing",
+     "at": "C-shaped,",
+     "gain": 0.25
+    },
+    {
+     "name": "stamp",
+     "at": "vessels.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "9:00",
+   "clock": "9:00 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "street",
+    "coat": true,
+    "temp": "25°F",
+    "bottle": "empty",
+    "mood": "worried"
+   },
+   "stickers": [
+    {
+     "at": "cold,",
+     "text": "cold + no water = trigger",
+     "style": "red",
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wind",
+     "at": "9:00",
+     "gain": 0.3
+    },
+    {
+     "name": "alert",
+     "at": "trigger.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Out of",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "restroom",
+    "mood": "pain"
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "pain.",
+     "gain": 0.3
+    },
+    {
+     "name": "heartbeat",
+     "at": "pain.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "It can",
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "range",
+    "min": 4,
+    "max": 72,
+    "icon": "hourglass-done",
+    "cues": {
+     "min": "hours",
+     "max": "days."
+    }
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "hours",
+     "gain": 0.25
+    },
+    {
+     "name": "ding",
+     "at": "days.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Fever",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "alarm",
+    "mood": "pain",
+    "marks": [
+     "thermo"
+    ],
+    "label": "fever 101.3°F+",
+    "cues": {
+     "on": "Fever"
+    }
+   },
+   "sfx": [
+    {
+     "name": "siren",
+     "at": "Fever",
+     "gain": 0.25
+    }
+   ],
+   "stickers": [
+    {
+     "at": "chest",
+     "text": "or chest pain",
+     "style": "red",
+     "x": 0.5,
+     "y": 0.665,
+     "rot": -3,
+     "fs": 56
+    }
+   ]
+  },
+  {
+   "at": "Noon,",
+   "clock": "12:00 PM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "er",
+    "cues": {
+     "wait": "Noon,",
+     "call": "study,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "Noon,",
+     "gain": 0.3
+    },
+    {
+     "name": "ding",
+     "at": "study,",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "50%",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "compare",
+    "a": {
+     "icon": "drop-of-blood",
+     "label": "sickle cell",
+     "value": 150,
+     "text": "+50% wait"
+    },
+    "b": {
+     "icon": "bone",
+     "label": "broken arm/leg",
+     "value": 100,
+     "text": "normal wait"
+    },
+    "board": true,
+    "boardTitle": "WAIT TO SEE A DOCTOR · US, 2003–08"
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "50%",
+     "gain": 0.2
+    },
+    {
+     "name": "bell",
+     "at": "longer",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Some staff",
+   "clock": "2:47 PM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "er",
+    "guy": false,
+    "cues": {
+     "doubt": "Some staff"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "Some staff",
+     "gain": 0.35
+    },
+    {
+     "name": "wrong",
+     "at": "drugs.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Careful",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "zoom": false,
+    "say": "\"JUST WANTS DRUGS?\"",
+    "leftIcon": "magnifying-glass-tilted-left",
+    "leftLabel": "careful",
+    "rightIcon": "angry-face",
+    "rightLabel": "unfair",
+    "labelSize": 50,
+    "ask": "PICK A SIDE",
+    "cues": {
+     "mom": "Careful",
+     "you": "unfair?",
+     "comment": "Comment."
+    }
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "Careful",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "unfair?",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "Comment.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Good news,",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "sickle",
+    "sickled": true,
+    "jammed": true,
+    "healLabel": "transplant",
+    "cues": {
+     "heal": "transplant"
+    }
+   },
+   "stickers": [
+    {
+     "at": "some people.",
+     "text": "+ gene therapy (FDA, 2023)",
+     "style": "green",
+     "x": 0.5,
+     "y": 0.665,
+     "rot": 3,
+     "fs": 52
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "Good news,",
+     "gain": 0.3
+    },
+    {
+     "name": "success",
+     "at": "cure",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tomorrow,",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "street",
+    "coat": true,
+    "temp": "25°F",
+    "bottle": "full",
+    "hospital": true,
+    "mood": "happy",
+    "marks": [],
+    "tag": "warm coat + water",
+    "cues": {
+     "bottle": "water,",
+     "er": "that ER"
+    }
+   },
+   "sfx": [
+    {
+     "name": "wind",
+     "at": "Tomorrow,",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "water,",
+     "gain": 0.3
+    },
+    {
+     "name": "drop",
+     "at": "again.",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 53.85,
+  "ask": "Careful or unfair?",
+  "items": [
+   {
+    "label": "POTS",
+    "icon": "face-with-spiral-eyes",
+    "badge": "anatomical-heart"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "CYSTIC FIBROSIS",
+    "icon": "lungs",
+    "badge": "droplet"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ]
+ }
+}

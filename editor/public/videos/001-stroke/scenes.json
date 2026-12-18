@@ -1,0 +1,129 @@
+{
+  "condition": "STROKE",
+  "roulette": {
+    "items": [
+      {"label": "FLU", "icon": "microbe"},
+      {"label": "ASTHMA", "icon": "lungs"},
+      {"label": "MIGRAINE", "icon": "face-with-head-bandage"},
+      {"label": "DIABETES", "icon": "drop-of-blood"},
+      {"label": "STROKE", "icon": "brain"},
+      {"label": "EPILEPSY", "icon": "high-voltage"},
+      {"label": "ECZEMA", "icon": "lotion-bottle"},
+      {"label": "INSOMNIA", "icon": "zzz"}
+    ],
+    "pick": "STROKE",
+    "landOn": "stroke",
+    "badgeOn": "24"
+  },
+  "beats": [
+    {"at": "In the US",
+     "visual": {"type": "explain", "kind": "every", "label": "40 s",
+       "props": [{"icon": "flag-united-states", "x": 0.18, "y": 0.36, "size": 190, "at": "US", "anim": "float"}]},
+     "stickers": [{"at": "every 40", "text": "a stroke every 40 s", "style": "red", "big": true, "y": 0.2, "rot": -3}]},
+
+    {"at": "and it can hit",
+     "visual": {"type": "char", "mood": "shocked", "props": [{"icon": "birthday-cake", "x": 0.8, "y": 0.36, "size": 150, "at": "30s"}]},
+     "stickers": [{"at": "30s", "text": "even in your 30s", "style": "white", "y": 0.64, "rot": 3}]},
+
+    {"at": "7:00", "clock": "7:00 AM",
+     "visual": {"type": "icon", "icon": "alarm-clock", "anim": "shake", "size": 380,
+       "props": [{"icon": "sun", "x": 0.8, "y": 0.33, "size": 150, "anim": "spin"}]},
+     "sfx": [{"name": "clock", "at": "7:00", "gain": 0.3}]},
+
+    {"at": "grab your",
+     "visual": {"type": "char", "mood": "happy", "props": [{"icon": "hot-beverage", "x": 0.8, "y": 0.42, "size": 160, "at": "coffee"}]},
+     "stickers": [{"at": "normal", "text": "just a normal day", "style": "green", "y": 0.64, "rot": -2}]},
+
+    {"at": "7:10", "clock": "7:10 AM",
+     "visual": {"type": "explain", "kind": "drop", "icon": "hot-beverage", "cues": {"fall": "mug"}},
+     "sfx": [{"name": "stamp", "at": "hits", "gain": 0.35}]},
+
+    {"at": "Your right arm",
+     "visual": {"type": "char", "mood": "pain", "sweat": true, "anim": "shake",
+       "props": [{"icon": "flexed-biceps", "x": 0.8, "y": 0.36, "size": 160, "cross": true, "at": "won't"}]},
+     "stickers": [{"at": "right arm", "text": "arm won't move", "style": "red", "big": true, "y": 0.25, "rot": -3}],
+     "sfx": [{"name": "alert", "at": "right arm", "gain": 0.3}]},
+
+    {"at": "but your words",
+     "visual": {"type": "explain", "kind": "scramble", "text": "HELP!", "mood": "confused"}},
+
+    {"at": "Inside your brain",
+     "visual": {"type": "explain", "kind": "brain", "cues": {"clot": "clot"}},
+     "stickers": [{"at": "blocked", "text": "artery blocked", "style": "red", "y": 0.2, "rot": -2}]},
+
+    {"at": "and blood can't",
+     "visual": {"type": "explain", "kind": "vessel", "cues": {"clot": "can't"}},
+     "stickers": [{"at": "without", "text": "no blood = no oxygen", "style": "white", "y": 0.25, "rot": 2}]},
+
+    {"at": "you lose about",
+     "visual": {"type": "explain", "kind": "cells", "count": 2000000, "unit": "brain cells"},
+     "sfx": [{"name": "heartbeat", "at": "you lose", "gain": 0.3}]},
+
+    {"at": "To spot",
+     "visual": {"type": "explain", "kind": "befast", "cues": {"show": "To spot", "b": "balance", "e": "eyes", "f": "face drooping", "a": "arm weak", "s": "speech slurred", "t": "Time to call"}}},
+
+    {"at": "balance",
+     "visual": {"type": "explain", "kind": "befast", "cues": {"show": "To spot", "b": "balance", "e": "eyes", "f": "face drooping", "a": "arm weak", "s": "speech slurred", "t": "Time to call"}}},
+
+    {"at": "arm weak",
+     "visual": {"type": "explain", "kind": "befast", "cues": {"show": "To spot", "b": "balance", "e": "eyes", "f": "face drooping", "a": "arm weak", "s": "speech slurred", "t": "Time to call"}},
+     "sfx": [{"name": "alert", "at": "911", "gain": 0.25}]},
+
+    {"at": "7:40", "clock": "7:40 AM",
+     "visual": {"type": "icon", "icon": "ambulance", "anim": "shake", "size": 400,
+       "props": [{"icon": "hospital", "x": 0.8, "y": 0.33, "size": 160, "at": "ER"}]}},
+
+    {"at": "and go straight",
+     "visual": {"type": "icon", "icon": "x-ray", "size": 380, "anim": "pulse"},
+     "stickers": [{"at": "scanner", "text": "brain scan", "style": "yellow", "y": 0.64, "rot": 2}]},
+
+    {"at": "They inject",
+     "visual": {"type": "explain", "kind": "vessel", "clotted": true, "cues": {"dissolve": "dissolves"}},
+     "stickers": [{"at": "drug", "text": "clot-busting drug", "style": "green", "y": 0.25, "rot": -2}]},
+
+    {"at": "but it only",
+     "visual": {"type": "explain", "kind": "window", "hours": 4.5, "max": 8}},
+
+    {"at": "If that's",
+     "visual": {"type": "icon", "icon": "health-worker", "size": 400, "anim": "float"},
+     "stickers": [{"at": "not enough", "text": "plan B", "style": "yellow", "big": true, "y": 0.25, "rot": -3}]},
+
+    {"at": "slides a thin",
+     "visual": {"type": "explain", "kind": "body", "cues": {"go": "slides", "arrive": "brain"}},
+     "stickers": [{"at": "thin tube", "text": "a thin tube", "style": "white", "y": 0.2, "rot": -2}]},
+
+    {"at": "and pulls",
+     "visual": {"type": "explain", "kind": "vessel", "clotted": true, "cues": {"pull": "pulls"}},
+     "stickers": [{"at": "clot out", "text": "blood flows again", "style": "green", "y": 0.25, "rot": 2}],
+     "sfx": [{"name": "success", "at": "pulls", "gain": 0.3}]},
+
+    {"at": "Noon", "clock": "NOON",
+     "visual": {"type": "char", "mood": "neutral", "props": [{"icon": "flexed-biceps", "x": 0.8, "y": 0.36, "size": 150, "at": "moves"}]},
+     "stickers": [{"at": "moves", "text": "arm moves again", "style": "green", "y": 0.64, "rot": -2}]},
+
+    {"at": "and you manage",
+     "visual": {"type": "explain", "kind": "scramble", "text": "MY NAME IS...", "mood": "happy", "clear": true}},
+
+    {"at": "But now",
+     "visual": {"type": "explain", "kind": "months", "months": 6, "to": 0.6},
+     "stickers": [{"at": "rehab", "text": "months of rehab", "style": "yellow", "y": 0.25, "rot": -3}]},
+
+    {"at": "Stroke is one",
+     "visual": {"type": "icon", "icon": "wheelchair-symbol", "size": 360, "anim": "pulse"},
+     "stickers": [{"at": "top causes", "text": "a top cause", "style": "red", "big": true, "y": 0.25, "rot": 2}]},
+
+    {"at": "long-term disability",
+     "visual": {"type": "char", "mood": "sad"},
+     "stickers": [{"at": "long-term", "text": "of long-term disability", "style": "red", "y": 0.64, "rot": -2}]},
+
+    {"at": "Tonight", "clock": "10:00 PM",
+     "visual": {"type": "icon", "icon": "bed", "size": 380,
+       "props": [{"icon": "crescent-moon", "x": 0.2, "y": 0.33, "size": 140},
+                 {"icon": "zzz", "x": 0.8, "y": 0.34, "size": 130, "anim": "float"}]}},
+
+    {"at": "with one",
+     "visual": {"type": "char", "mood": "sleepy", "props": [{"icon": "folded-hands", "x": 0.8, "y": 0.36, "size": 150, "at": "Thank"}]},
+     "stickers": [{"at": "called fast", "text": "calling fast saved you", "style": "green", "y": 0.25, "rot": -2}]}
+  ],
+  "outro": {"at": "So, what", "title": "NEXT ONE?"}
+}

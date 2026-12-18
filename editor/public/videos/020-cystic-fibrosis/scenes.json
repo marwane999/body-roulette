@@ -1,0 +1,518 @@
+{
+  "condition": "CYSTIC FIBROSIS",
+  "hero": "her",
+  "sfxBoost": 3.3,
+  "bgPerBeat": true,
+  "introBg": "night",
+  "outroBg": "blue",
+  "tail": 2.4,
+  "hookSfx": [],
+  "roulette": {
+    "vivid": true,
+    "big": true,
+    "items": [
+      {
+        "label": "ECZEMA",
+        "icon": "raised-back-of-hand",
+        "rash": true
+      },
+      {
+        "label": "ASTHMA",
+        "icon": "lungs",
+        "badge": "wind-face"
+      },
+      {
+        "label": "POTS",
+        "icon": "face-with-spiral-eyes",
+        "badge": "anatomical-heart"
+      },
+      {
+        "label": "LUPUS",
+        "icon": "butterfly"
+      },
+      {
+        "label": "CELIAC",
+        "icon": "bread",
+        "cross": true
+      },
+      {
+        "label": "CYSTIC FIBROSIS",
+        "icon": "lungs",
+        "badge": "droplet"
+      },
+      {
+        "label": "SICKLE CELL",
+        "icon": "drop-of-blood",
+        "badge": "crescent-moon"
+      },
+      {
+        "label": "ENDOMETRIOSIS",
+        "icon": "uterus"
+      }
+    ],
+    "pick": "CYSTIC FIBROSIS",
+    "landOn": "fibrosis.",
+    "badgeOn": "24"
+  },
+  "cold": {
+    "until": "The roulette",
+    "bg": "yellow",
+    "visual": {
+      "type": "explain",
+      "kind": "apart",
+      "out": true,
+      "reaching": true
+    },
+    "sfx": [
+      {
+        "name": "heartbeat",
+        "at": "You meet",
+        "gain": 0.3
+      },
+      {
+        "name": "boing",
+        "at": "and you",
+        "gain": 0.25
+      },
+      {
+        "name": "wrong",
+        "at": "stay six",
+        "gain": 0.25
+      }
+    ],
+    "title": "POV: YOU HAVE *CYSTIC FIBROSIS*",
+    "scale": 0.9,
+    "drop": 50
+  },
+  "beats": [
+    {
+      "at": "7:00",
+      "clock": "7:00 AM",
+      "bg": "peach",
+      "visual": {
+        "type": "explain",
+        "kind": "vest",
+        "cues": {
+          "on": "strap on"
+        }
+      },
+      "sfx": [
+        {
+          "name": "click",
+          "at": "strap on",
+          "gain": 0.3
+        },
+        {
+          "name": "snore",
+          "at": "a vest",
+          "gain": 0.22,
+          "until": "Inside,"
+        }
+      ]
+    },
+    {
+      "at": "Inside,",
+      "clock": "",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "gene",
+        "cues": {
+          "break": "broken gene"
+        }
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": "Inside,",
+          "gain": 0.2
+        },
+        {
+          "name": "zap",
+          "at": "broken gene",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Salt can't",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "cftr",
+        "cues": {
+          "lock": "can't get",
+          "water": "so water"
+        }
+      },
+      "sfx": [
+        {
+          "name": "wrong",
+          "at": "can't get",
+          "gain": 0.28
+        },
+        {
+          "name": "water",
+          "at": "so water",
+          "gain": 0.22,
+          "until": "Your mucus"
+        }
+      ]
+    },
+    {
+      "at": "Your mucus",
+      "bg": "pink",
+      "visual": {
+        "type": "explain",
+        "kind": "lungs",
+        "cues": {
+          "thick": "turns thick",
+          "trap": "like glue"
+        }
+      },
+      "sfx": [
+        {
+          "name": "boing",
+          "at": "turns thick",
+          "gain": 0.25
+        },
+        {
+          "name": "alert",
+          "at": "trapping",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "8:00",
+      "clock": "8:00 AM",
+      "bg": "yellow",
+      "visual": {
+        "type": "explain",
+        "kind": "enzymes",
+        "cues": {
+          "pill": "Enzyme pills",
+          "every": "with every"
+        }
+      },
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "8:00",
+          "gain": 0.25
+        },
+        {
+          "name": "pop",
+          "at": "Enzyme pills",
+          "gain": 0.35
+        },
+        {
+          "name": "pop",
+          "at": "every meal",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "most snacks.",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Your parents",
+      "clock": "",
+      "bg": "peach",
+      "visual": {
+        "type": "explain",
+        "kind": "carriers",
+        "cues": {
+          "kids": "Two carriers,",
+          "hit": "one-in-four"
+        }
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": "Your parents",
+          "gain": 0.3
+        },
+        {
+          "name": "whoosh",
+          "at": "Two carriers,",
+          "gain": 0.22
+        },
+        {
+          "name": "stamp",
+          "at": "one-in-four",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "at": "3:00",
+      "clock": "3:00 PM",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "apart",
+        "meet": true
+      },
+      "stickers": [
+        {
+          "at": "online friend",
+          "text": "~40,000 in the US have CF",
+          "style": "red",
+          "x": 0.5,
+          "y": 0.665,
+          "rot": -3,
+          "fs": 52
+        }
+      ],
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "3:00",
+          "gain": 0.25
+        },
+        {
+          "name": "success",
+          "at": "finally meet",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "You want",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "apart",
+        "cues": {
+          "reach": "want to",
+          "tape": "stay six"
+        }
+      },
+      "stickers": [
+        {
+          "at": "but you",
+          "text": "CF isn't contagious. Germs are.",
+          "style": "red",
+          "x": 0.5,
+          "y": 0.25,
+          "rot": 3,
+          "fs": 48
+        }
+      ],
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "want to",
+          "gain": 0.3
+        },
+        {
+          "name": "whoosh",
+          "at": "stay six",
+          "gain": 0.25
+        },
+        {
+          "name": "alert",
+          "at": "dangerous",
+          "gain": 0.2
+        }
+      ]
+    },
+    {
+      "at": "In the",
+      "clock": "",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "era",
+        "cues": {
+          "stop": "rarely reached"
+        }
+      },
+      "sfx": [
+        {
+          "name": "oldsong",
+          "at": "In the",
+          "gain": 0.3,
+          "until": "Today,"
+        },
+        {
+          "name": "wrong",
+          "at": "rarely reached",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Today,",
+      "bg": "mint",
+      "visual": {
+        "type": "explain",
+        "kind": "life",
+        "cues": {
+          "max": "66"
+        }
+      },
+      "stickers": [
+        {
+          "at": "half are",
+          "text": "for babies born 2021–25",
+          "style": "green",
+          "x": 0.5,
+          "y": 0.25,
+          "rot": -3,
+          "fs": 52
+        }
+      ],
+      "sfx": [
+        {
+          "name": "count",
+          "at": "Today,",
+          "gain": 0.2
+        },
+        {
+          "name": "success",
+          "at": "66",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Five feet",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "vote",
+        "zoom": false,
+        "say": "\"FIVE FEET APART\"",
+        "leftIcon": "clapper-board",
+        "leftLabel": "realistic",
+        "rightIcon": "loudly-crying-face",
+        "rightLabel": "too dramatic",
+        "labelSize": 40,
+        "ask": "PICK A SIDE",
+        "cues": {
+          "mom": "realistic",
+          "you": "too dramatic?",
+          "comment": "Comment below."
+        }
+      },
+      "stickers": [
+        {
+          "at": "Five feet",
+          "text": "real rule: 6 ft",
+          "style": "red",
+          "x": 0.5,
+          "y": 0.665,
+          "rot": -3,
+          "fs": 52
+        }
+      ],
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "Five feet",
+          "gain": 0.25
+        },
+        {
+          "name": "pop",
+          "at": "realistic",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "too dramatic?",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "Comment below.",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "at": "Tonight,",
+      "clock": "9:00 PM",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "vest",
+        "night": true,
+        "cues": {
+          "on": "the vest"
+        }
+      },
+      "sfx": [
+        {
+          "name": "click",
+          "at": "the vest",
+          "gain": 0.3
+        },
+        {
+          "name": "snore",
+          "at": "the vest",
+          "gain": 0.2,
+          "until": "Still six"
+        }
+      ]
+    },
+    {
+      "at": "Still six",
+      "bg": "night",
+      "visual": {
+        "type": "explain",
+        "kind": "apart",
+        "night": true,
+        "out": true,
+        "reaching": true
+      },
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "Still six",
+          "gain": 0.25
+        },
+        {
+          "name": "drop",
+          "at": "gets it.",
+          "gain": 0.3
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "at": 62.3,
+    "ask": "Realistic or too dramatic?",
+    "items": [
+      {
+        "label": "LUPUS",
+        "icon": "butterfly"
+      },
+      {
+        "label": "FIBROMYALGIA",
+        "icon": "high-voltage"
+      },
+      {
+        "label": "CROHN'S",
+        "icon": "nauseated-face"
+      },
+      {
+        "label": "IBS",
+        "icon": "toilet"
+      },
+      {
+        "label": "MIGRAINE",
+        "icon": "face-with-head-bandage"
+      },
+      {
+        "label": "ASTHMA",
+        "icon": "lungs",
+        "badge": "wind-face"
+      }
+    ]
+  }
+}

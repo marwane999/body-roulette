@@ -1,0 +1,413 @@
+{
+ "condition": "COMMON COLD",
+ "tail": 2.15,
+ "bgPerBeat": true,
+ "introBg": "sky",
+ "sfxBoost": 3.3,
+ "hook": {
+  "noReel": true,
+  "scene": "street",
+  "shirt": "#2A5FE0",
+  "kicker": "NO JACKET = SICK?",
+  "mood": "worried",
+  "anim": "shiver",
+  "marks": [
+   "cold"
+  ],
+  "banner": "MOM WAS HALF RIGHT"
+ },
+ "hookSfx": [
+  {
+   "name": "wind",
+   "at": 0,
+   "gain": 0.35,
+   "until": "Science"
+  },
+  {
+   "name": "boom",
+   "at": 0,
+   "gain": 0.25
+  }
+ ],
+ "roulette": {
+  "items": [
+   {
+    "label": "FLU",
+    "icon": "microbe"
+   },
+   {
+    "label": "COMMON COLD",
+    "icon": "sneezing-face"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   }
+  ],
+  "pick": "COMMON COLD",
+  "landOn": "cold."
+ },
+ "outro": {
+  "at": 29.2,
+  "ask": "Team Mom or Team You?"
+ },
+ "beats": [
+  {
+   "at": "Science says",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "still": true,
+    "cues": {
+     "mom": "Science",
+     "you": "half"
+    }
+   },
+   "stickers": [
+    {
+     "at": "half",
+     "text": "50/50",
+     "style": "yellow",
+     "y": 0.2,
+     "rot": -4,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Science",
+     "gain": 0.3
+    },
+    {
+     "name": "bell",
+     "at": "half",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Cold air",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "nose",
+    "noVirus": true,
+    "label": "just cold air",
+    "temp": false,
+    "cues": {
+     "label": "Cold air",
+     "virus": "virus"
+    }
+   },
+   "stickers": [
+    {
+     "at": "can't",
+     "text": "myth",
+     "style": "red",
+     "y": 0.2,
+     "rot": 4,
+     "big": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wind",
+     "at": "Cold air",
+     "gain": 0.3,
+     "until": "only a virus"
+    },
+    {
+     "name": "wrong",
+     "at": "can't",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "only a virus",
+   "bg": "lime",
+   "visual": {
+    "type": "explain",
+    "kind": "nose",
+    "noVirus": true,
+    "zoom": 1.2,
+    "temp": false,
+    "cues": {
+     "virus": "virus"
+    }
+   },
+   "stickers": [
+    {
+     "at": "virus",
+     "text": "#1 cause: rhinovirus",
+     "style": "yellow",
+     "y": 0.2,
+     "rot": -3,
+     "fs": 54
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "virus",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "But here's",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "street",
+    "mood": "worried",
+    "cues": {
+     "breath": "Breathing"
+    }
+   },
+   "stickers": [
+    {
+     "at": "twist.",
+     "text": "the twist",
+     "style": "dark",
+     "y": 0.2,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "But here's",
+     "gain": 0.3
+    },
+    {
+     "name": "wind",
+     "at": "Breathing",
+     "gain": 0.35,
+     "until": "cools"
+    }
+   ]
+  },
+  {
+   "at": "cools the",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "nose",
+    "cues": {
+     "cool": "cools"
+    }
+   },
+   "stickers": [
+    {
+     "at": "nine degrees",
+     "text": "−9°F inside your nose",
+     "style": "blue",
+     "y": 0.2,
+     "rot": 3,
+     "fs": 54
+    }
+   ],
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "cools",
+     "gain": 0.3
+    },
+    {
+     "name": "ding",
+     "at": "nine degrees",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "at": "and your nose",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "nose",
+    "label": "bouncers",
+    "cues": {
+     "label": "bouncers,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "bouncers,",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "tiny bubbles",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "nose",
+    "zoom": 1.3,
+    "temp": false
+   },
+   "stickers": [
+    {
+     "at": "grab",
+     "text": "virus grabbed",
+     "style": "green",
+     "y": 0.2,
+     "rot": -3,
+     "fs": 54
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "grab",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "before",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "In the lab",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "dish",
+    "cues": {
+     "cold": "cold"
+    }
+   },
+   "stickers": [
+    {
+     "at": "lab,",
+     "text": "Harvard study, 2022",
+     "style": "white",
+     "y": 0.2,
+     "rot": 3,
+     "fs": 50
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "lab,",
+     "gain": 0.25
+    },
+    {
+     "name": "wind",
+     "at": "cold",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "released 42%",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "dish",
+    "cold": true,
+    "cues": {
+     "stamp": "42%"
+    }
+   },
+   "stickers": [
+    {
+     "at": "fewer",
+     "text": "fewer bouncers",
+     "style": "red",
+     "y": 0.2,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "42%",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "So when",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "office",
+    "cues": {
+     "sneeze": "sneezes,"
+    }
+   },
+   "sfx": [
+    {
+     "name": "sneeze",
+     "at": "sneezes,",
+     "gain": 0.45
+    }
+   ]
+  },
+  {
+   "at": "the virus walks",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "nose",
+    "cold": 1,
+    "cues": {
+     "invade": "walks"
+    }
+   },
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "walks",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "So who",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "cues": {
+     "mom": "mom",
+     "you": "you?",
+     "comment": "Comment"
+    }
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "wins",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "mom",
+     "gain": 0.35
+    },
+    {
+     "name": "pop",
+     "at": "you?",
+     "gain": 0.35
+    },
+    {
+     "name": "ding",
+     "at": "Comment",
+     "gain": 0.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "condition": "HS",
+ "noIntro": true,
+ "hero": "her",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 3.3,
+ "beats": [
+  {
+   "at": 0,
+   "clock": "",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "pit",
+    "cues": {
+     "cross": "is why",
+     "scars": "permanent scars."
+    }
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0,
+     "gain": 0.3,
+     "until": "is why"
+    },
+    {
+     "name": "wrong",
+     "at": "is why",
+     "gain": 0.3
+    },
+    {
+     "name": "stamp",
+     "at": "permanent scars.",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "at": "Your hair",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "follicle",
+    "cues": {
+     "clog": "clogging and",
+     "burst": "bursting under",
+     "chain": "spreading chain."
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "clogging and",
+     "gain": 0.3
+    },
+    {
+     "name": "boom",
+     "at": "bursting under",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "spreading chain.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Seven AM,",
+   "clock": "7:00 AM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "purse",
+    "cues": {
+     "purse": "invisible purse",
+     "friction": "the friction."
+    }
+   },
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "invisible purse",
+     "gain": 0.3
+    },
+    {
+     "name": "zap",
+     "at": "the friction.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Noon hits,",
+   "clock": "12:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "ew",
+    "cues": {
+     "say": "ew, maybe"
+    }
+   },
+   "sfx": [
+    {
+     "name": "gasp",
+     "at": "ew, maybe",
+     "gain": 0.25
+    },
+    {
+     "name": "wrong",
+     "at": "wash more?",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "That ignorance",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "ew",
+    "facts": true,
+    "cues": {
+     "dirt": "not dirt,",
+     "contag": "not contagious."
+    }
+   },
+   "sfx": [
+    {
+     "name": "stamp",
+     "at": "not dirt,",
+     "gain": 0.4
+    },
+    {
+     "name": "stamp",
+     "at": "not contagious.",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "at": "It strikes",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "spots",
+    "cues": {
+     "same": "same spots",
+     "pits": "your armpits,",
+     "groin": "your groin,",
+     "breast": "your breasts."
+    }
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "same spots",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "your armpits,",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "your groin,",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "your breasts.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Eight PM,",
+   "clock": "8:00 PM",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "date",
+    "cues": {
+     "hug": "leans in",
+     "panic": "you panic",
+     "tell": "whether to"
+    }
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "you panic",
+     "gain": 0.35,
+     "until": "If you"
+    },
+    {
+     "name": "pop",
+     "at": "whether to",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "If you",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "follicle",
+    "chained": true,
+    "cues": {
+     "tunnel": "tunnels beneath",
+     "scar": "rope-like scars."
+    }
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "tunnels beneath",
+     "gain": 0.3
+    },
+    {
+     "name": "stamp",
+     "at": "rope-like scars.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "For most",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "clinic",
+    "mode": "dx",
+    "docMood": "neutral",
+    "dx": "HS",
+    "dxLabel": "DIAGNOSIS",
+    "dx2Label": "WAITED",
+    "dx2": "~7 YEARS",
+    "cues": {
+     "dx": "names hidradenitis"
+    }
+   },
+   "stickers": [
+    {
+     "text": "AVERAGE DELAY: ~7 YRS",
+     "at": "seven brutal",
+     "y": 0.27,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "seven brutal",
+     "gain": 0.25
+    },
+    {
+     "name": "boom",
+     "at": "names hidradenitis",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "It is chronic,",
+   "clock": "",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "pit",
+    "calm": true,
+    "cues": {
+     "calms": "calms the",
+     "early": "catching it",
+     "boil": "calling it"
+    }
+   },
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "catching it",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "calling it",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": 58.45,
+   "clock": "",
+   "bg": "blue",
+   "visual": {
+    "type": "explain",
+    "kind": "follow",
+    "title": "FOLLOW\nFOR MORE",
+    "cues": {
+     "tap": 59.45,
+     "spin": 58.6
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 58.5,
+     "gain": 0.3
+    },
+    {
+     "name": "click",
+     "at": 59.45,
+     "gain": 0.4
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 58.45,
+  "ask": "Which disease should we do next?",
+  "follow": true,
+  "items": [
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "PMDD",
+    "icon": "face-with-spiral-eyes"
+   },
+   {
+    "label": "RAYNAUD'S",
+    "icon": "cold-face"
+   },
+   {
+    "label": "EDS",
+    "icon": "person-cartwheeling"
+   },
+   {
+    "label": "FIBROMYALGIA",
+    "icon": "face-with-head-bandage"
+   }
+  ]
+ },
+ "noOutro": true
+}

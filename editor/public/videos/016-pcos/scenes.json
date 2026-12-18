@@ -1,0 +1,508 @@
+{
+ "condition": "PCOS",
+ "hero": "her",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 2.1,
+ "hookSfx": [],
+ "roulette": {
+  "vivid": true,
+  "big": true,
+  "items": [
+   {
+    "label": "HEART ATTACK",
+    "icon": "anatomical-heart",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "POTS",
+    "icon": "face-with-spiral-eyes",
+    "badge": "anatomical-heart"
+   },
+   {
+    "label": "SICKLE CELL",
+    "icon": "drop-of-blood",
+    "badge": "crescent-moon"
+   },
+   {
+    "label": "PCOS",
+    "icon": "female-sign"
+   },
+   {
+    "label": "ENDOMETRIOSIS",
+    "icon": "uterus"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ],
+  "pick": "PCOS",
+  "landOn": "PCOS.",
+  "badgeOn": "24"
+ },
+ "cold": {
+  "until": "The roulette",
+  "bg": "yellow",
+  "visual": {
+   "type": "explain",
+   "kind": "pluck",
+   "mood": "worried",
+   "tagText": "age 24",
+   "cues": {
+    "pull": "chin,",
+    "pull2": "24.",
+    "tag": "only 24."
+   }
+  },
+  "sfx": [
+   {
+    "name": "pop",
+    "at": "chin,",
+    "gain": 0.35
+   },
+   {
+    "name": "pop",
+    "at": "24.",
+    "gain": 0.35
+   }
+  ],
+  "title": "POV: YOU HAVE *PCOS*",
+  "drop": 60
+ },
+ "beats": [
+  {
+   "at": 11.1,
+   "clock": "7:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "late",
+    "cues": {
+     "flip": "two months",
+     "test": "pregnant."
+    }
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "7:00",
+     "gain": 0.25
+    },
+    {
+     "name": "whoosh",
+     "at": "two months",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "pregnant.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "The mirror.",
+   "clock": "7:10 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "mirror",
+    "mood": "worried",
+    "marks": [
+     "acne",
+     "thinning"
+    ],
+    "labels": [
+     {
+      "cue": "acne",
+      "text": "acne",
+      "x": 260,
+      "y": 1090,
+      "rot": -5
+     },
+     {
+      "cue": "thin",
+      "text": "thinning",
+      "x": 790,
+      "y": 560,
+      "rot": 5
+     }
+    ],
+    "cues": {
+     "acne": "Acne",
+     "thin": "thinning"
+    },
+    "size": 620,
+    "dy": 130
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "The mirror.",
+     "gain": 0.2
+    },
+    {
+     "name": "pop",
+     "at": "Acne",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "thinning",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Inside,",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "hormones",
+    "cues": {
+     "insulin": "insulin",
+     "trick": "tricks",
+     "t": "making extra"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Inside,",
+     "gain": 0.2
+    },
+    {
+     "name": "alert",
+     "at": "insulin",
+     "gain": 0.2
+    },
+    {
+     "name": "zap",
+     "at": "testosterone.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Your eggs",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "follicles",
+    "cues": {
+     "grow": "grow,",
+     "stuck": "stuck,",
+     "planes": "planes"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "grow,",
+     "gain": 0.3
+    },
+    {
+     "name": "boing",
+     "at": "stuck,",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "never take",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "the cysts",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "cysts",
+    "cues": {
+     "not": "not even"
+    }
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": "the cysts",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "not even",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "That's why",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "rename",
+    "cues": {
+     "year": "this year,",
+     "rename": "renamed"
+    }
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "this year,",
+     "gain": 0.25
+    },
+    {
+     "name": "stamp",
+     "at": "renamed",
+     "gain": 0.35
+    },
+    {
+     "name": "boom",
+     "at": "PMOS.",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "It affects",
+   "bg": "lavender",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 1,
+    "cols": 5,
+    "hitMood": "worried",
+    "glow": true,
+    "size": 160
+   },
+   "stickers": [
+    {
+     "at": "affects",
+     "text": "up to 5 million US women",
+     "style": "red",
+     "x": 0.5,
+     "y": 0.27,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "10",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "2:00",
+   "clock": "2:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "clinic",
+    "mode": "dx",
+    "tube": "blood test",
+    "dx": "PCOS",
+    "dxLabel": "DIAGNOSIS",
+    "dx2Label": "CURE",
+    "dx2": "NONE YET",
+    "cues": {
+     "test": "Blood tests,",
+     "dx": "finally a"
+    }
+   },
+   "stickers": [
+    {
+     "at": "manage",
+     "text": "treatment helps symptoms",
+     "style": "green",
+     "x": 0.5,
+     "y": 0.665,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "2:00",
+     "gain": 0.25
+    },
+    {
+     "name": "boom",
+     "at": "name.",
+     "gain": 0.3
+    },
+    {
+     "name": "correct",
+     "at": "manage",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "More than",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "key",
+    "rusty": true,
+    "on": true,
+    "cues": {
+     "rust": "type 2"
+    }
+   },
+   "stickers": [
+    {
+     "at": "ask",
+     "text": "1 simple blood test",
+     "style": "green",
+     "x": 0.5,
+     "y": 0.665,
+     "rot": 3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "half",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "type 2",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "ask",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Then someone",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "zoom": false,
+    "say": "\"JUST LOSE WEIGHT\"",
+    "leftIcon": "green-salad",
+    "leftLabel": "real advice",
+    "rightIcon": "face-with-rolling-eyes",
+    "rightLabel": "brush-off",
+    "labelSize": 46,
+    "ask": "PICK A SIDE",
+    "cues": {
+     "mom": "Real advice",
+     "you": "brush-off?",
+     "comment": "Comment"
+    }
+   },
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "lose",
+     "gain": 0.3
+    },
+    {
+     "name": "bell",
+     "at": "Real advice",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "brush-off?",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "Comment",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Tomorrow,",
+   "clock": "",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "pluck",
+    "mood": "sad",
+    "marks": [],
+    "nameText": "PCOS",
+    "cues": {
+     "name": "know why."
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Tomorrow,",
+     "gain": 0.2
+    },
+    {
+     "name": "drop",
+     "at": "know why.",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 58.35,
+  "ask": "Real advice or brush-off?",
+  "items": [
+   {
+    "label": "POTS",
+    "icon": "face-with-spiral-eyes",
+    "badge": "anatomical-heart"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "SICKLE CELL",
+    "icon": "drop-of-blood",
+    "badge": "crescent-moon"
+   },
+   {
+    "label": "HEART ATTACK",
+    "icon": "anatomical-heart",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ]
+ }
+}

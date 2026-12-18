@@ -1,0 +1,815 @@
+{
+ "condition": "ECZEMA",
+ "bgPerBeat": true,
+ "introBg": "lavender",
+ "outroBg": "pink",
+ "hook": {
+  "kicker": "DON'T SCRATCH",
+  "title": "24 HOURS WITH",
+  "mood": "pain",
+  "marks": [
+   "scratch",
+   "patch"
+  ],
+  "anim": "shake"
+ },
+ "roulette": {
+  "items": [
+   {
+    "label": "MONO",
+    "icon": "kiss-mark"
+   },
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs"
+   },
+   {
+    "label": "EPILEPSY",
+    "icon": "high-voltage"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   },
+   {
+    "label": "SCOLIOSIS",
+    "icon": "spine-s"
+   },
+   {
+    "label": "SLEEP APNEA",
+    "icon": "sleeping-face"
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage"
+   }
+  ],
+  "pick": "ECZEMA",
+  "landOn": "eczema."
+ },
+ "beats": [
+  {
+   "at": "About",
+   "bg": "lavender",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 1,
+    "cols": 5
+   },
+   "stickers": [
+    {
+     "at": "know",
+     "text": "1 in 10",
+     "style": "red",
+     "y": 0.27,
+     "rot": -4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "10",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "3 AM.",
+   "clock": "3:00 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "anim": "shake",
+    "marks": [
+     "scratch",
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "crescent-moon",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 150,
+      "anim": "float"
+     },
+     {
+      "icon": "drop-of-blood",
+      "x": 0.2,
+      "y": 0.32,
+      "size": 130,
+      "at": "bleed."
+     }
+    ]
+   },
+   "gauge": {
+    "label": "itch",
+    "icon": "raised-back-of-hand",
+    "from": 0.6,
+    "to": 0.95,
+    "color": "#EF4452"
+   },
+   "stickers": [
+    {
+     "at": "wake",
+     "text": "worse at night",
+     "style": "white",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "And no,",
+   "clock": "3:05 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "confused",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "lotion-bottle",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 160,
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "dry",
+     "text": "MYTH",
+     "style": "red",
+     "y": 0.25,
+     "rot": 4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "dry",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Healthy",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "skin"
+   },
+   "stickers": [
+    {
+     "at": "brick",
+     "text": "healthy skin",
+     "style": "green",
+     "y": 0.25,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "at": "Yours",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "skin",
+    "faulty": true,
+    "cues": {
+     "gaps": "broken",
+     "water": "leaks"
+    }
+   },
+   "stickers": [
+    {
+     "at": "Yours",
+     "text": "eczema skin",
+     "style": "red",
+     "y": 0.25,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "broken",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "irritants",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "skin",
+    "faulty": true,
+    "cues": {
+     "germs": "irritants",
+     "immune": "overreacts."
+    }
+   },
+   "stickers": [
+    {
+     "at": "immune",
+     "text": "immune alarm",
+     "style": "red",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "overreacts.",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "7 AM.",
+   "clock": "7:00 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "shower",
+      "x": 0.2,
+      "y": 0.3,
+      "size": 170
+     },
+     {
+      "icon": "soap",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 140,
+      "at": "Fragrance-free"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "Lukewarm",
+     "text": "never hot",
+     "style": "yellow",
+     "y": 0.67,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "7",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Moisturizer",
+   "clock": "7:20 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "char",
+    "mood": "tired",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "lotion-bottle",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 170,
+      "anim": "shake"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "twice",
+     "text": "2x a day",
+     "style": "white",
+     "y": 0.25,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "at": "And people",
+   "clock": "7:30 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "char",
+    "mood": "sad",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "lotion-bottle",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 150
+     },
+     {
+      "icon": "cross-mark",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 190,
+      "at": "cure."
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "cure.",
+     "text": "not a cure",
+     "style": "red",
+     "y": 0.67,
+     "rot": -4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "cure.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Noon.",
+   "clock": "12:00 PM",
+   "bg": "yellow",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "yarn",
+      "x": 0.2,
+      "y": 0.3,
+      "size": 160,
+      "at": "wool"
+     },
+     {
+      "icon": "coat",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 170,
+      "at": "sweater,"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "wool",
+     "text": "wool",
+     "style": "white",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "sweater,",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "and your",
+   "clock": "12:05 PM",
+   "bg": "yellow",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "anim": "shake",
+    "marks": [
+     "scratch",
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "coat",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 160
+     }
+    ]
+   },
+   "gauge": {
+    "label": "itch",
+    "icon": "raised-back-of-hand",
+    "from": 0.3,
+    "to": 0.9,
+    "color": "#EF4452"
+   },
+   "stickers": [
+    {
+     "at": "itches",
+     "text": "wool = trigger",
+     "style": "red",
+     "y": 0.67,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "itches",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "4 PM.",
+   "clock": "4:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "sweat": true,
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "briefcase",
+      "x": 0.2,
+      "y": 0.3,
+      "size": 150
+     },
+     {
+      "icon": "laptop",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 150
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "stress,",
+     "text": "big meeting",
+     "style": "white",
+     "y": 0.25,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "4",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "and a",
+   "clock": "4:05 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "char",
+    "mood": "worried",
+    "sweat": true,
+    "anim": "shake",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "laptop",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 150
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "patch",
+     "text": "stress = flare",
+     "style": "red",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "patch",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Someone",
+   "clock": "4:10 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "char",
+    "mood": "sad",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "face-with-hand-over-mouth",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 190,
+      "anim": "shake"
+     }
+    ]
+   },
+   "stickers": [],
+   "sfx": []
+  },
+  {
+   "at": "It's not",
+   "clock": "4:11 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "microbe",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 170
+     },
+     {
+      "icon": "cross-mark",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 210,
+      "at": "contagious."
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "contagious.",
+     "text": "NOT contagious",
+     "style": "green",
+     "y": 0.67,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": "contagious.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Now",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "itch"
+   },
+   "stickers": [
+    {
+     "at": "cruel",
+     "text": "the trap",
+     "style": "red",
+     "y": 0.25,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "Now",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "So it",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "itch"
+   },
+   "stickers": [
+    {
+     "at": "flares.",
+     "text": "itch-scratch cycle",
+     "style": "white",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "flares.",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "\"Just",
+   "clock": "3:00 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "char",
+    "mood": "pain",
+    "anim": "shake",
+    "marks": [
+     "scratch",
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "crescent-moon",
+      "x": 0.8,
+      "y": 0.3,
+      "size": 150,
+      "anim": "float"
+     },
+     {
+      "icon": "zzz",
+      "x": 0.2,
+      "y": 0.32,
+      "size": 130,
+      "anim": "float"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "Sure.",
+     "text": "yeah, right",
+     "style": "white",
+     "y": 0.25,
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "at": "Send",
+   "clock": "6:00 PM",
+   "bg": "sky",
+   "visual": {
+    "type": "char",
+    "mood": "happy",
+    "props": [
+     {
+      "icon": "mobile-phone",
+      "x": 0.2,
+      "y": 0.32,
+      "size": 150,
+      "anim": "shake"
+     },
+     {
+      "icon": "lotion-bottle",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 150
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "friend",
+     "text": "send it",
+     "style": "green",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Send",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Tonight,",
+   "clock": "9:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "char",
+    "mood": "neutral",
+    "marks": [
+     "patch"
+    ],
+    "props": [
+     {
+      "icon": "man-health-worker",
+      "x": 0.2,
+      "y": 0.32,
+      "size": 170
+     },
+     {
+      "icon": "lotion-bottle",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 150,
+      "at": "cream"
+     }
+    ]
+   },
+   "gauge": {
+    "label": "itch",
+    "icon": "raised-back-of-hand",
+    "from": 0.9,
+    "to": 0.3,
+    "color": "#3DBE6B"
+   },
+   "stickers": [
+    {
+     "at": "prescription",
+     "text": "prescription",
+     "style": "white",
+     "y": 0.67,
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "calms",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "And for",
+   "clock": "9:30 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "char",
+    "mood": "happy",
+    "props": [
+     {
+      "icon": "syringe",
+      "x": 0.8,
+      "y": 0.32,
+      "size": 170,
+      "at": "injections"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "severe",
+     "text": "severe cases",
+     "style": "yellow",
+     "y": 0.25,
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "success",
+     "at": "lives.",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": "Be honest",
+  "title": "COULD YOU?"
+ },
+ "hookSfx": [
+  {
+   "name": "boom",
+   "at": "eczema.",
+   "gain": 0.3
+  }
+ ]
+}

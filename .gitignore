@@ -1,0 +1,27 @@
+# keys never leave the laptop
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.claude/worktrees/
+# rebuilt by npm / pip
+node_modules/
+.venv/
+__pycache__/
+.playwright-mcp/
+.preview.json
+# heavy or laptop-only
+archive/
+tools/earshot/
+inspiration/**/*.mp4
+videos/*/out/
+videos/*/qa/
+videos/*/judj*/
+videos/**/*.mp4
+videos/**/*.wav
+--help/
+.cloud-sync-state.json
+# raw scrapes hold other people's contact details; written notes stay
+data/research/**
+!data/research/**/
+!data/research/**/*.md

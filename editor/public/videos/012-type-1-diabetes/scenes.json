@@ -1,0 +1,430 @@
+{
+ "condition": "TYPE 1 DIABETES",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "hookSfx": [],
+ "roulette": {
+  "vivid": true,
+  "items": [
+   {
+    "label": "FLU",
+    "icon": "face-with-thermometer"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "HEART ATTACK",
+    "icon": "anatomical-heart",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "ADHD",
+    "icon": "brain",
+    "badge": "cyclone"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "TYPE 1 DIABETES",
+    "icon": "drop-of-blood",
+    "badge": "syringe"
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "MONO",
+    "icon": "kiss-mark",
+    "badge": "microbe"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ],
+  "pick": "TYPE 1 DIABETES",
+  "landOn": "type",
+  "badgeOn": "24",
+  "big": true
+ },
+ "beats": [
+  {
+   "at": "7:00",
+   "clock": "7:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "scan",
+    "cues": {
+     "scan": "scan"
+    }
+   },
+   "stickers": [
+    {
+     "at": "sensor",
+     "text": "2.1M Americans have it",
+     "style": "yellow",
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -3,
+     "fs": 52
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "scan",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Your immune",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "pancreas",
+    "label": "pancreas",
+    "cues": {
+     "attack": "destroyed"
+    }
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "destroyed",
+     "gain": 0.3
+    }
+   ],
+   "clock": ""
+  },
+  {
+   "at": "the key",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "key",
+    "cues": {
+     "key": "key"
+    }
+   },
+   "sfx": [
+    {
+     "name": "correct",
+     "at": "into",
+     "gain": 0.3
+    }
+   ],
+   "clock": ""
+  },
+  {
+   "at": "And no,",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "candy",
+    "mood": "confused",
+    "cues": {
+     "cross": "candy."
+    }
+   },
+   "stickers": [
+    {
+     "at": "no,",
+     "text": "MYTH",
+     "style": "red",
+     "big": true,
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -5,
+     "sfx": "wrong"
+    }
+   ],
+   "clock": ""
+  },
+  {
+   "at": "8:00",
+   "clock": "8:00 AM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "kitchen",
+    "carbs": 15,
+    "cues": {
+     "count": "count",
+     "inject": "inject."
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "inject.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Be honest,",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "leftIcon": "fork-and-knife-with-plate",
+    "leftLabel": "at the table",
+    "rightIcon": "toilet",
+    "rightLabel": "bathroom",
+    "ask": "PICK A SIDE",
+    "cues": {
+     "mom": "table",
+     "you": "bathroom?",
+     "comment": "bathroom?"
+    }
+   },
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "table",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "11:00",
+   "clock": "11:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "meeting",
+    "cues": {
+     "shake": "shaking,",
+     "sweat": "sweating,"
+    }
+   },
+   "gauge": {
+    "label": "blood sugar",
+    "icon": "drop-of-blood",
+    "from": 0.55,
+    "to": 0.12,
+    "color": "auto",
+    "dur": 80
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "shaking,",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "at": "low blood",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "alarm",
+    "label": "below 70 mg/dL",
+    "mood": "pain",
+    "cues": {
+     "on": "low"
+    },
+    "props": [
+     {
+      "icon": "beverage-box",
+      "x": 0.47,
+      "y": 0.6,
+      "size": 170,
+      "at": "Juice,"
+     }
+    ]
+   },
+   "stickers": [
+    {
+     "at": "Juice,",
+     "text": "fast sugar first",
+     "style": "green",
+     "x": 0.68,
+     "y": 0.66,
+     "rot": 3,
+     "fs": 50
+    }
+   ],
+   "sfx": [
+    {
+     "name": "siren",
+     "at": "low",
+     "gain": 0.3,
+     "until": "Juice,"
+    }
+   ]
+  },
+  {
+   "at": "If someone",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "meeting",
+    "cues": {
+     "shake": "If someone",
+     "sweat": "If someone",
+     "faint": "passes",
+     "call": "call"
+    }
+   },
+   "stickers": [],
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "out,",
+     "gain": 0.35
+    },
+    {
+     "name": "siren",
+     "at": "911.",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "at": "10:00",
+   "clock": "10:00 PM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "thirst",
+    "trips": 4,
+    "cues": {
+     "pee": "peeing"
+    }
+   },
+   "gauge": {
+    "label": "blood sugar",
+    "icon": "drop-of-blood",
+    "from": 0.5,
+    "to": 0.95,
+    "color": "#EF4452",
+    "dur": 90
+   },
+   "sfx": [
+    {
+     "name": "water",
+     "at": "thirsty,",
+     "gain": 0.25,
+     "until": "Now"
+    }
+   ]
+  },
+  {
+   "at": "3:00",
+   "clock": "3:00 AM",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "scan",
+    "mode": "alarm",
+    "cues": {
+     "wake": "sensor"
+    }
+   },
+   "sfx": [
+    {
+     "name": "alert",
+     "at": "sensor",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Juice, half",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "scan",
+    "mode": "sip"
+   },
+   "sfx": [
+    {
+     "name": "water",
+     "gain": 0.15,
+     "until": "asleep."
+    }
+   ]
+  },
+  {
+   "at": "And at 7:00",
+   "clock": "7:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "scan",
+    "value": "104",
+    "cues": {
+     "scan": "scan"
+    }
+   },
+   "stickers": [
+    {
+     "at": "again.",
+     "text": "every. single. day.",
+     "style": "yellow",
+     "x": 0.5,
+     "y": 0.25,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": "scan",
+     "gain": 0.25
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": "So, what",
+  "title": "NEXT ONE?"
+ },
+ "cold": {
+  "until": "The roulette",
+  "bg": "lavender",
+  "title": "POV: YOU HAVE *TYPE 1 DIABETES*",
+  "drop": 50,
+  "visual": {
+   "type": "explain",
+   "kind": "thirst",
+   "trips": 4,
+   "cues": {
+    "pee": "peeing"
+   }
+  },
+  "gauge": {
+   "label": "blood sugar",
+   "icon": "drop-of-blood",
+   "from": 0.3,
+   "to": 0.98,
+   "color": "#EF4452",
+   "dur": 85
+  },
+  "sfx": [
+   {
+    "name": "water",
+    "at": "thirsty,",
+    "gain": 0.25,
+    "until": "Now"
+   }
+  ],
+  "scale": 0.9
+ }
+}

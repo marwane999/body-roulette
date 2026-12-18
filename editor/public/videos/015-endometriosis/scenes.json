@@ -1,0 +1,397 @@
+{
+ "condition": "ENDOMETRIOSIS",
+ "hero": "her",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 1.8,
+ "hookSfx": [],
+ "roulette": {
+  "vivid": true,
+  "big": true,
+  "items": [
+   {
+    "label": "HEART ATTACK",
+    "icon": "anatomical-heart",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "PCOS",
+    "icon": "female-sign"
+   },
+   {
+    "label": "ENDOMETRIOSIS",
+    "icon": "uterus"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ],
+  "pick": "ENDOMETRIOSIS",
+  "landOn": "endometriosis.",
+  "badgeOn": "24"
+ },
+ "cold": {
+  "until": "The roulette",
+  "bg": "yellow",
+  "visual": {
+   "type": "explain",
+   "kind": "restroom",
+   "cues": {
+    "call": "call it"
+   }
+  },
+  "sfx": [
+   {
+    "name": "heartbeat",
+    "at": "Curled",
+    "gain": 0.3,
+    "until": "The roulette"
+   },
+   {
+    "name": "boing",
+    "at": "call it",
+    "gain": 0.25
+   }
+  ],
+  "title": "POV: YOU HAVE *ENDOMETRIOSIS*",
+  "scale": 0.9,
+  "drop": 50
+ },
+ "beats": [
+  {
+   "at": 11.45,
+   "clock": "7:00 AM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "period",
+    "cues": {
+     "start": "starts."
+    }
+   },
+   "gauge": {
+    "label": "pain",
+    "icon": "high-voltage",
+    "from": 0.15,
+    "to": 0.85,
+    "color": "#EF4452",
+    "dur": 40
+   },
+   "sfx": [
+    {
+     "name": "clock",
+     "at": "7:00",
+     "gain": 0.25
+    },
+    {
+     "name": "zap",
+     "at": "starts.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tissue like",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "uterus",
+    "cues": {
+     "grow": "grows"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Tissue",
+     "gain": 0.2
+    },
+    {
+     "name": "pop",
+     "at": "grows",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "outside",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Every period,",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "uterus",
+    "grown": true,
+    "cues": {
+     "bleed": "bleeds,",
+     "trap": "can't easily"
+    }
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": "bleeds,",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "out.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "More than",
+   "bg": "lavender",
+   "visual": {
+    "type": "people",
+    "n": 10,
+    "hit": 1,
+    "cols": 5,
+    "hitMood": "pain",
+    "glow": true,
+    "size": 160
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "10",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "aged",
+     "gain": 0.3
+    }
+   ],
+   "stickers": [
+    {
+     "at": "aged",
+     "text": "up to 1 in 2 with infertility",
+     "style": "red",
+     "x": 0.5,
+     "y": 0.27,
+     "rot": -3,
+     "fs": 56
+    }
+   ]
+  },
+  {
+   "at": "2:00",
+   "clock": "2:00 PM",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "clinic",
+    "mode": "talk",
+    "say": "JUST A BAD PERIOD",
+    "youMood": "sad",
+    "cues": {
+     "say": "just a"
+    }
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": "doctor",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "period.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Diagnosis can",
+   "clock": "",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "range",
+    "min": 4,
+    "max": 12,
+    "unit": "years",
+    "icon": "hourglass-done",
+    "cues": {
+     "min": "4",
+     "max": "12"
+    }
+   },
+   "stickers": [
+    {
+     "at": "Diagnosis",
+     "text": "only surgery confirms it",
+     "style": "red",
+     "x": 0.5,
+     "y": 0.27,
+     "rot": -3,
+     "fs": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": "4",
+     "gain": 0.3
+    },
+    {
+     "name": "bell",
+     "at": "12",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "No cure",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "uterus",
+    "calm": true,
+    "note": "symptoms can be treated"
+   },
+   "sfx": [
+    {
+     "name": "wrong",
+     "at": "cure",
+     "gain": 0.25
+    },
+    {
+     "name": "correct",
+     "at": "treatment",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Should period",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "zoom": true,
+    "leftIcon": "face-with-thermometer",
+    "leftLabel": "sick day",
+    "rightIcon": "briefcase",
+    "rightLabel": "push through",
+    "labelSize": 46,
+    "ask": "PICK A SIDE",
+    "cues": {
+     "mom": "sick",
+     "you": "day?",
+     "comment": "Comment"
+    }
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": "Should",
+     "gain": 0.3
+    },
+    {
+     "name": "boing",
+     "at": "sick",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "Comment",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "Next month,",
+   "clock": "",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "restroom",
+    "cues": {
+     "name": "know its"
+    }
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": "Next",
+     "gain": 0.25,
+     "until": "but now"
+    },
+    {
+     "name": "drop",
+     "at": "name.",
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "at": 38.95,
+  "ask": "Sick day or push through?",
+  "items": [
+   {
+    "label": "HEART ATTACK",
+    "icon": "anatomical-heart",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "PCOS",
+    "icon": "female-sign"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "butterfly"
+   },
+   {
+    "label": "CELIAC",
+    "icon": "bread",
+    "cross": true
+   },
+   {
+    "label": "MIGRAINE",
+    "icon": "face-with-head-bandage",
+    "badge": "high-voltage"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "lungs",
+    "badge": "wind-face"
+   },
+   {
+    "label": "ECZEMA",
+    "icon": "raised-back-of-hand",
+    "rash": true
+   }
+  ]
+ }
+}

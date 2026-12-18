@@ -1,0 +1,243 @@
+// The Body Roulette mascot: the account owner's avatar (brand/profile-image.png), in every video.
+// Curly brown hair, thick brows, big dark eyes with a shine, small nose, rosy cheeks, royal-blue crew-neck tee.
+// Keep him consistent: change the look here only, and keep it matching the profile image.
+import React from 'react';
+import {useCurrentFrame} from 'remotion';
+import {INK, SHIRT, SKIN} from './theme';
+
+export type Mood = 'neutral' | 'happy' | 'worried' | 'shocked' | 'pain' | 'sleepy' | 'sick' | 'sad' | 'tired' | 'confused';
+/** Body marks drawn on the mascot (003 mono): throat = red burning glow at the throat, glands = swollen lumps under the jaw,
+ *  hand = hand touching the neck, thermo = thermometer in the mouth, rash = red spots on the face, virus = glowing virus hidden in the chest.
+ *  (004 scoliosis) brace = rigid white plastic back brace strapped over the torso.
+ *  (006 eczema) scratch = hand scratching the cheek fast + scratch lines, patch = red, scaly eczema patch on the neck.
+ *  (005 sleep apnea) sensors = nasal airflow tube + chest belt + recorder box (home sleep test), cpap = CPAP mask over
+ *  nose and mouth with straps and a hose, little air puffs going in, choke = red squeeze glow at the throat + sweat (choking). */
+export type Mark = 'throat' | 'glands' | 'hand' | 'thermo' | 'rash' | 'virus' | 'brace' | 'scratch' | 'patch' | 'sensors' | 'cpap' | 'choke';
+
+const VirusDot: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
+	<g transform={`translate(${x} ${y})`}>
+		{Array.from({length: 8}, (_, i) => {
+			const a = (i / 8) * Math.PI * 2;
+			return <g key={i}><line x1={Math.cos(a) * r} y1={Math.sin(a) * r} x2={Math.cos(a) * r * 1.45} y2={Math.sin(a) * r * 1.45} stroke={INK} strokeWidth={4} /><circle cx={Math.cos(a) * r * 1.5} cy={Math.sin(a) * r * 1.5} r={r * 0.22} fill="#5BBF4A" stroke={INK} strokeWidth={3} /></g>;
+		})}
+		<circle r={r} fill="#5BBF4A" stroke={INK} strokeWidth={5} />
+		<circle cx={-r * 0.3} cy={-r * 0.2} r={r * 0.2} fill="#3E9A33" /><circle cx={r * 0.35} cy={r * 0.25} r={r * 0.16} fill="#3E9A33" />
+	</g>
+);
+
+const HAIR = '#5C3120';
+const HAIR_DARK = '#381A0C';
+const BROW = '#3A1F10';
+const S = {stroke: INK, strokeWidth: 8, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
+
+// Tousled wavy hair like the profile image (2026-12-01 redesign): tall volume made of pointed, swept locks
+// around the top, a parting on the right, and a big fringe lock falling over the LEFT side of the forehead.
+// One outlined silhouette (outer locks + hairline), then strand lines inside.
+const HC = {x: 200, y: 150, rx: 112, ry: 100};
+const pt = (deg: number, k: number) => {
+	const a = (deg * Math.PI) / 180;
+	return [HC.x + HC.rx * k * Math.cos(a), HC.y - HC.ry * k * Math.sin(a)] as const;
+};
+// fewer, bigger, uneven locks: tallest at the top-left like the avatar
+const TIP_K = [1.12, 1.3, 1.22, 1.42, 1.3, 1.36, 1.2, 1.1];
+const A0 = 206, A1 = -26, N = TIP_K.length, STEP = (A0 - A1) / N;
+const fx = (p: readonly [number, number]) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`;
+const HAIR_PATH = (() => {
+	let d = `M${fx(pt(A0, 0.98))}`;
+	for (let i = 0; i < N; i++) {
+		const va = A0 - i * STEP, vb = va - STEP, k = TIP_K[i];
+		// a rounded wave lobe that leans toward its start, so the locks look swept and tousled (not spiky)
+		d += ` C${fx(pt(va - STEP * 0.02, k * 1.1))} ${fx(pt(va - STEP * 0.6, k * 1.14))} ${fx(pt(vb, 0.96))}`;
+	}
+	// hairline, right to left: right temple up to the parting, then the big fringe lock over the LEFT forehead
+	d += ' C306 160 294 130 268 122';
+	d += ' C254 118 246 116 238 118';
+	d += ' C200 106 150 120 138 166'; // fringe lock, rounded tip touching the left brow
+	d += ' C134 148 126 138 116 146';
+	d += ' C108 156 108 172 114 186'; // small lock at the left temple
+	d += ' C106 186 102 190 99 194 Z';
+	return d;
+})();
+// strand lines inside the top locks and along the fringe (none on the sides, where they would spill onto the face)
+const STRANDS = (() => {
+	const s: string[] = [];
+	for (let i = 1; i < N - 1; i++) {
+		const va = A0 - i * STEP, ta = va - STEP * 0.4;
+		const a = pt(ta + 8, 0.8), c = pt(ta - 2, 0.98), b = pt(ta - 4, TIP_K[i] * 0.98);
+		s.push(`M${fx(a)} Q${fx(c)} ${fx(b)}`);
+	}
+	s.push('M226 108 Q182 112 154 150', 'M206 96 Q168 104 140 136');
+	return s;
+})();
+
+const Hair: React.FC = () => (
+	<g>
+		<path d={HAIR_PATH} fill={HAIR} stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+		{STRANDS.map((d, i) => <path key={i} d={d} fill="none" stroke={HAIR_DARK} strokeWidth={5} strokeLinecap="round" />)}
+	</g>
+);
+
+const Eyes: React.FC<{mood: Mood; blink: boolean}> = ({mood, blink}) => {
+	const L = 160, R = 240, y = 200;
+	const arc = (x: number, up: boolean) => <path d={up ? `M${x - 20} ${y + 6} Q${x} ${y - 16} ${x + 20} ${y + 6}` : `M${x - 20} ${y - 2} Q${x} ${y + 16} ${x + 20} ${y - 2}`} fill="none" {...S} />;
+	if (mood === 'happy') return <>{arc(L, true)}{arc(R, true)}</>;
+	if (mood === 'sleepy' || blink) return <>{arc(L, false)}{arc(R, false)}</>;
+	if (mood === 'pain') return <><path d={`M${L - 18} ${y - 14} L${L + 14} ${y} L${L - 18} ${y + 14}`} fill="none" {...S} /><path d={`M${R + 18} ${y - 14} L${R - 14} ${y} L${R + 18} ${y + 14}`} fill="none" {...S} /></>;
+	const shocked = mood === 'shocked';
+	const rx = shocked ? 30 : 26, ry = shocked ? 34 : 30;
+	const pr = shocked ? 11 : 18;
+	const dx = mood === 'confused' ? 6 : 3;
+	const lid = mood === 'sick' || mood === 'tired';
+	return (
+		<>
+			{[L, R].map((x) => (
+				<g key={x}>
+					<ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#fff" stroke={INK} strokeWidth={6} />
+					<circle cx={x + dx} cy={y + 3} r={pr} fill="#111" />
+					<circle cx={x + dx + pr * 0.4} cy={y + 3 - pr * 0.45} r={Math.max(4, pr * 0.32)} fill="#fff" />
+					{lid && <path d={`M${x - rx - 3} ${y - 2} A${rx + 3} ${ry + 3} 0 0 1 ${x + rx + 3} ${y - 2} Z`} fill={mood === 'sick' ? '#C6E3A4' : SKIN} stroke={INK} strokeWidth={6} />}
+					{mood === 'tired' && <path d={`M${x - 16} ${y + 40} Q${x} ${y + 48} ${x + 16} ${y + 40}`} fill="none" stroke="#9B7BC4" strokeWidth={5} strokeLinecap="round" />}
+				</g>
+			))}
+		</>
+	);
+};
+
+/** Thick dark brows: always visible (part of the look), angle depends on mood. */
+const Brows: React.FC<{mood: Mood}> = ({mood}) => {
+	const y = 156;
+	const b = (d: string) => <path d={d} fill="none" stroke={BROW} strokeWidth={13} strokeLinecap="round" />;
+	switch (mood) {
+		case 'worried': case 'sad': return <>{b(`M136 ${y + 6} Q156 ${y - 2} 180 ${y - 8}`)}{b(`M264 ${y + 6} Q244 ${y - 2} 220 ${y - 8}`)}</>;
+		case 'pain': case 'sick': return <>{b(`M136 ${y - 8} Q158 ${y - 4} 180 ${y + 6}`)}{b(`M264 ${y - 8} Q242 ${y - 4} 220 ${y + 6}`)}</>;
+		case 'confused': return <>{b(`M136 ${y} L180 ${y}`)}{b(`M220 ${y - 12} Q242 ${y - 26} 266 ${y - 10}`)}</>;
+		case 'shocked': return <>{b(`M134 ${y - 14} Q158 ${y - 30} 182 ${y - 16}`)}{b(`M218 ${y - 16} Q242 ${y - 30} 266 ${y - 14}`)}</>;
+		default: return <>{b(`M136 ${y} Q158 ${y - 12} 182 ${y - 4}`)}{b(`M218 ${y - 4} Q242 ${y - 12} 264 ${y}`)}</>;
+	}
+};
+
+const Mouth: React.FC<{mood: Mood}> = ({mood}) => {
+	const y = 262;
+	switch (mood) {
+		case 'happy': return <path d={`M170 ${y - 8} Q200 ${y + 26} 230 ${y - 8} Z`} fill="#8E2F3C" {...S} />;
+		case 'shocked': return <ellipse cx={200} cy={y + 4} rx={15} ry={19} fill="#8E2F3C" {...S} />;
+		case 'pain': return <path d={`M172 ${y} L184 ${y - 8} L196 ${y} L208 ${y - 8} L220 ${y} L230 ${y - 6}`} fill="none" {...S} />;
+		case 'sick': case 'worried': return <path d={`M174 ${y} Q187 ${y - 10} 200 ${y} Q213 ${y + 10} 226 ${y}`} fill="none" {...S} />;
+		case 'sad': return <path d={`M178 ${y + 8} Q200 ${y - 10} 222 ${y + 8}`} fill="none" {...S} />;
+		case 'sleepy': return <ellipse cx={200} cy={y} rx={8} ry={10} fill="#8E2F3C" {...S} />;
+		case 'confused': return <path d={`M180 ${y + 4} L222 ${y - 6}`} {...S} />;
+		case 'tired': return <path d={`M182 ${y} L218 ${y}`} {...S} />;
+		// default: the avatar's easy, slightly lopsided smile
+		default: return <path d={`M174 ${y - 4} Q204 ${y + 14} 230 ${y - 8}`} fill="none" {...S} />;
+	}
+};
+
+/** 400x440 artboard; `size` is the rendered width. */
+/** `shirt` recolours the tee for OTHER people (classmates, a queue); the mascot always keeps SHIRT. */
+export const Character: React.FC<{mood?: Mood; size?: number; sweat?: boolean; still?: boolean; marks?: Mark[]; shirt?: string}> = ({mood = 'neutral', size = 460, sweat, still, marks = [], shirt = SHIRT}) => {
+	const has = (m: Mark) => marks.includes(m);
+	const pulse = 0.55 + 0.45 * Math.sin(useCurrentFrame() / 5);
+	const f = useCurrentFrame();
+	const bob = still ? 0 : Math.sin(f / 9) * 4;
+	const blink = !['happy', 'sleepy', 'pain', 'shocked'].includes(mood) && f % 96 > 91;
+	const skin = mood === 'sick' ? '#C6E3A4' : SKIN;
+	return (
+		<svg viewBox="0 0 400 440" width={size} height={size * 1.1} style={{overflow: 'visible'}}>
+			{/* crew-neck tee */}
+			<path d="M56 440 L56 392 Q58 324 140 316 L260 316 Q342 324 344 392 L344 440 Z" fill={shirt} {...S} />
+			<path d="M160 318 Q200 350 240 318" fill="none" stroke={shirt === SHIRT ? '#163A9A' : INK} strokeOpacity={shirt === SHIRT ? 1 : 0.3} strokeWidth={7} strokeLinecap="round" />
+			{has('brace') && (
+				<g>
+					<path d="M92 446 L88 372 Q92 334 140 330 L260 330 Q308 334 312 372 L308 446 Z" fill="#F4F7FF" stroke={INK} strokeWidth={7} strokeLinejoin="round" />
+					{[362, 398, 432].map((y) => <rect key={y} x={90} y={y - 8} width={220} height={16} rx={6} fill="#3D8BFD" stroke={INK} strokeWidth={4} />)}
+					{[362, 398, 432].map((y) => <circle key={`b${y}`} cx={286} cy={y} r={7} fill="#C9CED9" stroke={INK} strokeWidth={3} />)}
+				</g>
+			)}
+			{has('virus') && <><circle cx={200} cy={392} r={44} fill="#7CE07A" opacity={0.45 * pulse} /><VirusDot x={200} y={392} r={18} /></>}
+			<g transform={`translate(0 ${bob})`}>
+				<path d="M174 280 L174 322 Q200 338 226 322 L226 280 Z" fill={skin} {...S} />
+				{/* ears */}
+				<ellipse cx={98} cy={212} rx={20} ry={26} fill={skin} {...S} />
+				<ellipse cx={302} cy={212} rx={20} ry={26} fill={skin} {...S} />
+				{/* head */}
+				<path d="M100 180 Q100 92 200 88 Q300 92 300 180 Q300 300 200 306 Q100 300 100 180 Z" fill={skin} {...S} />
+				<Hair />
+				<circle cx={138} cy={244} r={18} fill="#F08F80" opacity={0.6} />
+				<circle cx={262} cy={244} r={18} fill="#F08F80" opacity={0.6} />
+				<Brows mood={mood} />
+				<Eyes mood={mood} blink={blink} />
+				{/* small nose */}
+				<path d="M202 222 Q194 238 204 240" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+				<Mouth mood={mood} />
+				{has('rash') && [[132, 196], [148, 266], [122, 232], [268, 268], [282, 226], [172, 250], [236, 246], [212, 288], [256, 196], [150, 168], [246, 160], [186, 282]].map(([x, y], i) => (
+					<circle key={i} cx={x} cy={y} r={8} fill="#E8364B" stroke={INK} strokeWidth={2.5} />
+				))}
+				{has('thermo') && (
+					<g transform="rotate(-14 222 266)">
+						<rect x={218} y={258} width={90} height={16} rx={8} fill="#fff" stroke={INK} strokeWidth={4} />
+						<rect x={262} y={263} width={42} height={6} rx={3} fill="#E8364B" />
+						<circle cx={310} cy={266} r={12} fill="#E8364B" stroke={INK} strokeWidth={4} />
+					</g>
+				)}
+				{has('throat') && <ellipse cx={200} cy={314} rx={46} ry={28} fill="#FF2E2E" opacity={0.7 * pulse} style={{filter: 'blur(5px)'}} />}
+				{has('glands') && [[160, 304], [240, 304]].map(([x, y], i) => (
+					<g key={i}><circle cx={x} cy={y} r={40} fill="#FF3B3B" opacity={0.5 * pulse} /><circle cx={x} cy={y} r={22} fill="#F28C7A" stroke={INK} strokeWidth={6} /></g>
+				))}
+				{has('hand') && (
+					<g>
+						<path d="M110 450 Q108 370 140 322" fill="none" stroke={INK} strokeWidth={48} strokeLinecap="round" />
+						<path d="M110 450 Q108 370 140 322" fill="none" stroke={SHIRT} strokeWidth={34} strokeLinecap="round" />
+						<circle cx={146} cy={308} r={27} fill={skin} stroke={INK} strokeWidth={6} />
+					</g>
+				)}
+				{has('choke') && (
+					<g>
+						<ellipse cx={200} cy={308} rx={60} ry={30} fill="#FF2E2E" opacity={0.6 * pulse} style={{filter: 'blur(6px)'}} />
+						{[-1, 1].map((s) => <path key={s} d={`M${200 + s * 58} ${300} l${-s * 16} 8 l${s * 16} 8`} fill="none" stroke="#C21F33" strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />)}
+					</g>
+				)}
+				{has('sensors') && (
+					<g>
+						<path d="M100 222 Q140 262 186 246 M302 222 Q262 262 218 246" fill="none" stroke="#3D8BFD" strokeWidth={6} strokeLinecap="round" />
+						<circle cx={192} cy={246} r={6} fill="#3D8BFD" stroke={INK} strokeWidth={3} /><circle cx={212} cy={246} r={6} fill="#3D8BFD" stroke={INK} strokeWidth={3} />
+						<rect x={62} y={392} width={276} height={24} rx={10} fill="#3D8BFD" stroke={INK} strokeWidth={5} />
+						<rect x={250} y={372} width={70} height={52} rx={10} fill="#F4F7FF" stroke={INK} strokeWidth={5} /><circle cx={300} cy={390} r={6} fill={f % 30 < 15 ? '#3DBE6B' : '#1E2033'} />
+					</g>
+				)}
+				{has('cpap') && (
+					<g>
+						<path d="M104 214 L150 236 M296 214 L250 236" stroke={INK} strokeWidth={12} strokeLinecap="round" />
+						<path d="M104 214 L150 236 M296 214 L250 236" stroke="#7B8496" strokeWidth={6} strokeLinecap="round" />
+						<path d="M200 292 Q210 340 260 360 Q330 380 360 450" fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" />
+						<path d="M200 292 Q210 340 260 360 Q330 380 360 450" fill="none" stroke="#C9D6E8" strokeWidth={18} strokeLinecap="round" strokeDasharray="6 8" />
+						<path d="M150 224 Q200 196 250 224 Q262 262 236 288 Q200 304 164 288 Q138 262 150 224 Z" fill="#DDF1FF" fillOpacity={0.85} stroke={INK} strokeWidth={6} />
+						{[0, 1, 2].map((i) => { const k = ((f + i * 8) % 24) / 24; return <circle key={i} cx={200 + (i - 1) * 16} cy={286 - k * 40} r={5 + 3 * k} fill="#fff" opacity={1 - k} />; })}
+					</g>
+				)}
+				{has('patch') && (
+					<g>
+						<ellipse cx={204} cy={306} rx={40} ry={24} fill="#FF3B3B" opacity={0.35 * pulse} />
+						<path d="M176 296 Q186 286 202 292 Q220 286 232 298 Q236 312 220 318 Q200 324 184 316 Q170 308 176 296 Z" fill="#E8364B" stroke={INK} strokeWidth={3} />
+						{[[188, 302], [204, 298], [220, 306], [196, 312], [212, 314]].map(([x, y], i) => <path key={i} d={`M${x - 4} ${y} l8 0`} stroke="#9E1028" strokeWidth={3} strokeLinecap="round" />)}
+					</g>
+				)}
+				{has('scratch') && (() => {
+					const dy = Math.sin(f * 1.3) * 14;
+					return (
+						<g>
+							<path d={`M96 460 Q78 360 112 ${262 + dy}`} fill="none" stroke={INK} strokeWidth={48} strokeLinecap="round" />
+							<path d={`M96 460 Q78 360 112 ${262 + dy}`} fill="none" stroke={SHIRT} strokeWidth={34} strokeLinecap="round" />
+							{[-14, 0, 14].map((dx, i) => <path key={i} d={`M${120 + dx * 0.4} ${248 + dy + dx} l26 -8`} stroke={INK} strokeWidth={17} strokeLinecap="round" />)}
+							{[-14, 0, 14].map((dx, i) => <path key={`s${i}`} d={`M${120 + dx * 0.4} ${248 + dy + dx} l26 -8`} stroke={skin} strokeWidth={9} strokeLinecap="round" />)}
+							<circle cx={114} cy={258 + dy} r={25} fill={skin} stroke={INK} strokeWidth={6} />
+							{f % 6 < 4 && [[52, 214], [44, 248], [52, 282]].map(([x, y], i) => <path key={`l${i}`} d={`M${x} ${y} l-30 ${i === 1 ? 0 : (i - 1) * 12}`} stroke={INK} strokeWidth={7} strokeLinecap="round" />)}
+						</g>
+					);
+				})()}
+				{sweat && (
+					<path d={`M316 ${140 + (f % 40)} q12 18 0 26 q-12 -8 0 -26 Z`} fill="#7CC6FF" stroke={INK} strokeWidth={5} opacity={1 - (f % 40) / 40} />
+				)}
+			</g>
+		</svg>
+	);
+};

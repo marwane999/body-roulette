@@ -1,0 +1,566 @@
+{
+  "condition": "POTS",
+  "hero": "her",
+  "sfxBoost": 3.3,
+  "bgPerBeat": true,
+  "introBg": "night",
+  "outroBg": "blue",
+  "tail": 2.4,
+  "hookSfx": [],
+  "roulette": {
+    "vivid": true,
+    "big": true,
+    "items": [
+      {
+        "label": "ECZEMA",
+        "icon": "raised-back-of-hand",
+        "rash": true
+      },
+      {
+        "label": "ASTHMA",
+        "icon": "lungs",
+        "badge": "wind-face"
+      },
+      {
+        "label": "LUPUS",
+        "icon": "butterfly"
+      },
+      {
+        "label": "SICKLE CELL",
+        "icon": "drop-of-blood",
+        "badge": "crescent-moon"
+      },
+      {
+        "label": "CELIAC",
+        "icon": "bread",
+        "cross": true
+      },
+      {
+        "label": "CYSTIC FIBROSIS",
+        "icon": "lungs",
+        "badge": "droplet"
+      },
+      {
+        "label": "POTS",
+        "icon": "face-with-spiral-eyes",
+        "badge": "anatomical-heart"
+      },
+      {
+        "label": "ENDOMETRIOSIS",
+        "icon": "uterus"
+      }
+    ],
+    "pick": "POTS",
+    "landOn": "POTS.",
+    "badgeOn": "24"
+  },
+  "cold": {
+    "until": "The roulette",
+    "bg": "yellow",
+    "visual": {
+      "type": "explain",
+      "kind": "stand",
+      "blackout": true,
+      "cues": {
+        "black": "black."
+      }
+    },
+    "sfx": [
+      {
+        "name": "heartbeat",
+        "at": "stand",
+        "gain": 0.35
+      },
+      {
+        "name": "boom",
+        "at": "black.",
+        "gain": 0.3
+      }
+    ],
+    "title": "POV: YOU HAVE *POTS*",
+    "drop": 40
+  },
+  "beats": [
+    {
+      "at": "7:00",
+      "clock": "7:00 AM",
+      "bg": "peach",
+      "visual": {
+        "type": "explain",
+        "kind": "stand",
+        "tag": "",
+        "cues": {
+          "up": "get out",
+          "race": "of bed,"
+        }
+      },
+      "sfx": [
+        {
+          "name": "clock",
+          "at": "7:00",
+          "gain": 0.25
+        },
+        {
+          "name": "heartbeat",
+          "at": "get out",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "at": "your heart",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "watch",
+        "cues": {
+          "count": "your heart",
+          "jump": "30"
+        }
+      },
+      "stickers": [
+        {
+          "at": "beats",
+          "text": "within 10 min of standing",
+          "style": "white",
+          "x": 0.5,
+          "y": 0.665,
+          "rot": 3,
+          "fs": 52
+        }
+      ],
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "your heart",
+          "gain": 0.4
+        },
+        {
+          "name": "alert",
+          "at": "30",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Inside,",
+      "clock": "",
+      "bg": "pink",
+      "visual": {
+        "type": "explain",
+        "kind": "squeeze",
+        "cues": {
+          "fail": "don't squeeze"
+        }
+      },
+      "sfx": [
+        {
+          "name": "wrong",
+          "at": "don't squeeze",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "blood sinks",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "pool",
+        "cues": {
+          "pool": "sinks",
+          "sand": "like sand"
+        }
+      },
+      "sfx": [
+        {
+          "name": "drop",
+          "at": "sinks",
+          "gain": 0.3
+        },
+        {
+          "name": "clock",
+          "at": "like sand",
+          "gain": 0.2
+        }
+      ]
+    },
+    {
+      "at": "and your heart",
+      "bg": "mint",
+      "visual": {
+        "type": "explain",
+        "kind": "pool",
+        "pooled": true,
+        "zoom": true,
+        "cues": {
+          "sprint": "heart sprints"
+        }
+      },
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "heart sprints",
+          "gain": 0.45
+        }
+      ]
+    },
+    {
+      "at": "8:00",
+      "clock": "8:00 AM",
+      "bg": "sky",
+      "visual": {
+        "type": "explain",
+        "kind": "hotshower",
+        "cues": {
+          "hot": "Heat makes",
+          "sit": "end up"
+        }
+      },
+      "sfx": [
+        {
+          "name": "water",
+          "at": "8:00",
+          "gain": 0.3,
+          "until": "Your legs"
+        },
+        {
+          "name": "drop",
+          "at": "sitting",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Your legs",
+      "bg": "pink",
+      "visual": {
+        "type": "explain",
+        "kind": "legs",
+        "cues": {
+          "purple": "legs turn"
+        }
+      },
+      "sfx": [
+        {
+          "name": "zap",
+          "at": "red,",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "Noon.",
+      "clock": "12:00 PM",
+      "bg": "mint",
+      "visual": {
+        "type": "explain",
+        "kind": "fog",
+        "cues": {
+          "r2": "same email",
+          "r3": "three times."
+        }
+      },
+      "sfx": [
+        {
+          "name": "typing",
+          "at": "Noon.",
+          "gain": 0.25,
+          "until": "same"
+        },
+        {
+          "name": "pop",
+          "at": "same email",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "three times.",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "at": "Around",
+      "clock": "",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "compare",
+        "a": {
+          "icon": "female-sign",
+          "label": "women",
+          "value": 80
+        },
+        "b": {
+          "icon": "male-sign",
+          "label": "men",
+          "value": 20
+        },
+        "board": true,
+        "boardTitle": "WHO GETS POTS? (PATIENTS)"
+      },
+      "stickers": [
+        {
+          "at": "most between",
+          "text": "mostly ages 15–50",
+          "style": "yellow",
+          "x": 0.5,
+          "y": 0.69,
+          "rot": -3,
+          "fs": 52
+        }
+      ],
+      "sfx": [
+        {
+          "name": "count",
+          "at": "Around",
+          "gain": 0.2
+        },
+        {
+          "name": "bell",
+          "at": "women,",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "3:00",
+      "clock": "3:00 PM",
+      "bg": "peach",
+      "visual": {
+        "type": "explain",
+        "kind": "clinic",
+        "say": "IT'S JUST ANXIETY.",
+        "youMood": "sad",
+        "cues": {
+          "say": "doctor says"
+        }
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": "doctor says",
+          "gain": 0.35
+        },
+        {
+          "name": "wrong",
+          "at": "anxiety.",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "It's not.",
+      "bg": "yellow",
+      "visual": {
+        "type": "explain",
+        "kind": "years",
+        "cues": {
+          "not": "It's not.",
+          "years": "can take"
+        }
+      },
+      "sfx": [
+        {
+          "name": "stamp",
+          "at": "It's not.",
+          "gain": 0.4
+        },
+        {
+          "name": "clock",
+          "at": "Getting",
+          "gain": 0.25
+        }
+      ]
+    },
+    {
+      "at": "No cure",
+      "clock": "",
+      "bg": "mint",
+      "visual": {
+        "type": "explain",
+        "kind": "steps",
+        "items": [
+          {
+            "icon": "droplet",
+            "label": "fluids"
+          },
+          {
+            "icon": "salt",
+            "label": "salt"
+          },
+          {
+            "icon": "socks",
+            "label": "compression"
+          },
+          {
+            "icon": "bicycle",
+            "label": "exercise"
+          }
+        ],
+        "cues": {
+          "s1": "fluids,",
+          "s2": "salt,",
+          "s3": "compression",
+          "s4": "exercise,"
+        }
+      },
+      "stickers": [
+        {
+          "at": "Doctors start",
+          "text": "your plan = your doctor",
+          "style": "white",
+          "x": 0.5,
+          "y": 0.21,
+          "rot": -3,
+          "fs": 50
+        }
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": "fluids,",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "salt,",
+          "gain": 0.3
+        },
+        {
+          "name": "pop",
+          "at": "compression",
+          "gain": 0.3
+        },
+        {
+          "name": "ding",
+          "at": "exercise,",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "and most",
+      "bg": "sky",
+      "visual": {
+        "type": "people",
+        "n": 10,
+        "hit": 8,
+        "cols": 5,
+        "size": 170,
+        "hitMood": "happy"
+      },
+      "stickers": [
+        {
+          "at": "most people",
+          "text": "about 8 in 10 cases",
+          "style": "green",
+          "x": 0.5,
+          "y": 0.665,
+          "rot": 3,
+          "fs": 56
+        }
+      ],
+      "sfx": [
+        {
+          "name": "success",
+          "at": "improve",
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "at": "Should POTS",
+      "bg": "lavender",
+      "visual": {
+        "type": "explain",
+        "kind": "vote",
+        "zoom": false,
+        "leftIcon": "wheelchair-symbol",
+        "leftLabel": "yes",
+        "rightIcon": "cross-mark",
+        "rightLabel": "no",
+        "labelSize": 56,
+        "ask": "IS IT A DISABILITY?",
+        "cues": {
+          "mom": "Should POTS",
+          "you": "count as",
+          "comment": "Comment below."
+        }
+      },
+      "sfx": [
+        {
+          "name": "bell",
+          "at": "Should POTS",
+          "gain": 0.25
+        },
+        {
+          "name": "pop",
+          "at": "Comment below.",
+          "gain": 0.35
+        }
+      ]
+    },
+    {
+      "at": "Tomorrow,",
+      "bg": "yellow",
+      "visual": {
+        "type": "explain",
+        "kind": "stand",
+        "slow": true,
+        "tag": "",
+        "cues": {
+          "up": "stand up",
+          "black": "room goes"
+        }
+      },
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": "stand up",
+          "gain": 0.2
+        },
+        {
+          "name": "ding",
+          "at": "now you",
+          "gain": 0.25
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "at": 59.95,
+    "ask": "Is POTS a disability?",
+    "items": [
+      {
+        "label": "LUPUS",
+        "icon": "butterfly"
+      },
+      {
+        "label": "FIBROMYALGIA",
+        "icon": "face-with-head-bandage"
+      },
+      {
+        "label": "CELIAC",
+        "icon": "bread",
+        "cross": true
+      },
+      {
+        "label": "CYSTIC FIBROSIS",
+        "icon": "lungs",
+        "badge": "droplet"
+      },
+      {
+        "label": "ASTHMA",
+        "icon": "lungs",
+        "badge": "wind-face"
+      },
+      {
+        "label": "ECZEMA",
+        "icon": "raised-back-of-hand",
+        "rash": true
+      }
+    ]
+  }
+}

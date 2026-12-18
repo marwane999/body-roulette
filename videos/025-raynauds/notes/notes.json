@@ -1,0 +1,12 @@
+[
+ {
+  "id": 1,
+  "t": 8.3,
+  "text": "change these icons of the deseses make it better and more looks like a deses thing",
+  "image": "notes/note_001_8.30s.jpg",
+  "drawn": true,
+  "status": "fixed",
+  "at": "2026-12-17T19:43:21.391Z",
+  "fix": "8 custom disease icons drawn (public/icons/d-*.svg): lupus = face with butterfly rash, anemia = half-empty blood drop LOW, fibromyalgia = body with pain points, Raynaud's = hand with white/blue fingers, celiac = crossed-out bread, POTS = racing heart, endo = uterus with pain bolts, asthma = narrowed lungs. Badges removed."
+ }
+]

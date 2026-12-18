@@ -1,0 +1,717 @@
+[
+ {
+  "word": "One",
+  "start": 0.06,
+  "end": 0.2
+ },
+ {
+  "word": "in",
+  "start": 0.26,
+  "end": 0.48
+ },
+ {
+  "word": "three",
+  "start": 0.54,
+  "end": 0.84
+ },
+ {
+  "word": "American",
+  "start": 0.9,
+  "end": 1.28
+ },
+ {
+  "word": "adults",
+  "start": 1.34,
+  "end": 1.7
+ },
+ {
+  "word": "has",
+  "start": 1.74,
+  "end": 1.92
+ },
+ {
+  "word": "prediabetes,",
+  "start": 1.96,
+  "end": 2.8
+ },
+ {
+  "word": "The",
+  "start": 3.32,
+  "end": 3.4
+ },
+ {
+  "word": "roulette",
+  "start": 3.44,
+  "end": 3.76
+ },
+ {
+  "word": "picks",
+  "start": 3.86,
+  "end": 4.04
+ },
+ {
+  "word": "a",
+  "start": 4.08,
+  "end": 4.12
+ },
+ {
+  "word": "disease,",
+  "start": 4.16,
+  "end": 4.72
+ },
+ {
+  "word": "and",
+  "start": 4.92,
+  "end": 5.14
+ },
+ {
+  "word": "you",
+  "start": 5.2,
+  "end": 5.3
+ },
+ {
+  "word": "live",
+  "start": 5.36,
+  "end": 5.52
+ },
+ {
+  "word": "it",
+  "start": 5.56,
+  "end": 5.66
+ },
+ {
+  "word": "for",
+  "start": 5.7,
+  "end": 5.82
+ },
+ {
+  "word": "24",
+  "start": 6,
+  "end": 6.28
+ },
+ {
+  "word": "hours.",
+  "start": 6.36,
+  "end": 6.72
+ },
+ {
+  "word": "Heart",
+  "start": 7.02,
+  "end": 7.16
+ },
+ {
+  "word": "attack,",
+  "start": 7.22,
+  "end": 7.66
+ },
+ {
+  "word": "celiac,",
+  "start": 8.04,
+  "end": 8.64
+ },
+ {
+  "word": "lupus,",
+  "start": 8.98,
+  "end": 9.42
+ },
+ {
+  "word": "and",
+  "start": 9.704,
+  "end": 9.784
+ },
+ {
+  "word": "it",
+  "start": 9.824,
+  "end": 9.904
+ },
+ {
+  "word": "lands",
+  "start": 9.964,
+  "end": 10.244
+ },
+ {
+  "word": "on",
+  "start": 10.324,
+  "end": 10.544
+ },
+ {
+  "word": "type",
+  "start": 10.904,
+  "end": 11.144
+ },
+ {
+  "word": "2",
+  "start": 11.224,
+  "end": 11.364
+ },
+ {
+  "word": "diabetes.",
+  "start": 11.444,
+  "end": 12.144
+ },
+ {
+  "word": "7:00",
+  "start": 12.451,
+  "end": 12.691
+ },
+ {
+  "word": "a.m.",
+  "start": 12.731,
+  "end": 12.951
+ },
+ {
+  "word": "Thirsty.",
+  "start": 13.317,
+  "end": 13.757
+ },
+ {
+  "word": "You",
+  "start": 14.107,
+  "end": 14.187
+ },
+ {
+  "word": "peed",
+  "start": 14.307,
+  "end": 14.547
+ },
+ {
+  "word": "all",
+  "start": 14.727,
+  "end": 14.907
+ },
+ {
+  "word": "night.",
+  "start": 14.967,
+  "end": 15.267
+ },
+ {
+  "word": "Tired",
+  "start": 15.542,
+  "end": 15.902
+ },
+ {
+  "word": "after",
+  "start": 15.962,
+  "end": 16.142
+ },
+ {
+  "word": "eight",
+  "start": 16.282,
+  "end": 16.402
+ },
+ {
+  "word": "hours",
+  "start": 16.462,
+  "end": 16.702
+ },
+ {
+  "word": "of",
+  "start": 16.742,
+  "end": 16.842
+ },
+ {
+  "word": "sleep.",
+  "start": 16.922,
+  "end": 17.222
+ },
+ {
+  "word": "You",
+  "start": 17.547,
+  "end": 17.627
+ },
+ {
+  "word": "blame",
+  "start": 17.667,
+  "end": 17.847
+ },
+ {
+  "word": "the",
+  "start": 17.887,
+  "end": 17.947
+ },
+ {
+  "word": "coffee.",
+  "start": 17.987,
+  "end": 18.367
+ },
+ {
+  "word": "Your",
+  "start": 18.589,
+  "end": 18.689
+ },
+ {
+  "word": "body",
+  "start": 18.729,
+  "end": 18.989
+ },
+ {
+  "word": "still",
+  "start": 19.069,
+  "end": 19.229
+ },
+ {
+  "word": "makes",
+  "start": 19.269,
+  "end": 19.509
+ },
+ {
+  "word": "insulin,",
+  "start": 19.589,
+  "end": 20.069
+ },
+ {
+  "word": "but",
+  "start": 20.269,
+  "end": 20.449
+ },
+ {
+  "word": "your",
+  "start": 20.489,
+  "end": 20.649
+ },
+ {
+  "word": "cells",
+  "start": 20.729,
+  "end": 21.029
+ },
+ {
+  "word": "stop",
+  "start": 21.109,
+  "end": 21.309
+ },
+ {
+  "word": "listening",
+  "start": 21.369,
+  "end": 21.729
+ },
+ {
+  "word": "to",
+  "start": 21.789,
+  "end": 21.889
+ },
+ {
+  "word": "it.",
+  "start": 21.929,
+  "end": 22.069
+ },
+ {
+  "word": "The",
+  "start": 22.173,
+  "end": 22.253
+ },
+ {
+  "word": "key",
+  "start": 22.313,
+  "end": 22.513
+ },
+ {
+  "word": "works,",
+  "start": 22.593,
+  "end": 22.973
+ },
+ {
+  "word": "but",
+  "start": 23.213,
+  "end": 23.413
+ },
+ {
+  "word": "the",
+  "start": 23.473,
+  "end": 23.573
+ },
+ {
+  "word": "lock",
+  "start": 23.633,
+  "end": 23.873
+ },
+ {
+  "word": "is",
+  "start": 23.913,
+  "end": 24.033
+ },
+ {
+  "word": "rusty.",
+  "start": 24.093,
+  "end": 24.493
+ },
+ {
+  "word": "And",
+  "start": 24.684,
+  "end": 24.764
+ },
+ {
+  "word": "here's",
+  "start": 24.804,
+  "end": 24.984
+ },
+ {
+  "word": "the",
+  "start": 25.024,
+  "end": 25.104
+ },
+ {
+  "word": "scary",
+  "start": 25.164,
+  "end": 25.404
+ },
+ {
+  "word": "part.",
+  "start": 25.504,
+  "end": 25.764
+ },
+ {
+  "word": "One",
+  "start": 26.024,
+  "end": 26.164
+ },
+ {
+  "word": "in",
+  "start": 26.224,
+  "end": 26.444
+ },
+ {
+  "word": "three",
+  "start": 26.504,
+  "end": 26.804
+ },
+ {
+  "word": "American",
+  "start": 26.864,
+  "end": 27.244
+ },
+ {
+  "word": "adults",
+  "start": 27.304,
+  "end": 27.664
+ },
+ {
+  "word": "has",
+  "start": 27.704,
+  "end": 27.884
+ },
+ {
+  "word": "prediabetes,",
+  "start": 27.924,
+  "end": 28.764
+ },
+ {
+  "word": "and",
+  "start": 29.024,
+  "end": 29.164
+ },
+ {
+  "word": "most",
+  "start": 29.244,
+  "end": 29.704
+ },
+ {
+  "word": "don't",
+  "start": 29.744,
+  "end": 29.944
+ },
+ {
+  "word": "know",
+  "start": 29.984,
+  "end": 30.124
+ },
+ {
+  "word": "it.",
+  "start": 30.184,
+  "end": 30.324
+ },
+ {
+  "word": "1:00",
+  "start": 30.476,
+  "end": 30.636
+ },
+ {
+  "word": "p.m.",
+  "start": 30.656,
+  "end": 30.876
+ },
+ {
+  "word": "A",
+  "start": 31.196,
+  "end": 31.256
+ },
+ {
+  "word": "cut",
+  "start": 31.315,
+  "end": 31.455
+ },
+ {
+  "word": "on",
+  "start": 31.495,
+  "end": 31.576
+ },
+ {
+  "word": "your",
+  "start": 31.616,
+  "end": 31.775
+ },
+ {
+  "word": "foot",
+  "start": 31.856,
+  "end": 32.036
+ },
+ {
+  "word": "that",
+  "start": 32.076,
+  "end": 32.296
+ },
+ {
+  "word": "just",
+  "start": 32.396,
+  "end": 32.616
+ },
+ {
+  "word": "won't",
+  "start": 32.676,
+  "end": 32.856
+ },
+ {
+  "word": "heal.",
+  "start": 32.936,
+  "end": 33.216
+ },
+ {
+  "word": "4:00",
+  "start": 33.44,
+  "end": 33.62
+ },
+ {
+  "word": "p.m.",
+  "start": 33.66,
+  "end": 33.84
+ },
+ {
+  "word": "One",
+  "start": 34.238,
+  "end": 34.378
+ },
+ {
+  "word": "blood",
+  "start": 34.438,
+  "end": 34.638
+ },
+ {
+  "word": "test,",
+  "start": 34.698,
+  "end": 35.018
+ },
+ {
+  "word": "A1C.",
+  "start": 35.303,
+  "end": 35.943
+ },
+ {
+  "word": "Now",
+  "start": 36.196,
+  "end": 36.336
+ },
+ {
+  "word": "you",
+  "start": 36.416,
+  "end": 36.476
+ },
+ {
+  "word": "know.",
+  "start": 36.516,
+  "end": 36.696
+ },
+ {
+  "word": "Good",
+  "start": 36.961,
+  "end": 37.081
+ },
+ {
+  "word": "news,",
+  "start": 37.121,
+  "end": 37.441
+ },
+ {
+  "word": "prediabetes",
+  "start": 37.685,
+  "end": 38.405
+ },
+ {
+  "word": "can",
+  "start": 38.445,
+  "end": 38.625
+ },
+ {
+  "word": "often",
+  "start": 38.725,
+  "end": 38.965
+ },
+ {
+  "word": "be",
+  "start": 39.005,
+  "end": 39.105
+ },
+ {
+  "word": "turned",
+  "start": 39.145,
+  "end": 39.325
+ },
+ {
+  "word": "around.",
+  "start": 39.385,
+  "end": 39.725
+ },
+ {
+  "word": "Moving",
+  "start": 39.93,
+  "end": 40.21
+ },
+ {
+  "word": "more",
+  "start": 40.27,
+  "end": 40.49
+ },
+ {
+  "word": "and",
+  "start": 40.53,
+  "end": 40.63
+ },
+ {
+  "word": "eating",
+  "start": 40.75,
+  "end": 40.99
+ },
+ {
+  "word": "better",
+  "start": 41.05,
+  "end": 41.25
+ },
+ {
+  "word": "can",
+  "start": 41.33,
+  "end": 41.45
+ },
+ {
+  "word": "cut",
+  "start": 41.49,
+  "end": 41.65
+ },
+ {
+  "word": "the",
+  "start": 41.67,
+  "end": 41.75
+ },
+ {
+  "word": "risk.",
+  "start": 41.81,
+  "end": 42.15
+ },
+ {
+  "word": "So",
+  "start": 42.393,
+  "end": 42.553
+ },
+ {
+  "word": "be",
+  "start": 42.813,
+  "end": 42.913
+ },
+ {
+  "word": "honest,",
+  "start": 42.953,
+  "end": 43.333
+ },
+ {
+  "word": "is",
+  "start": 43.543,
+  "end": 43.643
+ },
+ {
+  "word": "type",
+  "start": 43.703,
+  "end": 43.903
+ },
+ {
+  "word": "2",
+  "start": 43.963,
+  "end": 44.083
+ },
+ {
+  "word": "about",
+  "start": 44.163,
+  "end": 44.383
+ },
+ {
+  "word": "lifestyle",
+  "start": 44.443,
+  "end": 45.103
+ },
+ {
+  "word": "or",
+  "start": 45.143,
+  "end": 45.263
+ },
+ {
+  "word": "genes?",
+  "start": 45.323,
+  "end": 45.723
+ },
+ {
+  "word": "Comment",
+  "start": 45.975,
+  "end": 46.235
+ },
+ {
+  "word": "below.",
+  "start": 46.275,
+  "end": 46.575
+ },
+ {
+  "word": "Tomorrow,",
+  "start": 46.764,
+  "end": 47.144
+ },
+ {
+  "word": "7:00",
+  "start": 47.451,
+  "end": 47.651
+ },
+ {
+  "word": "a.m.,",
+  "start": 47.691,
+  "end": 47.831
+ },
+ {
+  "word": "thirsty",
+  "start": 48.134,
+  "end": 48.514
+ },
+ {
+  "word": "again,",
+  "start": 48.574,
+  "end": 48.954
+ },
+ {
+  "word": "but",
+  "start": 49.299,
+  "end": 49.479
+ },
+ {
+  "word": "now",
+  "start": 49.759,
+  "end": 49.899
+ },
+ {
+  "word": "you",
+  "start": 49.959,
+  "end": 49.999
+ },
+ {
+  "word": "know",
+  "start": 50.039,
+  "end": 50.139
+ },
+ {
+  "word": "why.",
+  "start": 50.199,
+  "end": 50.419
+ }
+]

@@ -1,0 +1,417 @@
+{
+ "condition": "Raynaud's",
+ "hero": "her",
+ "sfxBoost": 3.3,
+ "bgPerBeat": true,
+ "introBg": "night",
+ "outroBg": "blue",
+ "tail": 3.3,
+ "noOutro": true,
+ "cold": {
+  "until": "The wheel",
+  "bg": "night",
+  "visual": {
+   "type": "explain",
+   "kind": "fingers",
+   "cues": {}
+  },
+  "sfx": [
+   {
+    "name": "wind",
+    "at": 0,
+    "gain": 0.3,
+    "until": "The wheel"
+   },
+   {
+    "name": "wrong",
+    "at": "says: just",
+    "gain": 0.25
+   }
+  ]
+ },
+ "roulette": {
+  "vivid": true,
+  "big": true,
+  "items": [
+   {
+    "label": "CELIAC",
+    "icon": "d-celiac"
+   },
+   {
+    "label": "POTS",
+    "icon": "d-pots"
+   },
+   {
+    "label": "LUPUS",
+    "icon": "d-lupus"
+   },
+   {
+    "label": "ANEMIA",
+    "icon": "d-anemia"
+   },
+   {
+    "label": "FIBROMYALGIA",
+    "icon": "d-fibro"
+   },
+   {
+    "label": "RAYNAUD'S",
+    "icon": "d-raynauds"
+   },
+   {
+    "label": "ENDO",
+    "icon": "d-endo"
+   },
+   {
+    "label": "ASTHMA",
+    "icon": "d-asthma"
+   }
+  ],
+  "pick": "RAYNAUD'S",
+  "landOn": "on Raynaud's.",
+  "badgeOn": "24",
+  "landZoom": 0.12,
+  "landMarks": [
+   "cold"
+  ]
+ },
+ "outro": {
+  "at": 58.52,
+  "title": "FOLLOW FOR MORE"
+ },
+ "beats": [
+  {
+   "at": "7 AM.",
+   "clock": "7:00 AM",
+   "bg": "yellow",
+   "visual": {
+    "type": "explain",
+    "kind": "freezer",
+    "cues": {
+     "white": "Two fingers"
+    }
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "7 AM.",
+     "gain": 0.25
+    },
+    {
+     "name": "wind",
+     "at": "the freezer.",
+     "gain": 0.25
+    },
+    {
+     "name": "drop",
+     "at": "Two fingers",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Tiny blood",
+   "clock": "",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "hose",
+    "cues": {
+     "clamp": "clamp shut,",
+     "hose": "stepped on."
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "Tiny blood",
+     "gain": 0.25
+    },
+    {
+     "name": "zap",
+     "at": "clamp shut,",
+     "gain": 0.3
+    },
+    {
+     "name": "stamp",
+     "at": "stepped on.",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "at": "9 AM.",
+   "clock": "9:00 AM",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "coldoffice",
+    "cues": {
+     "blue": "turn blue:",
+     "oxygen": "of oxygen."
+    }
+   },
+   "sfx": [
+    {
+     "name": "wind",
+     "at": "9 AM.",
+     "gain": 0.35,
+     "until": "Your coworker"
+    },
+    {
+     "name": "drop",
+     "at": "turn blue:",
+     "gain": 0.3
+    },
+    {
+     "name": "alert",
+     "at": "of oxygen.",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "at": "Your coworker",
+   "clock": "",
+   "bg": "sky",
+   "visual": {
+    "type": "explain",
+    "kind": "coldoffice",
+    "cues": {
+     "say": "laughs:",
+     "gloves": "already wearing"
+    },
+    "coworker": true
+   },
+   "sfx": [
+    {
+     "name": "boing",
+     "at": "laughs:",
+     "gain": 0.3
+    },
+    {
+     "name": "wrong",
+     "at": "already wearing",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "at": "Would you",
+   "clock": "",
+   "bg": "lavender",
+   "visual": {
+    "type": "explain",
+    "kind": "vote",
+    "cues": {
+     "comment": "turn up"
+    },
+    "zoom": true,
+    "leftLabel": "ASK",
+    "rightLabel": "FREEZE",
+    "leftIcon": "fire",
+    "rightIcon": "cold-face",
+    "ask": "WOULD YOU ASK?",
+    "labelSize": 56
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": "Would you",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "turn up",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "3 PM.",
+   "clock": "3:00 PM",
+   "bg": "peach",
+   "visual": {
+    "type": "explain",
+    "kind": "boss",
+    "cues": {
+     "white": "go white",
+     "stress": "Stress triggers"
+    }
+   },
+   "sfx": [
+    {
+     "name": "keys",
+     "at": "3 PM.",
+     "gain": 0.2
+    },
+    {
+     "name": "heartbeat",
+     "at": "go white",
+     "gain": 0.35,
+     "until": "You warm"
+    },
+    {
+     "name": "stamp",
+     "at": "Stress triggers",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "at": "You warm",
+   "clock": "",
+   "bg": "pink",
+   "visual": {
+    "type": "explain",
+    "kind": "colors",
+    "cues": {
+     "w": "White, blue,",
+     "b": "blue, red.",
+     "r": "red. Save",
+     "save": "Save this."
+    }
+   },
+   "sfx": [
+    {
+     "name": "zap",
+     "at": "red, burning,",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "White, blue,",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "blue, red.",
+     "gain": 0.3
+    },
+    {
+     "name": "pop",
+     "at": "red. Save",
+     "gain": 0.3
+    },
+    {
+     "name": "ding",
+     "at": "Save this.",
+     "gain": 0.15
+    }
+   ],
+   "stickers": [
+    {
+     "text": "not everyone gets all 3",
+     "at": "White, blue,",
+     "y": 0.27
+    }
+   ]
+  },
+  {
+   "at": "It often",
+   "clock": "",
+   "bg": "mint",
+   "visual": {
+    "type": "explain",
+    "kind": "facts",
+    "cues": {
+     "teens": "It often",
+     "harmless": "Usually harmless.",
+     "lupus": "to lupus,",
+     "sores": "fingertip sores"
+    }
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": "your teens.",
+     "gain": 0.3
+    },
+    {
+     "name": "correct",
+     "at": "Usually harmless.",
+     "gain": 0.25
+    },
+    {
+     "name": "pop",
+     "at": "to lupus,",
+     "gain": 0.3
+    },
+    {
+     "name": "alert",
+     "at": "fingertip sores",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "at": "For most",
+   "clock": "",
+   "bg": "lime",
+   "visual": {
+    "type": "explain",
+    "kind": "warm",
+    "cues": {
+     "warm": "under control."
+    }
+   },
+   "sfx": [
+    {
+     "name": "success",
+     "at": "under control.",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": "Next time",
+   "clock": "",
+   "bg": "night",
+   "visual": {
+    "type": "explain",
+    "kind": "fingers",
+    "cues": {
+     "send": "send them"
+    },
+    "send": true
+   },
+   "sfx": [
+    {
+     "name": "wind",
+     "at": "Next time",
+     "gain": 0.2
+    },
+    {
+     "name": "whoosh",
+     "at": "send them",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "at": 58.52,
+   "clock": "",
+   "bg": "blue",
+   "visual": {
+    "type": "explain",
+    "kind": "follow",
+    "cues": {
+     "spin": 58.62,
+     "tap": 59.52
+    },
+    "title": "FOLLOW\nFOR MORE"
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 58.57,
+     "gain": 0.3
+    },
+    {
+     "name": "click",
+     "at": 59.52,
+     "gain": 0.4
+    }
+   ]
+  }
+ ]
+}
